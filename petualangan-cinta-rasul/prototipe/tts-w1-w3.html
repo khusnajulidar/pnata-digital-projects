@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>P’Nata — TTS Wilayah 1–3</title>
+<style>
+:root{--cream:#fff8eb;--green:#397a59;--deep:#24513f;--gold:#e6b957;--ink:#293b37}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font-family:system-ui,sans-serif;background:#d9b783;min-height:100vh;position:relative}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(255,247,229,.24),rgba(244,220,181,.38)),url("https://raw.githubusercontent.com/khusnajulidar/pnata-digital-projects/main/petualangan-cinta-rasul/desain/eksplorasi-background/Colourful%20Desert%20Oasis%20Townscape.png") center center/cover no-repeat}
+.shell{position:relative;z-index:1}
+.shell{max-width:1040px;margin:auto;padding:16px}.top,.main,.side{background:#fff8ebed;border:1px solid #fff9;border-radius:20px;box-shadow:0 9px 24px #5a371d20}.top{padding:10px 14px;display:flex;justify-content:space-between;align-items:center}.back{border:0;border-radius:12px;padding:10px 13px;background:#e9d5b5;color:var(--deep);font-weight:800}.context{text-align:right;font-size:11px;letter-spacing:.08em;color:var(--green);font-weight:900}.hero{text-align:center;padding:15px 18px;margin:12px auto 16px;max-width:760px;background:rgba(255,248,235,.9);border:1px solid rgba(255,255,255,.78);border-radius:20px;box-shadow:0 8px 22px #5a371d24;backdrop-filter:blur(5px)}.hero small{letter-spacing:.18em;color:#75502f;font-weight:900}.hero h1{margin:4px;color:var(--deep);font-size:clamp(24px,4vw,34px)}.hero p{margin:0;color:#6e5236;font-weight:700}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:14px;align-items:start}.main,.side{padding:15px}.panelhead{display:flex;justify-content:space-between;margin-bottom:10px}.tag{font-size:11px;font-weight:900;color:var(--green);background:#e2eadb;padding:6px 9px;border-radius:20px}.progress{font-size:12px;font-weight:800;color:#6f7468}
+.cluebox{background:#fffdf7;border:1px solid #e8d6b8;border-left:5px solid var(--gold);padding:13px;border-radius:14px;min-height:88px}.clue-meta{font-size:11px;color:var(--green);font-weight:900;letter-spacing:.1em}.clue-text{font-size:15px;font-weight:700;line-height:1.45;margin-top:5px}
+.boardstage{display:flex;align-items:center;gap:9px;padding:8px 0}.boardwrap{flex:1;min-width:0;overflow:auto;padding:15px 4px}.board{display:grid;gap:3px;width:max-content;margin:auto}.cell{width:clamp(27px,5.3vw,43px);height:clamp(27px,5.3vw,43px);border:1px solid #a88b68;border-radius:6px;background:#fffdf8;display:grid;place-items:center;position:relative;font-size:clamp(14px,2.5vw,21px);font-weight:900;box-shadow:0 2px 0 #d6c4a7;cursor:pointer}.cell.off{background:#8b694c;border-color:#8b694c;box-shadow:none;cursor:default}.cell.active{outline:3px solid var(--gold);outline-offset:1px;background:#fff1c7;z-index:1}.cell:active:not(.off):not(.locked){transform:translateY(2px);box-shadow:0 0 0 #d6c4a7;background:#f6dfaa}.cell.locked{background:#dce9d9;border-color:#5f9670;color:#24513f;cursor:not-allowed}.num{position:absolute;top:1px;left:3px;font-size:8px;line-height:1;color:#87623c}.letter{transform:translateY(2px)}
+.keyboard{display:flex;flex-direction:column;gap:6px;margin:12px auto 8px;max-width:620px}.keyrow{display:flex;justify-content:center;gap:5px}.key{flex:1;min-width:0;min-height:43px;border:1px solid #d4bd97;border-radius:9px;background:linear-gradient(#fffdf8,#ead9ba);font-size:clamp(12px,2.3vw,16px);font-weight:900;color:var(--deep);box-shadow:0 3px 0 #c5a77b;cursor:pointer;padding:0 2px}.key:active{transform:translateY(3px);box-shadow:0 0 0 #c5a77b;filter:brightness(.96)}.key.del{flex:0 0 54px;background:#ead0b6;color:#74472e;font-size:19px}.keyrow.home{padding:0 4%}.keyrow.bottom{padding:0 8%}.check{display:block;width:62%;min-height:43px;margin:5px auto 0;border:1px solid #3d7654;border-radius:9px;padding:8px;background:linear-gradient(#4b9068,var(--deep));color:white;font-weight:1000;letter-spacing:.12em;box-shadow:0 3px 0 #173d2e;cursor:pointer}.check:active{transform:translateY(3px);box-shadow:0 0 0 #173d2e}.check:disabled{opacity:.4;box-shadow:none}.helpbtn{flex:0 0 44px;width:44px;height:44px;border:1px solid #c5a36a;border-radius:13px;padding:0;background:linear-gradient(#fff3cf,#e8d19e);color:#654a22;font-size:23px;box-shadow:0 4px 0 #c5a36a;cursor:pointer;align-self:center}.helpbtn:active{transform:translateY(3px);box-shadow:0 0 0 #c5a36a}.helpbtn:disabled{opacity:.4;box-shadow:none}.feedback{text-align:center;min-height:27px;padding-top:10px;font-size:13px;font-weight:800;color:var(--green)}
+.side h2{font-size:15px;margin:0 0 10px;color:var(--deep)}.cluelist{display:grid;gap:7px}.cluegroup-title{font-size:12px;font-weight:1000;letter-spacing:.08em;color:var(--deep);padding:8px 4px 2px;border-bottom:1px solid #e2cfad}.clueitem{width:100%;text-align:left;border:1px solid #e2cfad;background:#fffaf0;border-radius:12px;padding:9px;color:var(--ink);cursor:pointer}.clueitem strong{color:var(--green);font-size:12px}.clueitem span{display:block;font-size:11px;color:#75664f;margin-top:3px}.clueitem.selected{border:2px solid var(--gold);background:#fff1c7}.clueitem.done{background:#e4eddf;border-color:#8eae8e}.hint{font-size:11px;line-height:1.5;color:#79674e;margin-top:12px}
+body::after{content:"";position:fixed;right:16px;bottom:14px;width:76px;height:76px;background:url('https://raw.githubusercontent.com/khusnajulidar/pnata-digital-projects/main/petualangan-huruf-hijaiyah/PNata_Ikon_HQ_4x.png') center/contain no-repeat;opacity:.06;pointer-events:none;z-index:5}
+@media(max-width:760px){body::before{background-position:center center;background-size:cover}.shell{padding:9px}.hero{margin:9px 2px 12px;padding:13px 12px}.layout{grid-template-columns:1fr}.cluelist{grid-template-columns:1fr}.clueitem span{display:block}.main,.side{padding:12px}.boardstage{gap:5px}.helpbtn{flex-basis:40px;width:40px;height:40px}body::after{width:58px;height:58px;right:8px;bottom:8px}}
+.expl{margin-top:10px;background:#fffdf7;border:1px solid #cfe0cf;border-left:5px solid var(--green);border-radius:14px;padding:12px;font-size:13px;line-height:1.5}.expl h3{margin:0 0 4px;font-size:11px;letter-spacing:.1em;color:var(--green)}.expl .src{margin-top:6px;color:#75664f;font-size:12px}
+</style></head><body><div class="shell">
+<header class="top"><button class="back" onclick="history.back()">‹ KEMBALI</button><div class="context" id="ctx"></div></header>
+<section class="hero"><small>EKSPEDISI JEJAK CAHAYA</small><h1>Teka-Teki Silang</h1><p id="sub"></p><label style="display:inline-flex;gap:8px;align-items:center;margin-top:10px;font-size:12px;font-weight:800">PILIH PUZZLE <select id="puzzleSelect" style="padding:8px;border-radius:10px;border:1px solid #c9ae82;background:#fff8eb"></select></label></section>
+<div class="layout"><main class="main"><div class="panelhead"><span class="tag">PETUNJUK AKTIF</span><span class="progress" id="progress">0 / 8 selesai</span></div>
+<section class="cluebox"><div class="clue-meta" id="clueMeta">PILIH PETUNJUK</div><div class="clue-text" id="clueText">Pilih salah satu nomor petunjuk untuk mulai mengisi teka-teki.</div></section>
+<div class="boardstage"><div class="boardwrap"><div class="board" id="board"></div></div><button class="helpbtn" id="help" title="Buka satu huruf" aria-label="Buka satu huruf" disabled>💡</button></div><div class="keyboard" id="keyboard"></div><button class="check" id="check" disabled>PERIKSA</button><div class="feedback" id="feedback" aria-live="polite"></div><section class="expl" id="expl" hidden aria-live="polite"></section></main>
+<aside class="side"><h2>Daftar Petunjuk</h2><div class="cluelist" id="cluelist"></div><div class="hint">Pilih nomor petunjuk, lalu masukkan huruf melalui keyboard di layar. Huruf pada persilangan digunakan bersama.</div></aside></div></div>
+<script>
+const PUZZLES={
+ "pilot-02":{grp:"Wilayah 1",label:"Pilot 02 · 8 petunjuk (Kakak)",ctx:"WILAYAH 1 · KAKAK",sub:"Jejak Rasulullah ﷺ",rows:10,cols:14,clues:[
+ {n:1,d:"down",r:0,c:13,a:"ALALAQ",t:"Nama surah yang ayat-ayat awalnya pertama kali diturunkan kepada Rasulullah ﷺ."},
+ {n:2,d:"across",r:1,c:9,a:"ALFIL",t:"Surah yang menceritakan pasukan bergajah."},
+ {n:3,d:"down",r:0,c:9,a:"BANIHASYIM",t:"Nama bani dari Quraisy yang menjadi asal keluarga Rasulullah ﷺ, sebagaimana disebut dalam hadis Sahih Muslim 2276."},
+ {n:4,d:"across",r:4,c:2,a:"KHADIJAH",t:"Istri Rasulullah ﷺ yang beliau datangi setelah menerima wahyu pertama dan yang menenangkan beliau."},
+ {n:5,d:"across",r:8,c:6,a:"MADINAH",t:"Ke kota inilah Rasulullah ﷺ berhijrah."},
+ {n:6,d:"across",r:6,c:4,a:"QURAISY",t:"Rasulullah ﷺ berasal dari suku Arab yang disebut dalam hadis Sahih Muslim 2276."},
+ {n:7,d:"down",r:1,c:4,a:"HIRA",t:"Di gua inilah Rasulullah ﷺ menyendiri sebelum wahyu pertama datang."},
+ {n:8,d:"across",r:2,c:0,a:"JIBRIL",t:"Malaikat yang dikenal membawa wahyu Al-Qur’an kepada Nabi Muhammad ﷺ."}]},
+ "pilot-01":{grp:"Wilayah 1",label:"Pilot 01 · 5 petunjuk (Adik)",ctx:"WILAYAH 1 · ADIK",sub:"Jejak Rasulullah ﷺ",rows:8,cols:12,clues:[
+ {n:1,d:"down",r:0,c:0,a:"MUHAMMAD",t:"Nama Rasulullah ﷺ yang disebut dalam Surah Muhammad ayat 2."},
+ {n:2,d:"across",r:3,c:0,a:"AMINAH",t:"Nama ibu Rasulullah ﷺ."},
+ {n:3,d:"down",r:0,c:2,a:"YATIM",t:"Dalam Surah Ad-Duha ayat 6, Allah menyebut Nabi ﷺ pernah berada dalam keadaan … ketika kecil."},
+ {n:4,d:"down",r:2,c:4,a:"MAKKAH",t:"Di kota inilah Rasulullah ﷺ dilahirkan."},
+ {n:5,d:"across",r:6,c:4,a:"ABDULLAH",t:"Nama ayah Rasulullah ﷺ."}]}
+};
+Object.assign(PUZZLES,{
+ "w2-adik": {
+  "grp": "Wilayah 2",
+  "label": "W2 · 5 petunjuk (Adik)",
+  "ctx": "WILAYAH 2 · ADIK",
+  "sub": "Keluarga Rasulullah ﷺ",
+  "rows": 8,
+  "cols": 7,
+  "clues": [
+   {
+    "n": 1,
+    "d": "down",
+    "r": 0,
+    "c": 0,
+    "a": "FATIMAH",
+    "t": "Siapakah nama putri Rasulullah ﷺ yang disebut dalam hadis bahwa beliau adalah bagian dari diri Rasulullah ﷺ?",
+    "e": "Fatimah adalah putri Rasulullah ﷺ. Dalam hadis sahih, Rasulullah ﷺ menyatakan Fatimah bagian dari diri beliau.",
+    "s": "Hadis sahih",
+    "x": "Sahih al-Bukhari 3715–3716 / 3767"
+   },
+   {
+    "n": 2,
+    "d": "across",
+    "r": 1,
+    "c": 0,
+    "a": "AISYAH",
+    "t": "Siapakah istri Rasulullah ﷺ yang merupakan putri Abu Bakr?",
+    "e": "Aisyah radhiyallahu ‘anha adalah istri Rasulullah ﷺ dan putri Abu Bakr.",
+    "s": "Hadis sahih",
+    "x": "Sahih al-Bukhari 3662–3663 (hubungan ayah-anak); Kitab an-Nikah dan Kitab al-Manaqib"
+   },
+   {
+    "n": 3,
+    "d": "across",
+    "r": 3,
+    "c": 0,
+    "a": "IBRAHIM",
+    "t": "Siapakah nama putra Rasulullah ﷺ yang wafat ketika masih kecil?",
+    "e": "Ibrahim adalah putra Rasulullah ﷺ yang wafat ketika masih kecil.",
+    "s": "Hadis sahih",
+    "x": "Sahih al-Bukhari 6194–6195"
+   },
+   {
+    "n": 4,
+    "d": "down",
+    "r": 3,
+    "c": 4,
+    "a": "HASAN",
+    "t": "Siapakah cucu Rasulullah ﷺ yang disebut Nabi ﷺ sebagai pemimpin dan diharapkan Allah mendamaikan dua kelompok besar kaum Muslimin melalui dirinya?",
+    "e": "Al-Hasan bin Ali adalah cucu Rasulullah ﷺ melalui putri beliau, Fatimah. Rasulullah ﷺ menyebutnya sebagai pemimpin dan mengabarkan bahwa Allah akan mendamaikan dua kelompok besar kaum Muslimin melalui dirinya.",
+    "s": "Hadis sahih",
+    "x": "Sahih al-Bukhari 3746"
+   },
+   {
+    "n": 5,
+    "d": "across",
+    "r": 6,
+    "c": 0,
+    "a": "HAFSAH",
+    "t": "Siapakah istri Rasulullah ﷺ yang merupakan putri Umar bin al-Khattab?",
+    "e": "Hafsah radhiyallahu ‘anha adalah putri Umar bin al-Khattab dan kemudian menjadi istri Rasulullah ﷺ.",
+    "s": "Hadis sahih",
+    "x": "Sahih al-Bukhari 4005"
+   }
+  ]
+ },
+ "w2-kakak": {
+  "grp": "Wilayah 2",
+  "label": "W2 · 8 petunjuk (Kakak)",
+  "ctx": "WILAYAH 2 · KAKAK",
+  "sub": "Keluarga Rasulullah ﷺ",
+  "rows": 10,
+  "cols": 10,
+  "clues": [
+   {
+    "n": 1,
+    "d": "down",
+    "r": 0,
+    "c": 3,
+    "a": "JUWAYRIYAH",
+    "t": "Siapakah istri Rasulullah ﷺ yang tetap duduk berzikir di tempat salatnya setelah Subuh, lalu Rasulullah ﷺ mengajarkan kepadanya empat kalimat zikir yang sangat besar keutamaannya?",
+    "e": "Setelah salat Subuh, Rasulullah ﷺ meninggalkan Juwayriyah di tempat salatnya. Ketika kembali pada waktu duha, beliau mendapati Juwayriyah masih berzikir dan mengajarkan empat kalimat zikir yang jika ditimbang dengan zikirnya sejak pagi akan lebih berat.",
+    "s": "Hadis sahih",
+    "x": "Sahih Muslim 2726a"
+   },
+   {
+    "n": 2,
+    "d": "down",
+    "r": 0,
+    "c": 8,
+    "a": "RUQAYYAH",
+    "t": "Siapakah putri Rasulullah ﷺ yang menikah dengan Utsman bin Affan sebelum hijrah ke Madinah?",
+    "e": "Ruqayyah adalah putri Rasulullah ﷺ yang menikah dengan Utsman bin Affan dan berhijrah bersamanya ke Habasyah.",
+    "s": "Sirah",
+    "x": "Ibn Hisham, as-Sirah an-Nabawiyyah, ed. F. Wüstenfeld, jilid 1, hlm. 322–323"
+   },
+   {
+    "n": 3,
+    "d": "across",
+    "r": 1,
+    "c": 1,
+    "a": "SAUDAH",
+    "t": "Siapakah istri Rasulullah ﷺ yang dikenal dengan nama Saudah bint Zam‘ah?",
+    "e": "Sahih al-Bukhari 5237 secara eksplisit menyebut Saudah bint Zam'ah dan konteks bahwa ia adalah istri Nabi ﷺ.",
+    "s": "Hadis sahih",
+    "x": "Sahih al-Bukhari 5237"
+   },
+   {
+    "n": 4,
+    "d": "across",
+    "r": 3,
+    "c": 2,
+    "a": "MAIMUNAH",
+    "t": "Siapakah istri Rasulullah ﷺ yang dinikahi pada masa Umratul Qadha?",
+    "e": "Rasulullah ﷺ menikahi Maimunah; riwayat menyebut pernikahan itu pada masa Umratul Qadha.",
+    "s": "Hadis sahih",
+    "x": "Sahih al-Bukhari 4258–4259"
+   },
+   {
+    "n": 5,
+    "d": "down",
+    "r": 4,
+    "c": 0,
+    "a": "RAMLAH",
+    "t": "Siapakah nama asli Ummu Habibah, putri Abu Sufyan yang menjadi salah seorang istri Rasulullah ﷺ?",
+    "e": "Ramlah bint Abi Sufyan dikenal dengan kunyah Umm Habibah. Nama aslinya Ramlah dikutip dari ahli nasab Mus'ab bin Abdullah az-Zubairi. Riwayat pernikahannya di Habasyah (an-Nasa'i 3350) memiliki perbedaan penilaian derajat hadis; jangan disebut disepakati sahih atau hasan.",
+    "s": "Biografi/nasab; hadis dengan perbedaan penilaian",
+    "x": "Mustadrak al-Hakim 6769; Sunan an-Nasa'i 3350"
+   },
+   {
+    "n": 6,
+    "d": "across",
+    "r": 6,
+    "c": 0,
+    "a": "MARIAH",
+    "t": "Siapakah nama perempuan yang menjadi ibu putra Rasulullah ﷺ, Ibrahim?",
+    "e": "Mariah al-Qibthiyyah adalah ibu Ibrahim. Menurut fatwa Lajnah Da'imah, beliau bukan istri melainkan umm walad; karena itu tidak dimasukkan ke daftar istri atau disebut Ummul Mukminin.",
+    "s": "Fatwa ulama",
+    "x": "Fatwa no. 5848, Majmu‘ Fatawa al-Lajnah ad-Da’imah, jilid 18, hlm. 10"
+   },
+   {
+    "n": 7,
+    "d": "down",
+    "r": 6,
+    "c": 5,
+    "a": "HIND",
+    "t": "Siapakah nama asli Umm Salamah, salah seorang istri Rasulullah ﷺ?",
+    "e": "Nama yang masyhur dalam kitab biografi adalah Hind bint Abi Umayyah, dikenal dengan kunyah Umm Salamah. Ada variasi penyebutan nasab ayah pada sumber biografi, sehingga HIND dicatat sebagai nama yang masyhur, bukan klaim bahwa semua sumber sepakat pada seluruh rangkaian nasab.",
+    "s": "Sirah/biografi",
+    "x": "Ibn Hajar, al-Isabah fi Tamyiz ash-Shahabah, entri Umm Salamah/Hind bint Abi Umayyah"
+   },
+   {
+    "n": 8,
+    "d": "across",
+    "r": 8,
+    "c": 2,
+    "a": "ZAINAB",
+    "t": "Siapakah istri Rasulullah ﷺ yang dinikahi setelah Zayd bin Haritsah menceraikannya, dalam peristiwa yang dijelaskan pada Surah Al-Ahzab ayat 37?",
+    "e": "Yang dimaksud adalah Zaynab bint Jahsh. QS. Al-Ahzab 33:37 menjelaskan peristiwa pernikahannya tetapi tidak menyebut nama Zaynab secara eksplisit; nama dan identitasnya ditetapkan melalui sirah/biografi.",
+    "s": "Al-Qur'an (peristiwa) dan sirah/biografi (nama)",
+    "x": "QS. Al-Ahzab [33]:37; Ibn Hajar, al-Isabah fi Tamyiz ash-Shahabah, entri Zaynab bint Jahsh"
+   }
+  ]
+ },
+ "w3-adik": {
+  "grp": "Wilayah 3",
+  "label": "W3 · 5 petunjuk (Adik)",
+  "ctx": "WILAYAH 3 · ADIK",
+  "sub": "Taman Para Shahabat",
+  "rows": 9,
+  "cols": 5,
+  "clues": [
+   {
+    "n": 1,
+    "d": "down",
+    "r": 0,
+    "c": 1,
+    "a": "MUHAJIRUN",
+    "t": "Apa sebutan bagi kaum Muslimin yang berhijrah dari Makkah ke Madinah?",
+    "e": "Al-Muhajirun adalah kaum Muslimin yang berhijrah dari Makkah demi agama mereka.",
+    "s": "Al-Qur'an",
+    "x": "QS. Al-Hasyr [59]:8; QS. At-Tawbah [9]:100"
+   },
+   {
+    "n": 2,
+    "d": "down",
+    "r": 0,
+    "c": 3,
+    "a": "BADR",
+    "t": "Apa nama tempat terjadinya peperangan besar pertama antara kaum Muslimin dan kaum Quraisy?",
+    "e": "Perang Badr adalah peristiwa besar pada masa Rasulullah ﷺ; nama Badr disebut dalam Al-Qur’an.",
+    "s": "Al-Qur'an",
+    "x": "QS. Ali 'Imran [3]:123"
+   },
+   {
+    "n": 3,
+    "d": "across",
+    "r": 2,
+    "c": 0,
+    "a": "UHUD",
+    "t": "Apa nama gunung yang dikenal dalam peristiwa Perang Uhud?",
+    "e": "Uhud adalah nama gunung yang terkait dengan peristiwa Perang Uhud.",
+    "s": "Hadis sahih dan sirah",
+    "x": "Sahih al-Bukhari 4043; kitab sirah"
+   },
+   {
+    "n": 4,
+    "d": "across",
+    "r": 5,
+    "c": 0,
+    "a": "BILAL",
+    "t": "Siapakah shahabat yang diperintahkan Rasulullah ﷺ untuk mengumandangkan azan?",
+    "e": "Rasulullah ﷺ memerintahkan Bilal untuk mengumandangkan azan.",
+    "s": "Hadis sahih",
+    "x": "Sahih al-Bukhari 604"
+   },
+   {
+    "n": 5,
+    "d": "across",
+    "r": 8,
+    "c": 0,
+    "a": "ANSAR",
+    "t": "Apa sebutan bagi kaum Muslimin penduduk Madinah yang menolong kaum Muslimin yang berhijrah dari Makkah?",
+    "e": "Al-Ansar adalah kaum Muslimin Madinah yang menolong dan menyambut kaum Muhajirin.",
+    "s": "Al-Qur'an",
+    "x": "QS. At-Tawbah [9]:100; QS. Al-Hasyr [59]:9"
+   }
+  ]
+ },
+ "w3-kakak": {
+  "grp": "Wilayah 3",
+  "label": "W3 · 8 petunjuk (Kakak)",
+  "ctx": "WILAYAH 3 · KAKAK",
+  "sub": "Taman Para Shahabat",
+  "rows": 10,
+  "cols": 8,
+  "clues": [
+   {
+    "n": 1,
+    "d": "across",
+    "r": 0,
+    "c": 0,
+    "a": "UTHMAN",
+    "t": "Shahabat yang membuat Rasulullah ﷺ merasa malu kepadanya, sampai beliau menyebut bahwa para malaikat pun malu kepadanya.",
+    "e": "Ketika Utsman datang menemui Rasulullah ﷺ, beliau merapikan pakaiannya dan menjelaskan bahwa beliau patut malu kepada orang yang para malaikat pun malu kepadanya.",
+    "s": "Hadis sahih",
+    "x": "Sahih Muslim 2401"
+   },
+   {
+    "n": 2,
+    "d": "down",
+    "r": 0,
+    "c": 4,
+    "a": "ABUUBAIDAH",
+    "t": "Shahabat yang dipilih Rasulullah ﷺ sebagai orang paling tepercaya untuk diutus kepada penduduk Najran.",
+    "e": "Rasulullah ﷺ mengutus Abu Ubaidah bin al-Jarrah kepada penduduk Najran dan menyebutnya sebagai orang yang sangat tepercaya.",
+    "s": "Hadis",
+    "x": "Sunan Ibn Majah 135 (dinilai sahih oleh Darussalam); Jami‘ at-Tirmidhi 3796"
+   },
+   {
+    "n": 3,
+    "d": "down",
+    "r": 1,
+    "c": 6,
+    "a": "JARIR",
+    "t": "Shahabat yang berbaiat kepada Rasulullah ﷺ untuk menegakkan salat, menunaikan zakat, dan memberi nasihat tulus kepada setiap Muslim.",
+    "e": "Jarir bin Abdullah meriwayatkan bahwa ia berbaiat kepada Rasulullah ﷺ untuk menegakkan salat, menunaikan zakat, dan memberi nasihat yang tulus kepada setiap Muslim.",
+    "s": "Hadis sahih",
+    "x": "Sahih al-Bukhari 57"
+   },
+   {
+    "n": 4,
+    "d": "across",
+    "r": 2,
+    "c": 4,
+    "a": "UMAR",
+    "t": "Shahabat yang disebut dalam hadis sahih bahwa setan akan mengambil jalan lain ketika melihatnya berjalan di suatu jalan.",
+    "e": "Dalam hadis sahih, Rasulullah ﷺ menyampaikan bahwa setan mengambil jalan lain ketika melihat Umar berjalan di suatu jalan.",
+    "s": "Hadis sahih",
+    "x": "Sahih al-Bukhari 3294"
+   },
+   {
+    "n": 5,
+    "d": "down",
+    "r": 4,
+    "c": 0,
+    "a": "JABIR",
+    "t": "Shahabat yang untanya sempat kelelahan dalam perjalanan; Rasulullah ﷺ menolong untanya, lalu membeli unta itu dan tetap mengembalikannya kepada pemiliknya.",
+    "e": "Dalam perjalanan bersama Rasulullah ﷺ, unta Jabir kelelahan. Rasulullah ﷺ menolongnya, membeli untanya, lalu mengembalikan unta itu kepada Jabir sekaligus membiarkan harga pembeliannya tetap menjadi miliknya.",
+    "s": "Hadis sahih",
+    "x": "Sahih al-Bukhari 2097"
+   },
+   {
+    "n": 6,
+    "d": "down",
+    "r": 4,
+    "c": 2,
+    "a": "SULAYK",
+    "t": "Shahabat yang datang ke masjid ketika Rasulullah ﷺ sedang berkhutbah Jumat, lalu diperintahkan salat dua rakaat.",
+    "e": "Sulayk al-Ghatafani datang ketika Rasulullah ﷺ sedang berkhutbah Jumat. Beliau memerintahkannya berdiri dan salat dua rakaat. Identitas Sulayk disebut dalam redaksi riwayat Muslim.",
+    "s": "Hadis sahih",
+    "x": "Sahih Muslim 875g"
+   },
+   {
+    "n": 7,
+    "d": "across",
+    "r": 5,
+    "c": 0,
+    "a": "ABUBAKR",
+    "t": "Shahabat yang menemani Rasulullah ﷺ ketika berada di dalam gua saat hijrah, sebagaimana disebut dalam QS. At-Tawbah ayat 40.",
+    "e": "Abu Bakr menemani Rasulullah ﷺ ketika keduanya berada di gua pada peristiwa hijrah.",
+    "s": "Al-Qur'an dan hadis sahih",
+    "x": "QS. At-Tawbah [9]:40; Sahih al-Bukhari 3653"
+   },
+   {
+    "n": 8,
+    "d": "across",
+    "r": 8,
+    "c": 4,
+    "a": "ALI",
+    "t": "Shahabat yang menerima panji pada Perang Khaibar dan Allah memberikan kemenangan melalui tangannya.",
+    "e": "Ali bin Abi Talib menerima panji pada Perang Khaibar; Rasulullah ﷺ menyebut keutamaan mencintai Allah dan Rasul-Nya serta dicintai Allah dan Rasul-Nya.",
+    "s": "Hadis sahih",
+    "x": "Sahih al-Bukhari 4210"
+   }
+  ]
+ }
+});
+const EXPL={"MAKKAH": {"e": "Rasulullah ﷺ berasal dari Makkah. Beliau dilahirkan di kota tersebut.", "s": "Sirah/biografi", "x": "Muhammad Mohar Ali, Sīrat al-Nabī and the Orientalists, bagian “Family Background, Birth and Childhood”"}, "AMINAH": {"e": "Ibu Rasulullah ﷺ bernama Aminah binti Wahb.", "s": "Sirah/biografi", "x": "Muhammad Mohar Ali, Sīrat al-Nabī and the Orientalists, bagian “Family Background, Birth and Childhood”"}, "ABDULLAH": {"e": "Ayah Rasulullah ﷺ bernama Abdullah bin Abdul Muththalib.", "s": "Sirah/biografi dan nasab", "x": "Muhammad Mohar Ali, Sīrat al-Nabī and the Orientalists, bagian “Family Background, Birth and Childhood”"}, "MUHAMMAD": {"e": "Allah menyebut nama Muhammad ﷺ dalam Al-Qur’an. Salah satunya terdapat pada Surah Muhammad ayat 2.", "s": "Al-Qur’an", "x": "QS. Muhammad [47]: 2"}, "YATIM": {"e": "Dalam Surah Ad-Duha ayat 6, Allah mengingatkan Nabi ﷺ bahwa Dia mendapatinya sebagai seorang yatim lalu memberikan perlindungan.", "s": "Al-Qur’an", "x": "QS. Ad-Duha [93]: 6"}, "QURAISY": {"e": "Rasulullah ﷺ berasal dari Quraisy. Dalam hadis sahih, beliau menjelaskan urutan pilihan nasab: Kinanah, Quraisy, Bani Hasyim, kemudian beliau dari Bani Hasyim.", "s": "Hadis sahih", "x": "Sahih Muslim no. 2276"}, "BANIHASYIM": {"e": "Bani Hasyim adalah kabilah/klan dari Quraisy. Rasulullah ﷺ berasal dari Bani Hasyim.", "s": "Hadis sahih", "x": "Sahih Muslim no. 2276"}, "HIRA": {"e": "Rasulullah ﷺ biasa menyendiri di Gua Hira. Di tempat itulah wahyu datang kepada beliau.", "s": "Hadis sahih", "x": "Sahih al-Bukhari no. 3, Kitab Bad’ al-Wahy"}, "JIBRIL": {"e": "Jibril adalah malaikat yang menyampaikan wahyu dengan izin Allah. Al-Qur’an menyebut Jibril dalam QS. Al-Baqarah ayat 97.", "s": "Al-Qur’an", "x": "QS. Al-Baqarah [2]: 97"}, "KHADIJAH": {"e": "Setelah menerima wahyu pertama, Rasulullah ﷺ pulang kepada Khadijah radhiyallahu ‘anha. Beliau menenangkan dan menguatkan Rasulullah ﷺ.", "s": "Hadis sahih", "x": "Sahih al-Bukhari no. 3, Kitab Bad’ al-Wahy"}, "ALALAQ": {"e": "Ayat-ayat awal Surah Al-‘Alaq, yaitu ayat 1–5, merupakan bagian dari wahyu pertama yang diterima Rasulullah ﷺ.", "s": "Al-Qur’an dan hadis sahih", "x": "QS. Al-‘Alaq [96]: 1–5; Sahih al-Bukhari no. 3"}, "MADINAH": {"e": "Rasulullah ﷺ berhijrah dari Makkah ke Madinah. Dalam Sahih al-Bukhari, Madinah disebut sebagai tempat hijrah beliau.", "s": "Hadis sahih", "x": "Sahih al-Bukhari no. 3898; lihat juga no. 3902"}, "ALFIL": {"e": "Surah Al-Fil mengisahkan Ashab al-Fil, yaitu pasukan bergajah. Kisah ini berkaitan dengan peristiwa yang dikenal dalam sejarah Makkah sebelum kelahiran Rasulullah ﷺ.", "s": "Al-Qur’an; konteks peristiwa dijelaskan dalam kitab tafsir dan sirah", "x": "QS. Al-Fil [105]: 1–5"}};["pilot-01","pilot-02"].forEach(id=>PUZZLES[id].clues.forEach(q=>Object.assign(q,EXPL[q.a]||{})));
+function showExpl(q){const el=document.getElementById("expl");if(!q||!q.e){el.hidden=true;return;}el.innerHTML="<h3></h3><div></div><div class=\"src\"></div>";el.children[0].textContent="PENJELASAN · "+q.a;el.children[1].textContent=q.e;el.children[2].textContent="Sumber: "+q.s+" · Rujukan: "+q.x;el.hidden=false;}
+function hideExpl(){document.getElementById("expl").hidden=true;}
+let D=PUZZLES["pilot-02"];
+let cells=new Map(),values=new Map(),locked=new Set(),done=new Set();let active=null,focus=0;
+const K=(r,c)=>r+","+c;
+function buildPuzzle(){cells=new Map();values=new Map();locked=new Set();done=new Set();active=null;focus=0;D.clues.forEach(q=>{q.path=[];const dr=q.d==="down"?1:0,dc=q.d==="across"?1:0;[...q.a].forEach((ch,i)=>{const k=K(q.r+dr*i,q.c+dc*i);q.path.push(k);if(!cells.has(k))cells.set(k,{r:q.r+dr*i,c:q.c+dc*i});});});document.getElementById("ctx").innerHTML="P’NATA DIGITAL LEARNING<br>"+D.ctx;document.getElementById("sub").textContent=D.sub;document.getElementById("progress").textContent="0 / "+D.clues.length+" selesai";document.getElementById("clueMeta").textContent="PILIH PETUNJUK";document.getElementById("clueText").textContent="Pilih salah satu nomor petunjuk untuk mulai mengisi teka-teki.";document.getElementById("feedback").textContent="";hideExpl();render();}
+const V=k=>values.get(k)||"";
+function renderBoard(){const b=document.getElementById("board");b.style.gridTemplateColumns="repeat("+D.cols+",auto)";b.innerHTML="";
+for(let r=0;r<D.rows;r++)for(let c=0;c<D.cols;c++){const k=K(r,c),el=document.createElement("div");el.className="cell"+(cells.has(k)?"":" off");
+if(cells.has(k)){if(locked.has(k))el.classList.add("locked");if(active&&active.path[focus]===k&&!locked.has(k))el.classList.add("active");const ns=D.clues.filter(q=>q.r===r&&q.c===c).map(q=>q.n);el.innerHTML=(ns.length?'<span class="num">'+ns.join("/")+'</span>':"")+'<span class="letter">'+V(k)+'</span>';el.onclick=()=>{if(!locked.has(k)&&active){const i=active.path.indexOf(k);if(i>=0){focus=i;render();}}};}b.appendChild(el);}}
+function renderClues(){const l=document.getElementById("cluelist");l.innerHTML="";[["across","MENDATAR"],["down","MENURUN"]].forEach(([direction,label])=>{const group=D.clues.filter(q=>q.d===direction).sort((a,b)=>a.n-b.n);if(!group.length)return;const heading=document.createElement("div");heading.className="cluegroup-title";heading.textContent=label;l.appendChild(heading);group.forEach(q=>{const x=document.createElement("button");x.className="clueitem"+(active===q?" selected":"")+(done.has(q.n)?" done":"");x.disabled=done.has(q.n);x.innerHTML="<strong>"+q.n+(done.has(q.n)?" ✓":"")+"</strong><span>"+q.t+"</span>";x.onclick=()=>select(q);l.appendChild(x);});});}
+function render(){renderBoard();renderClues();document.getElementById("progress").textContent=done.size+" / "+D.clues.length+" selesai";document.getElementById("check").disabled=!active||active.path.some(k=>!locked.has(k)&&!V(k));document.getElementById("help").disabled=!active||focus>=active.path.length||locked.has(active.path[focus]);if(active){document.getElementById("clueMeta").textContent="PETUNJUK "+active.n+" · "+(active.d==="across"?"MENDATAR":"MENURUN");document.getElementById("clueText").textContent=active.t;}}
+function select(q){active=q;focus=0;while(focus<q.path.length&&locked.has(q.path[focus]))focus++;document.getElementById("feedback").textContent="";render();}
+function advance(){const previous=focus;for(let i=previous+1;i<active.path.length;i++){if(!locked.has(active.path[i])){focus=i;return;}}focus=previous;}
+function put(ch){if(!active)return;while(focus<active.path.length&&locked.has(active.path[focus]))focus++;if(focus>=active.path.length)return;values.set(active.path[focus],ch);advance();render();}
+function del(){if(!active)return;const k=active.path[focus];if(k&&!locked.has(k)){values.delete(k);render();}}
+function help(){if(!active||focus>=active.path.length)return;const k=active.path[focus];if(locked.has(k))return;values.set(k,active.a[focus]);locked.add(k);advance();render();document.getElementById("feedback").textContent="Satu huruf bantuan telah dibuka. Lanjutkan mengisi kotak lainnya.";}
+function check(){if(!active)return;const answer=active.path.map(V).join("");if(active.path.some(k=>!locked.has(k)&&!V(k)))return;
+if(answer===active.a){active.path.forEach(k=>locked.add(k));done.add(active.n);const ok=active;document.getElementById("feedback").textContent="Alhamdulillah, jawaban benar!";const next=D.clues.find(q=>!done.has(q.n));if(next){render();select(next);showExpl(ok);document.getElementById("feedback").textContent="Alhamdulillah, jawaban benar! Lanjutkan ke petunjuk berikutnya.";}else{active=null;render();showExpl(ok);document.getElementById("clueMeta").textContent="SELESAI";document.getElementById("clueText").textContent="Alhamdulillah, semua petunjuk telah diselesaikan!";document.getElementById("feedback").textContent="Petualangan TTS ini selesai.";}}
+else{active.path.forEach(k=>{if(!locked.has(k))values.delete(k);});focus=0;while(focus<active.path.length&&locked.has(active.path[focus]))focus++;render();document.getElementById("feedback").textContent="Belum tepat. Coba periksa lagi, ya!";hideExpl();}}
+const kb=document.getElementById("keyboard");function addKey(row,ch){const b=document.createElement("button");b.type="button";b.className="key";b.textContent=ch;b.setAttribute("aria-label","Huruf "+ch);b.onclick=()=>put(ch);row.appendChild(b);}function addRow(chars,className){const row=document.createElement("div");row.className="keyrow"+(className?" "+className:"");chars.split("").forEach(ch=>addKey(row,ch));kb.appendChild(row);}addRow("QWERTYUIOP","top");addRow("ASDFGHJKL","home");const bottom=document.createElement("div");bottom.className="keyrow bottom";"ZXCVBNM".split("").forEach(ch=>addKey(bottom,ch));const d=document.createElement("button");d.type="button";d.className="key del";d.textContent="⌫";d.setAttribute("aria-label","Hapus huruf");d.title="Hapus huruf";d.onclick=del;bottom.appendChild(d);kb.appendChild(bottom);document.getElementById("check").onclick=check;document.getElementById("help").onclick=help;
+const sel=document.getElementById("puzzleSelect");const groups={};Object.keys(PUZZLES).forEach(id=>{const p=PUZZLES[id];let g=groups[p.grp];if(!g){g=groups[p.grp]=document.createElement("optgroup");g.label=p.grp;}const o=document.createElement("option");o.value=id;o.textContent=p.label;g.appendChild(o);});Object.keys(groups).sort().forEach(k=>sel.appendChild(groups[k]));sel.value="pilot-02";sel.onchange=e=>{D=PUZZLES[e.target.value];buildPuzzle();};buildPuzzle();
+</script></body></html>
