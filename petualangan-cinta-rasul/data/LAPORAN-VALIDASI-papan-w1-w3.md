@@ -5,9 +5,10 @@ Semua keluaran di branch ini adalah draf usulan; belum ditinjau secara visual da
 
 ## Isi branch
 - `prototipe/tts-w1-w3.html` — TTS dengan pemilih puzzle (Pilot 01, Pilot 02, W2 dan W3 untuk Adik dan Kakak) dan panel PENJELASAN.
-- `prototipe/berburu-kata-w1-w3.html` — papan Berburu Kata yang bisa dimainkan (W1, W2, W3 untuk Adik dan Kakak) dan panel PENJELASAN.
+- `prototipe/berburu-kata-w1-w3.html` — papan Berburu Kata yang bisa dimainkan (W1, W2, W3 untuk Adik dan Kakak), panel PENJELASAN, dan tombol 💡 Bantuan dua tingkat.
 - `data/tts/` — 4 puzzle TTS (W2 dan W3).
 - `data/berburu-kata/` — 6 puzzle Berburu Kata (W1, W2, W3).
+- `alat/` — generator kisi (`gen_all.py`) dan data bank (`bank_data.py`).
 - `tts-pilot-02.html` dan berkas lama lainnya tidak diubah.
 
 ## Hasil
@@ -29,6 +30,14 @@ Pemeriksaan TTS: huruf persilangan konsisten, tidak ada kata tak sengaja terbent
 Pemeriksaan Berburu Kata: tiap target ada di koordinat yang tercatat dan muncul tepat satu kali di seluruh 8 arah.
 Uji fungsional di Chromium (emulasi ponsel 390 px dan desktop): semua puzzle di kedua prototipe dapat diselesaikan sampai tuntas; panel penjelasan muncul setelah jawaban benar dan hilang setelah jawaban salah.
 
+## Tombol bantuan Berburu Kata (usulan, menunggu persetujuan)
+- Pemain dapat memilih satu petunjuk di daftar, lalu menekan 💡. Tanpa pilihan, bantuan menarget petunjuk pertama yang belum ditemukan.
+- Tekan pertama: petunjuk menampilkan huruf awal dan jumlah huruf (label amber).
+- Tekan kedua pada petunjuk yang sama: kata ditampilkan (label amber). Tekan ketiga hanya mengingatkan bahwa kata sudah dibuka.
+- Setelah ditemukan, petunjuk yang dibantu berwarna hijau dengan tanda 💡; yang ditemukan tanpa bantuan tanpa tanda.
+- Bantuan di-reset saat berganti puzzle. Jumlah pemakaian bantuan tidak dibatasi dan belum dikaitkan dengan bintang/nilai.
+- Diuji di Chromium: alur dua tingkat, penargetan petunjuk terpilih, penanda 💡, tombol nonaktif setelah semua kata ditemukan, dan reset.
+
 ## Asumsi yang diambil (belum diputuskan di repo)
 1. Arah kata Berburu Kata: Adik hanya kanan dan bawah; Kakak ditambah diagonal bawah-kanan; tidak ada kata terbalik.
 2. Ukuran kisi mengikuti rencana di bank (W1 Adik 8×8, W1 Kakak 12×12, W2 Adik 9×9, W2 Kakak 14×14, W3 Adik 10×10, W3 Kakak 18×18).
@@ -47,6 +56,6 @@ Uji fungsional di Chromium (emulasi ponsel 390 px dan desktop): semua puzzle di 
 - Pada TTS W1, kunci BANIHASYIM dipakai sesuai prototipe Pilot; Bank TTS W1 masih menulis BANUHASYIM di bagian kunci.
 
 ## Keputusan yang menunggu
-- Tombol bantuan Berburu Kata. Usulan: tekan pertama menampilkan huruf awal dan jumlah huruf; tekan kedua menampilkan kata dengan warna berbeda dari jawaban benar.
+- Persetujuan skema tombol bantuan Berburu Kata di atas (termasuk apakah pemakaian bantuan perlu memengaruhi bintang/nilai).
 - Latar: satu bahasa visual dengan variasi lanskap per wilayah (sesuai Visual Master); belum ada keputusan tertulis per jenis permainan.
-- Pemadanan Mockup 05 (tombol Bantuan, layout keyboard) dengan prototipe.
+- Pemadanan Mockup 05 (tombol Bantuan, layout keyboard) dengan prototipe TTS.
