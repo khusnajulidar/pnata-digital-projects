@@ -18,7 +18,7 @@
 |---|---|---|
 | W2-MA-01 | Fatimah az-Zahra | Putri Rasulullah ﷺ yang diberi kabar bahwa beliau akan menjadi anggota keluarga pertama yang menyusul Rasulullah ﷺ setelah wafat beliau. |
 | W2-MA-02 | Hasan bin Ali | Cucu Rasulullah ﷺ yang pernah dicium beliau di hadapan seorang shahabat; peristiwa itu mengajarkan kasih sayang kepada anak. |
-| W2-MA-03 | Husain bin Ali | Cucu Rasulullah ﷺ yang bersama Hasan disebut sebagai pemimpin para pemuda penghuni surga. |
+| W2-MA-03 | Husain bin Ali | Cucu Rasulullah ﷺ yang bersama saudaranya disebut sebagai pemimpin para pemuda penghuni surga. |
 | W2-MA-04 | Ibrahim | Ketika putra Rasulullah ﷺ ini wafat, beliau mengajarkan bahwa mata menangis dan hati bersedih, tetapi lisan tetap mengucapkan yang diridhai Allah. |
 | W2-MA-05 | Aisyah binti Abu Bakr | Istri Rasulullah ﷺ yang kalungnya hilang dalam sebuah perjalanan; ketika rombongan tidak menemukan air, turun ayat tentang tayammum. |
 
@@ -56,7 +56,7 @@
 
 | ID | Tokoh | Petunjuk/kisah |
 |---|---|---|
-| W2-MK-01 | Hafsah binti Umar | Lembaran-lembaran Al-Qur’an yang dikumpulkan pada masa Abu Bakr kemudian disimpan oleh Hafsah setelah wafatnya Umar. |
+| W2-MK-01 | Hafsah binti Umar | Lembaran-lembaran Al-Qur’an yang dikumpulkan pada masa Abu Bakr kemudian disimpan oleh Sahabiah ini setelah wafatnya Umar. |
 | W2-MK-02 | Ummu Salamah | Memberi saran kepada Rasulullah ﷺ pada peristiwa Hudaibiyah ketika para shahabat belum segera melaksanakan perintah tahallul. |
 | W2-MK-03 | Ummu Habibah (Ramlah binti Abi Sufyan) | Istri Rasulullah ﷺ yang akad nikahnya diurus Raja Najasyi ketika ia berada di Habasyah. |
 | W2-MK-04 | Juwayriyah binti al-Harits | Pernikahannya dengan Rasulullah ﷺ menjadi sebab banyak tawanan dari kaumnya dibebaskan oleh kaum Muslimin. |
