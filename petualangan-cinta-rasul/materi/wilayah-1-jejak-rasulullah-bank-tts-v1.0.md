@@ -147,13 +147,13 @@
 | Adik | 4 | MUHAMMAD | Nama Nabi dalam QS. Muhammad: 2 |
 | Adik | 5 | YATIM | Keadaan yang disebut dalam QS. Ad-Duha: 6 |
 | Kakak | 1 | QURAISY | Suku |
-| Kakak | 2 | BANUHASYIM | Klan/kabilah |
+| Kakak | 2 | BANIHASYIM | Klan/kabilah |
 | Kakak | 3 | HIRA | Tempat menyendiri sebelum wahyu |
 | Kakak | 4 | JIBRIL | Malaikat pembawa wahyu |
 | Kakak | 5 | KHADIJAH | Istri yang menenangkan setelah wahyu pertama |
 | Kakak | 6 | ALALAQ | Nama surah ayat-ayat awal wahyu |
 | Kakak | 7 | MADINAH | Kota tujuan hijrah |
-| Kakak | 8 | ALFIL | Nama surah tentang Ashab al-Fil |
+| Kakak | 8 | ALFIL | Nama surah tentang pasukan bergajah |
 
 **Hasil pemeriksaan:**
 - Jumlah Adik: 5 jawaban.
