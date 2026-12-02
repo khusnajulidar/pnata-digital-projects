@@ -45,9 +45,9 @@
 | W1-BK-K3 | SAFA | 4 | Bukit tempat Rasulullah ﷺ menyeru kaum Quraisy secara terbuka setelah turunnya perintah memperingatkan kerabat terdekat. |
 | W1-BK-K4 | ZAMZAM | 6 | Air yang digunakan untuk membasuh dada Rasulullah ﷺ dalam peristiwa Isra. |
 | W1-BK-K5 | AQABAH | 6 | Nama hari/peristiwa yang disebut Rasulullah ﷺ sebagai pengalaman yang sangat berat ketika beliau menawarkan dakwah kepada Ibn Abd Yalil bin Abd Kulal. |
-| W1-BK-K6 | MINBAR | 6 | Tempat yang dibuat untuk Rasulullah ﷺ berkhutbah; setelah beliau menggunakannya, batang kurma yang biasa menjadi tempat beliau berdiri menangis. |
-| W1-BK-K7 | KAABAH | 6 | Bangunan suci di Makkah yang pernah dibangun kembali oleh kaum Quraisy sebelum kenabian. |
-| W1-BK-K8 | BATUHITAM | 9 | Benda yang diletakkan kembali pada tempatnya saat kaum Quraisy membangun ulang Ka'bah; Rasulullah ﷺ ikut menyelesaikan perselisihan tentangnya. |
+| W1-BK-K6 | MIMBAR | 6 | Tempat yang dibuat untuk Rasulullah ﷺ berkhutbah; setelah beliau menggunakannya, batang kurma yang biasa menjadi tempat beliau berdiri menangis. |
+| W1-BK-K7 | KABAH | 6 | Bangunan suci di Makkah yang pernah dibangun kembali oleh kaum Quraisy sebelum kenabian. |
+| W1-BK-K8 | HAJARASWAD | 9 | Benda yang diletakkan kembali pada tempatnya saat kaum Quraisy membangun ulang Ka'bah; Rasulullah ﷺ ikut menyelesaikan perselisihan tentangnya. |
 | W1-BK-K9 | FATH | 4 | Kata yang berarti pembukaan/penaklukan; digunakan untuk menyebut peristiwa masuknya kaum Muslimin ke Makkah pada tahun al-Fath. |
 | W1-BK-K10 | TIGA | 4 | Jumlah malam Rasulullah ﷺ dan Abu Bakr tinggal di gua Thaur. |
 
@@ -56,11 +56,11 @@
 - **AMIR** — Amir bin Fuhairah membawa ternak penghasil susu ke sekitar gua pada malam hari. Rujukan: Sahih al-Bukhari 3905. https://sunnah.com/bukhari:3905
 - **BURAQ** — Dalam hadis tentang Isra dan Mi‘raj, Rasulullah ﷺ dibawa dengan hewan tunggangan yang disebut Buraq. Rujukan: Sahih al-Bukhari 3887. https://sunnah.com/bukhari:3887
 - **ZAMZAM** — Dalam riwayat Isra, dada Rasulullah ﷺ dibasuh dengan air Zamzam. Rujukan: Sahih al-Bukhari 349. https://sunnah.com/bukhari:349
-- **KAABAH** — Rasulullah ﷺ menjelaskan bahwa kaum Quraisy membangun ulang Ka'bah dan tidak mengembalikannya ke seluruh fondasi yang dibangun Nabi Ibrahim. Rujukan: Sahih al-Bukhari 1583. https://sunnah.com/bukhari:1583
-- **BATUHITAM** — Dalam riwayat sirah tentang pembangunan kembali Ka'bah, Rasulullah ﷺ menyelesaikan perselisihan antarkabilah mengenai siapa yang akan meletakkan Hajar Aswad. Rujukan: Ibn Hisham, *as-Sirah an-Nabawiyyah*, bagian pembangunan Ka'bah oleh Quraisy; edisi Guillaume, *The Life of Muhammad*, hlm. 84–87. Ini sumber sirah, bukan hadis sahih.
+- **KABAH** — Rasulullah ﷺ menjelaskan bahwa kaum Quraisy membangun ulang Ka'bah dan tidak mengembalikannya ke seluruh fondasi yang dibangun Nabi Ibrahim. Rujukan: Sahih al-Bukhari 1583. https://sunnah.com/bukhari:1583
+- **HAJARASWAD** — Dalam riwayat sirah tentang pembangunan kembali Ka'bah, Rasulullah ﷺ menyelesaikan perselisihan antarkabilah mengenai siapa yang akan meletakkan Hajar Aswad. Rujukan: Ibn Hisham, *as-Sirah an-Nabawiyyah*, bagian pembangunan Ka'bah oleh Quraisy; edisi Guillaume, *The Life of Muhammad*, hlm. 84–87. Ini sumber sirah, bukan hadis sahih.
 - **SAFA** — Ketika ayat untuk memperingatkan kerabat terdekat turun, Rasulullah ﷺ naik ke bukit Safa dan menyeru berbagai kabilah Quraisy. Rujukan: Sahih al-Bukhari 4770. https://sunnah.com/bukhari:4770
 - **AQABAH** — Dalam jawaban kepada Aisyah tentang hari yang paling berat, Rasulullah ﷺ menyebut peristiwa ketika beliau menawarkan dakwah kepada Ibn Abd Yalil bin Abd Kulal dan tidak mendapat sambutan. Hadis menyebut “hari al-'Aqabah”; jangan menambahkan detail lokasi yang tidak disebutkan dalam teks hadis tanpa rujukan sirah tersendiri. Rujukan: Sahih al-Bukhari 3231. https://sunnah.com/bukhari:3231
-- **MINBAR** — Ketika Rasulullah ﷺ mulai menggunakan mimbar untuk khutbah Jumat, batang kurma yang sebelumnya beliau gunakan menangis. Rujukan: Sahih al-Bukhari 3584. https://sunnah.com/bukhari:3584
+- **MIMBAR** — Ketika Rasulullah ﷺ mulai menggunakan mimbar untuk khutbah Jumat, batang kurma yang sebelumnya beliau gunakan menangis. Rujukan: Sahih al-Bukhari 3584. https://sunnah.com/bukhari:3584
 - **FATH** — Hadis Sahih al-Bukhari 4280 menyebut perjalanan Rasulullah ﷺ pada tahun al-Fath, yaitu tahun pembukaan Makkah. Target FATH menguji nama peristiwanya, bukan rincian pasukan atau jalur masuk. https://sunnah.com/bukhari:4280
 - **TIGA** — Rasulullah ﷺ dan Abu Bakr tinggal di gua Thaur selama tiga malam. Rujukan: Sahih al-Bukhari 3905. https://sunnah.com/bukhari:3905
 
