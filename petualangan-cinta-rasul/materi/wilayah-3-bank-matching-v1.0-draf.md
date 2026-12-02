@@ -70,7 +70,7 @@
 | W3-MK-03 | Usaid bin Hudhair | Ketika membaca Surah Al-Baqarah pada malam hari, kudanya gelisah. Rasulullah ﷺ menjelaskan bahwa para malaikat mendekat karena bacaan Al-Qur'annya. |
 | W3-MK-04 | Abu Hurairah | Beliau mengadukan kepada Rasulullah ﷺ bahwa ia khawatir lupa terhadap banyak hadis. Rasulullah ﷺ memintanya membentangkan kain, lalu beliau berdoa/berbuat sebagaimana disebutkan dalam riwayat; setelah itu Sahabat ini tidak melupakan apa yang didengarnya. |
 | W3-MK-05 | Zaid bin Tsabit | Pada masa Abu Bakar, beliau ditugaskan menelusuri dan mengumpulkan catatan Al-Qur'an setelah banyak penghafal Al-Qur'an gugur dalam Perang Yamamah. |
-| W3-MK-06 | Sa'd bin Abi Waqqash | Beliau menyebut dirinya sebagai orang Arab pertama yang melepaskan anak panah di jalan Allah. |
+| W3-MK-06 | Sa'ad bin Abi Waqqash | Beliau menyebut dirinya sebagai orang Arab pertama yang melepaskan anak panah di jalan Allah. |
 | W3-MK-07 | Ummu Sulaim | Ketika putranya yang baru lahir dibawa kepada Rasulullah ﷺ, beliau melakukan tahnik dengan kurma dan memberi nama anak itu Abdullah. |
 | W3-MK-08 | Hudzaifah bin al-Yaman | Pada Perang Uhud, ayahnya terbunuh tanpa sengaja dalam kekacauan pasukan. Sahabat ini kemudian mendoakan ampunan bagi orang-orang yang membunuh ayahnya. |
 
@@ -109,8 +109,8 @@
 - Rujukan: Sahih al-Bukhari no. 4986.
 - Tautan: https://sunnah.com/bukhari/66/8
 
-**W3-MK-06 — Sa'd bin Abi Waqqash**
-- Penjelasan: Sa'd menyebut dirinya sebagai orang Arab pertama yang melepaskan anak panah di jalan Allah. Riwayat juga menyebut kesulitan hidup yang dialami kaum Muslimin pada masa awal.
+**W3-MK-06 — Sa'ad bin Abi Waqqash**
+- Penjelasan: Sa'ad menyebut dirinya sebagai orang Arab pertama yang melepaskan anak panah di jalan Allah. Riwayat juga menyebut kesulitan hidup yang dialami kaum Muslimin pada masa awal.
 - Jenis sumber: Hadis sahih.
 - Rujukan: Sahih al-Bukhari no. 3728.
 - Tautan: https://sunnah.com/bukhari:3728
