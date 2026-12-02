@@ -23,10 +23,10 @@
 
 | No. | Jawaban grid | Jumlah huruf | Petunjuk untuk pemain |
 |---|---|---:|---|
-| A1 | MAKKAH | 6 | Di kota inilah Rasulullah ﷺ dilahirkan. Apa nama kota itu? |
-| A2 | AMINAH | 6 | Siapakah nama ibu Rasulullah ﷺ? |
-| A3 | ABDULLAH | 8 | Siapakah nama ayah Rasulullah ﷺ? |
-| A4 | MUHAMMAD | 8 | Nama Rasulullah ﷺ yang disebut dalam Surah Muhammad ayat 2 adalah … |
+| A1 | MAKKAH | 6 | Di kota inilah Rasulullah ﷺ dilahirkan. |
+| A2 | AMINAH | 6 | Nama ibu Rasulullah ﷺ. |
+| A3 | ABDULLAH | 8 | Nama ayah Rasulullah ﷺ. |
+| A4 | MUHAMMAD | 8 | Nama Rasulullah ﷺ yang disebut dalam Surah 47 ayat 2. |
 | A5 | YATIM | 5 | Dalam Surah Ad-Duha ayat 6, Allah menyebut Nabi ﷺ pernah berada dalam keadaan … ketika kecil. |
 
 ### Kunci dan penjelasan Adik
@@ -68,14 +68,14 @@
 
 | No. | Jawaban grid | Jumlah huruf | Petunjuk untuk pemain |
 |---|---|---:|---|
-| K1 | QURAISY | 7 | Rasulullah ﷺ berasal dari suku Arab yang disebut dalam hadis Sahih Muslim 2276. Apa nama suku tersebut? |
-| K2 | BANIHASYIM | 10 | Dalam hadis Sahih Muslim 2276, Rasulullah ﷺ disebut berasal dari kabilah Bani … |
-| K3 | HIRA | 4 | Di gua inilah Rasulullah ﷺ menyendiri sebelum wahyu pertama datang. Apa nama gua tersebut? |
-| K4 | JIBRIL | 6 | Malaikat yang dikenal membawa wahyu Al-Qur’an kepada Nabi Muhammad ﷺ adalah … |
-| K5 | KHADIJAH | 8 | Siapakah istri Rasulullah ﷺ yang beliau datangi setelah menerima wahyu pertama dan yang menenangkan beliau? |
-| K6 | ALALAQ | 6 | Nama surah yang ayat-ayat awalnya pertama kali diturunkan kepada Rasulullah ﷺ adalah Surah … |
-| K7 | MADINAH | 7 | Ke kota inilah Rasulullah ﷺ berhijrah dari Makkah. Apa nama kota tersebut? |
-| K8 | ALFIL | 5 | Surah apakah yang menceritakan Ashab al-Fil, yaitu pasukan bergajah? |
+| K1 | QURAISY | 7 | Rasulullah ﷺ berasal dari suku Arab yang disebut dalam hadis Sahih Muslim 2276. |
+| K2 | BANIHASYIM | 10 | Dalam hadis Sahih Muslim 2276, Rasulullah ﷺ disebut berasal dari kabilah ini. |
+| K3 | HIRA | 4 | Di gua inilah Rasulullah ﷺ menyendiri sebelum wahyu pertama datang. |
+| K4 | JIBRIL | 6 | Malaikat yang dikenal membawa wahyu Al-Qur’an kepada Nabi Muhammad ﷺ. |
+| K5 | KHADIJAH | 8 | Istri Rasulullah ﷺ yang beliau datangi setelah menerima wahyu pertama dan yang menenangkan beliau. |
+| K6 | ALALAQ | 6 | Nama surah yang ayat-ayat awalnya pertama kali diturunkan kepada Rasulullah ﷺ. |
+| K7 | MADINAH | 7 | Ke kota inilah Rasulullah ﷺ berhijrah dari Makkah. |
+| K8 | ALFIL | 5 | Surah yang menceritakan pasukan bergajah. |
 
 ### Kunci dan penjelasan Kakak
 
@@ -85,7 +85,7 @@
 - Rujukan: Sahih Muslim no. 2276.
 - Tautan: https://sunnah.com/muslim:2276
 
-**K2 — BANUHASYIM**
+**K2 — BANIHASYIM**
 - Penjelasan: Bani Hasyim adalah kabilah/klan dari Quraisy. Rasulullah ﷺ berasal dari Bani Hasyim.
 - Jenis sumber: Hadis sahih.
 - Rujukan: Sahih Muslim no. 2276.
