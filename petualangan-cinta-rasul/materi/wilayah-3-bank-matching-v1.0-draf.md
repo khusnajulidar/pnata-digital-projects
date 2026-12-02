@@ -22,7 +22,7 @@
 |---|---|---|
 | W3-MA-01 | Abu Talhah al-Anshari (bukan Thalhah bin Ubaidillah) | Pada Perang Uhud, beliau berdiri melindungi Rasulullah ﷺ dengan perisainya. |
 | W3-MA-02 | Ummu Sulaim | Pada Perang Uhud, beliau bersama Aisyah membawa kantong air dan memberi minum orang-orang yang kehausan. |
-| W3-MA-03 | Ukkasyah bin Mihshan | Ketika Rasulullah ﷺ menyebut 70.000 orang masuk surga tanpa hisab, Ukkasyah meminta didoakan agar termasuk di antara mereka. |
+| W3-MA-03 | Ukkasyah bin Mihshan | Ketika Rasulullah ﷺ menyebut 70.000 orang masuk surga tanpa hisab, Sahabat ini meminta didoakan agar termasuk di antara mereka. |
 | W3-MA-04 | Rabi'ah bin Ka'b al-Aslami | Beliau pernah meminta kepada Rasulullah ﷺ agar dapat menemani beliau di surga; Rasulullah ﷺ mengajarkan agar memperbanyak sujud. |
 | W3-MA-05 | Abu Musa al-Asy'ari | Rasulullah ﷺ memuji keindahan suara beliau ketika membaca Al-Qur'an. |
 
@@ -68,11 +68,11 @@
 | W3-MK-01 | Thalhah bin Ubaidillah (bukan Abu Talhah al-Anshari) | Pada Perang Uhud, beliau melindungi Rasulullah ﷺ dengan tangannya hingga tangannya mengalami cedera berat. |
 | W3-MK-02 | Nu'man bin Basyir | Ayahnya pernah memberinya hadiah khusus. Setelah Rasulullah ﷺ ditanya tentang hal itu, beliau memerintahkan agar orang tua berlaku adil kepada anak-anaknya. |
 | W3-MK-03 | Usaid bin Hudhair | Ketika membaca Surah Al-Baqarah pada malam hari, kudanya gelisah. Rasulullah ﷺ menjelaskan bahwa para malaikat mendekat karena bacaan Al-Qur'annya. |
-| W3-MK-04 | Abu Hurairah | Beliau mengadukan kepada Rasulullah ﷺ bahwa ia khawatir lupa terhadap banyak hadis. Rasulullah ﷺ memintanya membentangkan kain, lalu beliau berdoa/berbuat sebagaimana disebutkan dalam riwayat; setelah itu Abu Hurairah tidak melupakan apa yang didengarnya. |
+| W3-MK-04 | Abu Hurairah | Beliau mengadukan kepada Rasulullah ﷺ bahwa ia khawatir lupa terhadap banyak hadis. Rasulullah ﷺ memintanya membentangkan kain, lalu beliau berdoa/berbuat sebagaimana disebutkan dalam riwayat; setelah itu Sahabat ini tidak melupakan apa yang didengarnya. |
 | W3-MK-05 | Zaid bin Tsabit | Pada masa Abu Bakar, beliau ditugaskan menelusuri dan mengumpulkan catatan Al-Qur'an setelah banyak penghafal Al-Qur'an gugur dalam Perang Yamamah. |
 | W3-MK-06 | Sa'd bin Abi Waqqash | Beliau menyebut dirinya sebagai orang Arab pertama yang melepaskan anak panah di jalan Allah. |
 | W3-MK-07 | Ummu Sulaim | Ketika putranya yang baru lahir dibawa kepada Rasulullah ﷺ, beliau melakukan tahnik dengan kurma dan memberi nama anak itu Abdullah. |
-| W3-MK-08 | Hudzaifah bin al-Yaman | Pada Perang Uhud, ayahnya terbunuh tanpa sengaja dalam kekacauan pasukan. Hudzaifah kemudian mendoakan ampunan bagi orang-orang yang membunuh ayahnya. |
+| W3-MK-08 | Hudzaifah bin al-Yaman | Pada Perang Uhud, ayahnya terbunuh tanpa sengaja dalam kekacauan pasukan. Sahabat ini kemudian mendoakan ampunan bagi orang-orang yang membunuh ayahnya. |
 
 ### Penjelasan dan rujukan Kakak
 
