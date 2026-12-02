@@ -16,7 +16,7 @@
 
 | ID | Tokoh | Petunjuk/kisah |
 |---|---|---|
-| W1-MA-01 | Bilal bin Rabah | Rasulullah ﷺ pernah mendengar suara langkah sandalnya di surga. Bilal menjelaskan amalan yang ia harapkan pahalanya: setiap selesai berwudu, ia mengerjakan salat yang dimudahkan baginya. |
+| W1-MA-01 | Bilal bin Rabah | Rasulullah ﷺ pernah mendengar suara langkah sandalnya di surga. Sahabat ini menjelaskan amalan yang ia harapkan pahalanya: setiap selesai berwudu, ia mengerjakan salat yang dimudahkan baginya. |
 | W1-MA-02 | Khadijah binti Khuwaylid | Allah mengirim salam kepadanya melalui Jibril dan memberinya kabar gembira tentang rumah di surga. |
 | W1-MA-03 | Tsumamah bin Utsal | Setelah dibebaskan dari ikatan di masjid, ia mandi lalu kembali dan menyatakan masuk Islam. |
 | W1-MA-04 | Thufail bin Amr ad-Dausi | Ketika kaumnya belum menerima Islam, Rasulullah ﷺ justru berdoa agar Allah memberi mereka petunjuk. |
@@ -63,13 +63,13 @@
 
 | ID | Tokoh | Petunjuk/kisah |
 |---|---|---|
-| W1-MK-01 | Abu Bakr ash-Shiddiq | Rasulullah ﷺ menyebut bahwa seandainya beliau mengambil seorang khalil dari umatnya, Abu Bakr akan menjadi orang itu. |
+| W1-MK-01 | Abu Bakr ash-Shiddiq | Rasulullah ﷺ menyebut bahwa seandainya beliau mengambil seorang khalil dari umatnya, Sahabat ini akan menjadi orang itu. |
 | W1-MK-02 | Abdullah bin Mas'ud | Rasulullah ﷺ memintanya membacakan Al-Qur'an. Saat mendengar ayat tentang kesaksian pada hari kiamat, Nabi ﷺ menangis. |
 | W1-MK-03 | Adi bin Hatim | Rasulullah ﷺ menyampaikan kabar tentang masa ketika seorang perempuan dapat bepergian dari al-Hirah ke Ka'bah dengan aman. |
-| W1-MK-04 | Dihyah al-Kalbi | Rasulullah ﷺ mengirim surat kepada Heraclius, penguasa Romawi; surat itu dibawa oleh Dihyah al-Kalbi kepada penguasa Busra untuk diteruskan kepada Heraclius. |
-| W1-MK-05 | Ali bin Abi Thalib | Ketika Rasulullah ﷺ berangkat ke Tabuk dan meninggalkannya di Madinah, beliau menghibur Ali dengan perumpamaan Harun terhadap Musa, serta menegaskan tidak ada nabi setelah beliau. |
+| W1-MK-04 | Dihyah al-Kalbi | Rasulullah ﷺ mengirim surat kepada Heraclius, penguasa Romawi; surat itu dibawa oleh seorang Sahabat kepada penguasa Busra untuk diteruskan kepada Heraclius. |
+| W1-MK-05 | Ali bin Abi Thalib | Ketika Rasulullah ﷺ berangkat ke Tabuk dan meninggalkannya di Madinah, beliau menghibur Sahabat ini dengan perumpamaan Harun terhadap Musa, serta menegaskan tidak ada nabi setelah beliau. |
 | W1-MK-06 | Mu'adz bin Jabal | Rasulullah ﷺ mengutusnya ke Yaman dan memberinya arahan tentang urutan dakwah serta kewajiban yang disampaikan kepada penduduk di sana. |
-| W1-MK-07 | Jarir bin Abdullah al-Bajali | Rasulullah ﷺ memintanya menangani Dzul Khalashah, tempat yang diagungkan pada masa jahiliah. Jarir berangkat bersama 150 penunggang kuda. |
+| W1-MK-07 | Jarir bin Abdullah al-Bajali | Rasulullah ﷺ memintanya menangani Dzul Khalashah, tempat yang diagungkan pada masa jahiliah. Sahabat ini berangkat bersama 150 penunggang kuda. |
 | W1-MK-08 | Utsman bin Affan | Ia membeli dan menggali sumur Rumah serta membantu menyiapkan pasukan dalam Perang Tabuk. |
 
 ### Penjelasan dan sumber Kakak
