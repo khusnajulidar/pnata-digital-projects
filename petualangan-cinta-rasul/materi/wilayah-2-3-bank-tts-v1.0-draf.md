@@ -13,11 +13,11 @@
 
 | ID | Jawaban grid | Huruf | Petunjuk |
 |---|---|---:|---|
-| W2-A1 | FATIMAH | 7 | Siapakah nama putri Rasulullah ﷺ yang disebut dalam hadis bahwa beliau adalah bagian dari diri Rasulullah ﷺ? |
-| W2-A2 | IBRAHIM | 7 | Siapakah nama putra Rasulullah ﷺ yang wafat ketika masih kecil? |
-| W2-A3 | HASAN | 5 | Siapakah cucu Rasulullah ﷺ yang disebut Nabi ﷺ sebagai pemimpin dan diharapkan Allah mendamaikan dua kelompok besar kaum Muslimin melalui dirinya? |
-| W2-A4 | AISYAH | 6 | Siapakah istri Rasulullah ﷺ yang merupakan putri Abu Bakr? |
-| W2-A5 | HAFSAH | 6 | Siapakah istri Rasulullah ﷺ yang merupakan putri Umar bin al-Khattab? |
+| W2-A1 | FATIMAH | 7 | Nama putri Rasulullah ﷺ yang disebut dalam hadis bahwa beliau adalah bagian dari diri Rasulullah ﷺ. |
+| W2-A2 | IBRAHIM | 7 | Nama putra Rasulullah ﷺ yang wafat ketika masih kecil. |
+| W2-A3 | HASAN | 5 | Cucu Rasulullah ﷺ yang disebut Nabi ﷺ sebagai pemimpin dan diharapkan Allah mendamaikan dua kelompok besar kaum Muslimin melalui dirinya. |
+| W2-A4 | AISYAH | 6 | Istri Rasulullah ﷺ yang merupakan putri Abu Bakr. |
+| W2-A5 | HAFSAH | 6 | Istri Rasulullah ﷺ yang merupakan putri Umar bin al-Khattab. |
 
 ### Kunci dan penjelasan
 - **W2-A1 FATIMAH** — Fatimah adalah putri Rasulullah ﷺ. Dalam hadis sahih, Rasulullah ﷺ menyatakan Fatimah bagian dari diri beliau. Rujukan: Sahih al-Bukhari 3715–3716 / 3767. https://sunnah.com/bukhari:3715
@@ -30,19 +30,19 @@
 
 | ID | Jawaban grid | Huruf | Petunjuk |
 |---|---|---:|---|
-| W2-K1 | MAIMUNAH | 8 | Siapakah istri Rasulullah ﷺ yang dinikahi pada masa Umratul Qadha? |
-| W2-K2 | HIND | 4 | Siapakah nama asli Umm Salamah, salah seorang istri Rasulullah ﷺ? |
-| W2-K3 | RAMLAH | 6 | Siapakah nama asli Ummu Habibah, putri Abu Sufyan yang menjadi salah seorang istri Rasulullah ﷺ? |
-| W2-K4 | ZAINAB | 6 | Siapakah istri Rasulullah ﷺ yang dinikahi setelah Zayd bin Haritsah menceraikannya, dalam peristiwa yang dijelaskan pada Surah Al-Ahzab ayat 37? |
-| W2-K5 | JUWAYRIYAH | 10 | Siapakah istri Rasulullah ﷺ yang tetap duduk berzikir di tempat salatnya setelah Subuh, lalu Rasulullah ﷺ mengajarkan kepadanya empat kalimat zikir yang sangat besar keutamaannya? |
-| W2-K6 | SAUDAH | 6 | Siapakah istri Rasulullah ﷺ yang dikenal dengan nama Saudah bint Zam‘ah? |
-| W2-K7 | MARIAH | 6 | Siapakah nama perempuan yang menjadi ibu putra Rasulullah ﷺ, Ibrahim? |
-| W2-K8 | RUQAYYAH | 8 | Siapakah putri Rasulullah ﷺ yang menikah dengan Utsman bin Affan sebelum hijrah ke Madinah? |
+| W2-K1 | MAIMUNAH | 8 | Istri Rasulullah ﷺ yang dinikahi pada masa Umratul Qadha. |
+| W2-K2 | HINDUN | 6 | Nama asli Ummu Salamah, salah seorang istri Rasulullah ﷺ. |
+| W2-K3 | RAMLAH | 6 | Nama asli Ummu Habibah, putri Abu Sufyan yang menjadi salah seorang istri Rasulullah ﷺ. |
+| W2-K4 | ZAINAB | 6 | Istri Rasulullah ﷺ yang dinikahi setelah Zayd bin Haritsah menceraikannya, dalam peristiwa yang dijelaskan pada Surah Al-Ahzab ayat 37. |
+| W2-K5 | JUWAYRIYAH | 10 | Istri Rasulullah ﷺ yang tetap duduk berzikir di tempat salatnya setelah Subuh, lalu Rasulullah ﷺ mengajarkan kepadanya empat kalimat zikir yang sangat besar keutamaannya. |
+| W2-K6 | SAUDAH | 6 | Wanita yang dinikahi oleh Nabi ﷺ setelah Khadijah. |
+| W2-K7 | MARIAH | 6 | Nama perempuan yang menjadi ibu putra Rasulullah ﷺ, Ibrahim. |
+| W2-K8 | RUQAYYAH | 8 | Putri Rasulullah ﷺ yang menikah dengan Utsman bin Affan sebelum hijrah ke Madinah. |
 
 ### Catatan penting Paket Kakak
 Paket ini masih memerlukan pembakuan ejaan dan pemeriksaan rujukan biografi sebelum dinyatakan final. Beberapa nama/relasi keluarga ditetapkan melalui kitab sirah/biografi, bukan hadis sahih yang eksplisit. Karena itu:
 - **W2-K1 MAIMUNAH**: Rasulullah ﷺ menikahi Maimunah; riwayat menyebut pernikahan itu pada masa Umratul Qadha. Rujukan: Sahih al-Bukhari 4258–4259; https://sunnah.com/bukhari:4258
-- **W2-K2 HIND**: Nama yang masyhur dalam kitab-kitab biografi adalah Hind bint Abi Umayyah, dikenal dengan kunyah Umm Salamah. Ada variasi dalam penyebutan nama ayah/garis nasab (sebagian sumber menyebut Hind bint Suhayl), sehingga catat bentuk target HIND sebagai nama yang masyhur, bukan klaim bahwa semua sumber sepakat pada seluruh rangkaian nasab. Rujukan biografi: Ibn Hajar, *al-Isabah fi Tamyiz ash-Shahabah*, entri Umm Salamah/Hind bint Abi Umayyah. Bentuk Hind bint Abi Umayyah adalah nama yang masyhur; rincian nasab ayah perlu dicatat dengan hati-hati karena terdapat variasi dalam sumber biografi. Ini tetap sumber biografi/perawi, bukan hadis yang secara eksplisit menuturkan nama lahirnya.
+- **W2-K2 HINDUN**: Nama yang masyhur dalam kitab-kitab biografi adalah Hindun bint Abi Umayyah, dikenal dengan kunyah Ummu Salamah. Ada variasi dalam penyebutan nama ayah/garis nasab (sebagian sumber menyebut Hindun binti Suhayl), sehingga catat bentuk target HINDUN sebagai nama yang masyhur, bukan klaim bahwa semua sumber sepakat pada seluruh rangkaian nasab. Rujukan biografi: Ibn Hajar, *al-Isabah fi Tamyiz ash-Shahabah*, entri Ummu Salamah/Hindun binti Abi Umayyah. Bentuk Hindun binti Abi Umayyah adalah nama yang masyhur; rincian nasab ayah perlu dicatat dengan hati-hati karena terdapat variasi dalam sumber biografi. Ini tetap sumber biografi/perawi, bukan hadis yang secara eksplisit menuturkan nama lahirnya.
 - **W2-K3 RAMLAH**: Ramlah bint Abi Sufyan dikenal dengan kunyah Umm Habibah. Mustadrak al-Hakim no. 6769 mengutip ahli nasab Mus'ab bin Abdullah az-Zubairi yang menyebut nama aslinya Ramlah; Sunan an-Nasa'i no. 3350 meriwayatkan pernikahannya ketika berada di Habasyah. Catat bahwa riwayat pernikahan an-Nasa'i no. 3350 memiliki perbedaan penilaian derajat hadis (al-Albani menilainya sahih; Abu Ghuddah juga menilainya sahih; Darussalam pada halaman Sunnah.com mencantumkan daif; Zubair Ali Zai menilainya daif. Karena terdapat perbedaan penilaian, jangan menyebut riwayat ini disepakati sahih atau hasan).
 - **W2-K4 ZAINAB**: yang dimaksud adalah Zaynab bint Jahsh. QS. Al-Ahzab [33]:37 menjelaskan peristiwa pernikahannya dengan Rasulullah ﷺ setelah Zayd bin Haritsah menceraikannya, tetapi ayat tersebut tidak menyebut nama Zaynab secara eksplisit. Nama dan identitasnya ditetapkan melalui kitab sirah/biografi, misalnya Ibn Hajar, *al-Isabah fi Tamyiz ash-Shahabah*, entri Zaynab bint Jahsh. Rujukan ayat hanya untuk peristiwa; nama tokoh berasal dari sumber biografi. https://quran.com/33/37
 - **W2-K5 JUWAYRIYAH**: setelah salat Subuh, Rasulullah ﷺ meninggalkan Juwayriyah di tempat salatnya. Ketika kembali pada waktu duha, beliau mendapati Juwayriyah masih duduk berzikir dan mengajarkan empat kalimat zikir yang jika ditimbang dengan zikirnya sejak pagi akan lebih berat. Rujukan: Sahih Muslim 2726a. https://sunnah.com/muslim:2726a. Kisah pembebasan tawanan Bani al-Mustaliq tetap digunakan pada Matching Wilayah 2 dengan rujukan Sunan Abi Dawud 3931, sehingga fakta itu tidak berulang lintas mode.
@@ -60,15 +60,15 @@ Paket ini masih memerlukan pembakuan ejaan dan pemeriksaan rujukan biografi sebe
 
 | ID | Jawaban grid | Huruf | Petunjuk |
 |---|---|---:|---|
-| W3-A1 | ANSAR | 5 | Apa sebutan bagi kaum Muslimin penduduk Madinah yang menolong kaum Muslimin yang berhijrah dari Makkah? |
-| W3-A2 | MUHAJIRUN | 9 | Apa sebutan bagi kaum Muslimin yang berhijrah dari Makkah ke Madinah? |
-| W3-A3 | BILAL | 5 | Siapakah shahabat yang diperintahkan Rasulullah ﷺ untuk mengumandangkan azan? |
-| W3-A4 | BADR | 4 | Apa nama tempat terjadinya peperangan besar pertama antara kaum Muslimin dan kaum Quraisy? |
-| W3-A5 | UHUD | 4 | Apa nama gunung yang dikenal dalam peristiwa Perang Uhud? |
+| W3-A1 | ANSAR | 5 | Sebutan bagi kaum Muslimin penduduk Madinah yang menolong kaum Muslimin yang berhijrah dari Makkah. |
+| W3-A2 | MUHAJIRIN | 9 | Sebutan bagi kaum Muslimin yang berhijrah dari Makkah ke Madinah. |
+| W3-A3 | BILAL | 5 | Shahabat yang diperintahkan Rasulullah ﷺ untuk mengumandangkan azan. |
+| W3-A4 | BADR | 4 | Nama tempat terjadinya peperangan besar pertama antara kaum Muslimin dan kaum Quraisy. |
+| W3-A5 | UHUD | 4 | Nama gunung yang dikenal dalam peristiwa perang. |
 
 ### Kunci dan penjelasan
 - **W3-A1 ANSAR** — Al-Ansar adalah kaum Muslimin Madinah yang menolong dan menyambut kaum Muhajirin. Rujukan: QS. At-Tawbah [9]:100 dan QS. Al-Hasyr [59]:9. https://quran.com/9/100 ; https://quran.com/59/9
-- **W3-A2 MUHAJIRUN** — Al-Muhajirun adalah kaum Muslimin yang berhijrah dari Makkah demi agama mereka. Rujukan: QS. Al-Hasyr [59]:8 dan QS. At-Tawbah [9]:100. https://quran.com/59/8
+- **W3-A2 MUHAJIRIN** — Al-Muhajirin adalah kaum Muslimin yang berhijrah dari Makkah demi agama mereka. Rujukan: QS. Al-Hasyr [59]:8 dan QS. At-Tawbah [9]:100. https://quran.com/59/8
 - **W3-A3 BILAL** — Rasulullah ﷺ memerintahkan Bilal untuk mengumandangkan azan. Rujukan: Sahih al-Bukhari 604. https://sunnah.com/bukhari:604
 - **W3-A4 BADR** — Perang Badr adalah peristiwa besar pada masa Rasulullah ﷺ; nama Badr disebut dalam Al-Qur’an. Rujukan: QS. Ali 'Imran [3]:123. https://quran.com/3/123
 - **W3-A5 UHUD** — Uhud adalah nama gunung yang terkait dengan peristiwa Perang Uhud. Rujukan: Sahih al-Bukhari 4043 dan kitab sirah. https://sunnah.com/bukhari:4043
@@ -77,9 +77,9 @@ Paket ini masih memerlukan pembakuan ejaan dan pemeriksaan rujukan biografi sebe
 
 | ID | Jawaban grid | Huruf | Petunjuk |
 |---|---|---:|---|
-| W3-K1 | ABUBAKR | 7 | Shahabat yang menemani Rasulullah ﷺ ketika berada di dalam gua saat hijrah, sebagaimana disebut dalam QS. At-Tawbah ayat 40. |
+| W3-K1 | ABUBAKAR | 8 | Shahabat yang menemani Rasulullah ﷺ ketika berada di dalam gua saat hijrah, sebagaimana disebut dalam QS. At-Tawbah ayat 40. |
 | W3-K2 | UMAR | 4 | Shahabat yang disebut dalam hadis sahih bahwa setan akan mengambil jalan lain ketika melihatnya berjalan di suatu jalan. |
-| W3-K3 | UTHMAN | 6 | Shahabat yang membuat Rasulullah ﷺ merasa malu kepadanya, sampai beliau menyebut bahwa para malaikat pun malu kepadanya. |
+| W3-K3 | UTSMAN | 6 | Shahabat yang membuat Rasulullah ﷺ merasa malu kepadanya, sampai beliau menyebut bahwa para malaikat pun malu kepadanya. |
 | W3-K4 | ALI | 3 | Shahabat yang menerima panji pada Perang Khaibar dan Allah memberikan kemenangan melalui tangannya. |
 | W3-K5 | ABUUBAIDAH | 10 | Shahabat yang dipilih Rasulullah ﷺ sebagai orang paling tepercaya untuk diutus kepada penduduk Najran. |
 | W3-K6 | JARIR | 5 | Shahabat yang berbaiat kepada Rasulullah ﷺ untuk menegakkan salat, menunaikan zakat, dan memberi nasihat tulus kepada setiap Muslim. |
@@ -87,9 +87,9 @@ Paket ini masih memerlukan pembakuan ejaan dan pemeriksaan rujukan biografi sebe
 | W3-K8 | SULAYK | 6 | Shahabat yang datang ke masjid ketika Rasulullah ﷺ sedang berkhutbah Jumat, lalu diperintahkan salat dua rakaat. |
 
 ### Kunci dan penjelasan
-- **W3-K1 ABUBAKR** — Abu Bakr menemani Rasulullah ﷺ ketika keduanya berada di gua pada peristiwa hijrah. Rujukan: QS. At-Tawbah [9]:40; Sahih al-Bukhari 3653. https://quran.com/9/40 ; https://sunnah.com/bukhari:3653
+- **W3-K1 ABUBAKAR** — Abu Bakar menemani Rasulullah ﷺ ketika keduanya berada di gua pada peristiwa hijrah. Rujukan: QS. At-Tawbah [9]:40; Sahih al-Bukhari 3653. https://quran.com/9/40 ; https://sunnah.com/bukhari:3653
 - **W3-K2 UMAR** — Dalam hadis sahih, Rasulullah ﷺ menyampaikan bahwa setan mengambil jalan lain ketika melihat Umar berjalan di suatu jalan. Rujukan: Sahih al-Bukhari 3294. https://sunnah.com/bukhari:3294
-- **W3-K3 UTHMAN** — Ketika Utsman datang menemui Rasulullah ﷺ, beliau merapikan pakaiannya. Beliau menjelaskan bahwa beliau patut malu kepada orang yang para malaikat pun malu kepadanya. Rujukan: Sahih Muslim no. 2401. https://sunnah.com/muslim:2401
+- **W3-K3 UTSMAN** — Ketika Utsman datang menemui Rasulullah ﷺ, beliau merapikan pakaiannya. Beliau menjelaskan bahwa beliau patut malu kepada orang yang para malaikat pun malu kepadanya. Rujukan: Sahih Muslim no. 2401. https://sunnah.com/muslim:2401
 - **W3-K4 ALI** — Ali bin Abi Talib menerima panji pada Perang Khaibar; Rasulullah ﷺ menyebut keutamaan mencintai Allah dan Rasul-Nya serta dicintai Allah dan Rasul-Nya. Rujukan: Sahih al-Bukhari 4210. https://sunnah.com/bukhari:4210
 - **W3-K5 ABUUBAIDAH** — Rasulullah ﷺ mengutus Abu Ubaidah bin al-Jarrah kepada penduduk Najran dan menyebutnya sebagai orang yang sangat tepercaya. Rujukan: Sunan Ibn Majah 135 (dinilai sahih oleh Darussalam) dan Jami‘ at-Tirmidhi 3796. https://sunnah.com/ibnmajah:135 ; https://sunnah.com/tirmidhi:3796
 - **W3-K6 JARIR** — Jarir bin Abdullah meriwayatkan bahwa ia berbaiat kepada Rasulullah ﷺ untuk menegakkan salat, menunaikan zakat, dan memberi nasihat yang tulus kepada setiap Muslim. Rujukan: Sahih al-Bukhari 57. https://sunnah.com/bukhari:57
