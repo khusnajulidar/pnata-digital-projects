@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "1.0",
+  "puzzleId": "wilayah-3-kakak-berburu-kata",
+  "title": "Berburu Kata — Taman Para Sahabat",
+  "region": 3,
+  "profile": "kakak",
+  "source": {
+    "bank": "wilayah-3-bank-berburu-kata-v1.0-draf.md (bagian C)",
+    "generator": "gen_all.py",
+    "seed": 20261128,
+    "note": "Kisi dihasilkan otomatis dari bank materi."
+  },
+  "grid": {
+    "rows": 18,
+    "columns": 18,
+    "indexBase": 0
+  },
+  "letters": [
+    "ATOYAWKBGSIYOBAHKY",
+    "LMEHBJRGVFMAIDSNKU",
+    "YTBZDSEBDHSNUIDIAM",
+    "ATSHUDZAUFUAKIJIQM",
+    "BUASLMWGAIHSHDJQZU",
+    "UMMHLSMUMHABAKHMAH",
+    "ASDRAHVALUIILCNLBA",
+    "YAUAHMNOHUBNIYNNAR",
+    "YABHBKUNURANDHUJBA",
+    "UDAMIUBKWGDADUUUAM",
+    "BBBMNZHDUAADIDIGFB",
+    "IIVHSHVUDWERHZUUUU",
+    "MNMHAMGFRGEZUAPQKS",
+    "EMFSLMQHAAAOCIRILA",
+    "LUAGAAPBVAIAXFPQBL",
+    "LAIAMBGQNMARAAAISM",
+    "LDAHEONSHWONAHCUDA",
+    "IHJMXJVBNIVCKHKRIN"
+  ],
+  "allowedDirections": [
+    "kanan",
+    "bawah",
+    "diagonal-bawah-kanan"
+  ],
+  "words": [
+    {
+      "id": "W3-BK-K01",
+      "answer": "ABDULLAHBINSALAM",
+      "text": "Sahabat yang mengajukan tiga pertanyaan kepada Rasulullah ﷺ, termasuk tentang tanda pertama Kiamat dan makanan pertama penghuni Surga.",
+      "explanation": "Abdullah bin Salam bertanya tentang tiga perkara yang menjadi tanda kenabian. Setelah Rasulullah ﷺ menjawab, ia bersaksi bahwa beliau adalah utusan Allah.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih al-Bukhari 3329 (penomoran lain: 3938)",
+      "start": {
+        "row": 0,
+        "column": 4
+      },
+      "direction": "bawah",
+      "length": 16,
+      "end": {
+        "row": 15,
+        "column": 4
+      }
+    },
+    {
+      "id": "W3-BK-K02",
+      "answer": "SAADBINMUADH",
+      "text": "Sahabat Anshar yang wafat dan Rasulullah ﷺ mengabarkan bahwa Arsy Ar-Rahman berguncang karena wafatnya.",
+      "explanation": "Sa'd bin Mu'adh radhiyallahu 'anhu memiliki keutamaan besar. Jabir meriwayatkan sabda Rasulullah ﷺ tentang berguncangnya Arsy karena wafat Sa'd.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih al-Bukhari 3803",
+      "start": {
+        "row": 6,
+        "column": 1
+      },
+      "direction": "bawah",
+      "length": 12,
+      "end": {
+        "row": 17,
+        "column": 1
+      }
+    },
+    {
+      "id": "W3-BK-K03",
+      "answer": "UMMUHARAM",
+      "text": "Sahabiyah yang meminta Rasulullah ﷺ mendoakannya agar termasuk rombongan umat yang berlayar di laut untuk berjihad.",
+      "explanation": "Ummu Haram binti Milhan meminta doa tersebut. Rasulullah ﷺ mengabarkan bahwa ia termasuk golongan yang pertama; hadis menyebut ia kemudian ikut berlayar pada masa Mu'awiyah.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih al-Bukhari 2788–2789",
+      "start": {
+        "row": 1,
+        "column": 17
+      },
+      "direction": "bawah",
+      "length": 9,
+      "end": {
+        "row": 9,
+        "column": 17
+      }
+    },
+    {
+      "id": "W3-BK-K04",
+      "answer": "ABUHURAIRAH",
+      "text": "Sahabat yang meminta Rasulullah ﷺ mendoakan ibunya agar mendapat hidayah; setelah itu ibunya masuk Islam.",
+      "explanation": "Abu Hurairah radhiyallahu 'anhu pulang setelah mendengar doa Rasulullah ﷺ. Ia mendapati ibunya telah bersyahadat.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih Muslim 2491",
+      "start": {
+        "row": 7,
+        "column": 3
+      },
+      "direction": "diagonal-bawah-kanan",
+      "length": 11,
+      "end": {
+        "row": 17,
+        "column": 13
+      }
+    },
+    {
+      "id": "W3-BK-K05",
+      "answer": "HUDZAIFAH",
+      "text": "Sahabat yang diberi tahu Rasulullah ﷺ tentang sejumlah orang munafik tertentu.",
+      "explanation": "Hudzaifah bin al-Yaman memiliki pengetahuan khusus tentang sejumlah nama orang munafik yang diberitahukan Rasulullah ﷺ kepadanya.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih al-Bukhari 3743; konteks tambahan no. 4658",
+      "start": {
+        "row": 8,
+        "column": 13
+      },
+      "direction": "bawah",
+      "length": 9,
+      "end": {
+        "row": 16,
+        "column": 13
+      }
+    },
+    {
+      "id": "W3-BK-K06",
+      "answer": "SALMAN",
+      "text": "Sahabat yang menyebut dirinya berasal dari Ram-Hurmuz, sebuah daerah di Persia.",
+      "explanation": "Salman al-Farisi radhiyallahu 'anhu berasal dari Persia. Dalam Sahih al-Bukhari ia menyebut dirinya berasal dari Ram-Hurmuz.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih al-Bukhari 3947",
+      "start": {
+        "row": 12,
+        "column": 17
+      },
+      "direction": "bawah",
+      "length": 6,
+      "end": {
+        "row": 17,
+        "column": 17
+      }
+    },
+    {
+      "id": "W3-BK-K07",
+      "answer": "SUHAIB",
+      "text": "Sahabat yang menjelaskan bahwa dirinya pernah diculik ketika masih kecil sehingga tidak mengaku berasal dari ayah yang bukan ayah kandungnya.",
+      "explanation": "Suhaib ar-Rumi menjelaskan bahwa ia tidak mengaku kepada selain ayah kandungnya dan mengatakan bahwa ia pernah diculik ketika kecil.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih al-Bukhari 2219",
+      "start": {
+        "row": 2,
+        "column": 10
+      },
+      "direction": "bawah",
+      "length": 6,
+      "end": {
+        "row": 7,
+        "column": 10
+      }
+    },
+    {
+      "id": "W3-BK-K08",
+      "answer": "KHALID",
+      "text": "Panglima yang mengambil alih panji dalam Perang Mu'tah setelah tiga pemegang panji sebelumnya gugur.",
+      "explanation": "Khalid bin al-Walid mengambil panji setelah Zayd bin Haritsah, Ja'far bin Abi Thalib, dan Abdullah bin Rawahah gugur. Dalam hadis, Rasulullah ﷺ menyebutnya sebagai salah satu pedang Allah.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih al-Bukhari 3757",
+      "start": {
+        "row": 3,
+        "column": 12
+      },
+      "direction": "bawah",
+      "length": 6,
+      "end": {
+        "row": 8,
+        "column": 12
+      }
+    },
+    {
+      "id": "W3-BK-K09",
+      "answer": "ABUAYYUB",
+      "text": "Sahabat Anshar yang rumahnya menjadi tempat Rasulullah ﷺ singgah ketika tiba di Madinah.",
+      "explanation": "Abu Ayyub al-Anshari menyambut Rasulullah ﷺ di rumahnya ketika beliau tiba di Madinah.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih al-Bukhari 3932",
+      "start": {
+        "row": 3,
+        "column": 0
+      },
+      "direction": "bawah",
+      "length": 8,
+      "end": {
+        "row": 10,
+        "column": 0
+      }
+    },
+    {
+      "id": "W3-BK-K10",
+      "answer": "ANASBINNADR",
+      "text": "Sahabat yang tidak mengikuti Perang Badar dan bertekad akan menunjukkan kesungguhannya jika mendapat kesempatan berperang.",
+      "explanation": "Anas bin an-Nadr, paman Anas bin Malik, kemudian ikut dalam Perang Uhud dan gugur di sana. Riwayat menyebut keteguhan tekadnya.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih al-Bukhari 2805–2806",
+      "start": {
+        "row": 1,
+        "column": 11
+      },
+      "direction": "bawah",
+      "length": 11,
+      "end": {
+        "row": 11,
+        "column": 11
+      }
+    }
+  ],
+  "implementationNotes": [
+    "Koordinat memakai indeks mulai dari 0; start adalah huruf pertama kata.",
+    "Arah kata dibatasi sesuai profil (Adik: kanan/bawah; Kakak: ditambah diagonal bawah-kanan); tidak ada kata terbalik.",
+    "Tiap target muncul tepat sejumlah kemunculannya dalam daftar (umumnya satu kali; kata kembar seperti ZAINAB dua kali) pada kisi di seluruh 8 arah (divalidasi)."
+  ],
+  "status": "draft-grid-from-bank; pending visual QA and bank audit",
+  "validation": {
+    "issues": [],
+    "targetCount": 10,
+    "allTargetsAppearExactlyOnce": true,
+    "targetLetterShare": 0.29
+  }
+}

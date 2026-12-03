@@ -1,0 +1,156 @@
+{
+  "schemaVersion": "1.0",
+  "puzzleId": "wilayah-1-adik-tts",
+  "title": "Teka-Teki Silang — Jejak Rasulullah ﷺ",
+  "region": 1,
+  "profile": "adik",
+  "source": {
+    "bank": "wilayah-1-jejak-rasulullah-bank-tts-v1.0.md (bagian B)",
+    "generator": "gen_all.py",
+    "seed": 20261128,
+    "note": "Kisi dihasilkan otomatis dari bank materi; redaksi petunjuk disalin dari bank."
+  },
+  "grid": {
+    "rows": 8,
+    "columns": 8,
+    "indexBase": 0
+  },
+  "clues": [
+    {
+      "number": 1,
+      "id": "W1-A5",
+      "direction": "down",
+      "row": 0,
+      "column": 0,
+      "answer": "YATIM",
+      "expectedLength": 5,
+      "text": "Dalam Surah Ad-Duha ayat 6, Allah menyebut Nabi ﷺ pernah berada dalam keadaan … ketika kecil.",
+      "explanation": "Dalam Surah Ad-Duha ayat 6, Allah mengingatkan Nabi ﷺ bahwa Dia mendapatinya sebagai seorang yatim lalu memberikan perlindungan.",
+      "sourceType": "Al-Qur’an",
+      "reference": "QS. Ad-Duha [93]: 6"
+    },
+    {
+      "number": 2,
+      "id": "W1-A4",
+      "direction": "down",
+      "row": 0,
+      "column": 3,
+      "answer": "MUHAMMAD",
+      "expectedLength": 8,
+      "text": "Nama Rasulullah ﷺ yang disebut dalam Surah 47 ayat 2.",
+      "explanation": "Allah menyebut nama Muhammad ﷺ dalam Al-Qur’an. Salah satunya terdapat pada Surah Muhammad ayat 2.",
+      "sourceType": "Al-Qur’an",
+      "reference": "QS. Muhammad [47]: 2"
+    },
+    {
+      "number": 3,
+      "id": "W1-A1",
+      "direction": "down",
+      "row": 0,
+      "column": 6,
+      "answer": "MAKKAH",
+      "expectedLength": 6,
+      "text": "Di kota inilah Rasulullah ﷺ dilahirkan.",
+      "explanation": "Rasulullah ﷺ berasal dari Makkah. Beliau dilahirkan di kota tersebut.",
+      "sourceType": "Sirah/biografi",
+      "reference": "Muhammad Mohar Ali, Sīrat al-Nabī and the Orientalists, bagian “Family Background, Birth and Childhood”"
+    },
+    {
+      "number": 4,
+      "id": "W1-A3",
+      "direction": "across",
+      "row": 1,
+      "column": 0,
+      "answer": "ABDULLAH",
+      "expectedLength": 8,
+      "text": "Nama ayah Rasulullah ﷺ.",
+      "explanation": "Ayah Rasulullah ﷺ bernama Abdullah bin Abdul Muththalib.",
+      "sourceType": "Sirah/biografi dan nasab",
+      "reference": "Muhammad Mohar Ali, Sīrat al-Nabī and the Orientalists, bagian “Family Background, Birth and Childhood”"
+    },
+    {
+      "number": 5,
+      "id": "W1-A2",
+      "direction": "across",
+      "row": 4,
+      "column": 2,
+      "answer": "AMINAH",
+      "expectedLength": 6,
+      "text": "Nama ibu Rasulullah ﷺ.",
+      "explanation": "Ibu Rasulullah ﷺ bernama Aminah binti Wahb.",
+      "sourceType": "Sirah/biografi",
+      "reference": "Muhammad Mohar Ali, Sīrat al-Nabī and the Orientalists, bagian “Family Background, Birth and Childhood”"
+    }
+  ],
+  "solutionGrid": [
+    "Y..M..M.",
+    "ABDULLAH",
+    "T..H..K.",
+    "I..A..K.",
+    "M.AMINAH",
+    "...M..H.",
+    "...A....",
+    "...D...."
+  ],
+  "answerNormalization": {
+    "removeSpaces": true,
+    "removeHyphens": true,
+    "uppercase": true
+  },
+  "implementationNotes": [
+    "Koordinat row dan column menggunakan indeks mulai dari 0.",
+    "Sel aktif dibentuk dari lintasan jawaban; '.' pada solutionGrid adalah sel nonaktif.",
+    "Huruf pada persilangan adalah satu sel bersama, bukan dua input terpisah.",
+    "Nomor petunjuk ditampilkan pada sel awal; tidak ada dua kata yang mulai di sel yang sama."
+  ],
+  "status": "draft-grid-from-bank; pending visual QA and bank audit",
+  "validation": {
+    "activeCells": 28,
+    "crossingCells": [
+      {
+        "cell": "1,0",
+        "letter": "A",
+        "clues": [
+          1,
+          4
+        ]
+      },
+      {
+        "cell": "1,3",
+        "letter": "U",
+        "clues": [
+          2,
+          4
+        ]
+      },
+      {
+        "cell": "1,6",
+        "letter": "A",
+        "clues": [
+          3,
+          4
+        ]
+      },
+      {
+        "cell": "4,3",
+        "letter": "M",
+        "clues": [
+          2,
+          5
+        ]
+      },
+      {
+        "cell": "4,6",
+        "letter": "A",
+        "clues": [
+          3,
+          5
+        ]
+      }
+    ],
+    "issues": [],
+    "allCluePathsWithinBounds": true,
+    "connected": true,
+    "noUnintendedWords": true
+  }
+}
