@@ -1,0 +1,238 @@
+{
+  "schemaVersion": "1.0",
+  "puzzleId": "wilayah-3-kakak-misi-khusus",
+  "title": "Misi Khusus — Sepuluh Sahabat yang Dikabarkan Masuk Surga",
+  "region": 3,
+  "profile": "kakak",
+  "source": {
+    "bank": "Rancangan misi khusus (audit akhir gabungan §6); draf 3 Des 2026",
+    "generator": "gen_all.py",
+    "seed": 20268128,
+    "note": "Kisi dihasilkan otomatis dari bank materi."
+  },
+  "grid": {
+    "rows": 18,
+    "columns": 18,
+    "indexBase": 0
+  },
+  "letters": [
+    "SNSLGWTSQIKAVDHRMD",
+    "RUADZBQRIABBUDJADA",
+    "URAQUIBHSBSTQEXBBB",
+    "UIDHBWONFUNUMNJDHU",
+    "IWBTAWZWAULXGFAUHB",
+    "DHIEIRRAWBYHRERRKA",
+    "IMNURBLBZALDNIIRAK",
+    "UMAREPRIWIAASSYAJA",
+    "AIBFDZQGSDYLYBQHCR",
+    "RKIZRFASWAGIHHYMAA",
+    "BAWAYLIPAHHFBMSAUR",
+    "ZMAUSAIDBINZAIDNUU",
+    "EFQZZZBBRIISRREBXD",
+    "FYQFUBIVAGACAASIKA",
+    "RGAAUYPBUAAKAIUNBQ",
+    "NKSTHALHAHKAWMUAUN",
+    "DKHPJAZRMNIAZAUUOA",
+    "WDTBFFQUTSMANKQFHR"
+  ],
+  "allowedDirections": [
+    "kanan",
+    "bawah",
+    "diagonal-bawah-kanan"
+  ],
+  "words": [
+    {
+      "id": "M3-K01",
+      "answer": "ABUBAKAR",
+      "text": "Khalifah pertama, digelari ash-Shiddiq.",
+      "explanation": "Abu Bakar ash-Shiddiq menjadi khalifah pertama setelah wafatnya Rasulullah ﷺ. Beliau termasuk sepuluh sahabat yang dikabarkan masuk surga (al-‘Asyrah al-Mubasysyarun bil-Jannah).",
+      "sourceType": "Hadis sahih dan sirah/biografi",
+      "reference": "Sunan Abu Dawud 4649; Jami‘ at-Tirmidhi 3747–3748; kitab sirah/biografi untuk gelar dan peran",
+      "start": {
+        "row": 1,
+        "column": 17
+      },
+      "direction": "bawah",
+      "length": 8,
+      "end": {
+        "row": 8,
+        "column": 17
+      }
+    },
+    {
+      "id": "M3-K02",
+      "answer": "UMAR",
+      "text": "Khalifah kedua, digelari al-Faruq.",
+      "explanation": "Umar bin al-Khattab menjadi khalifah kedua dan digelari al-Faruq. Beliau termasuk sepuluh sahabat yang dikabarkan masuk surga (al-‘Asyrah al-Mubasysyarun bil-Jannah).",
+      "sourceType": "Hadis sahih dan sirah/biografi",
+      "reference": "Sunan Abu Dawud 4649; Jami‘ at-Tirmidhi 3747–3748; kitab sirah/biografi untuk gelar dan peran",
+      "start": {
+        "row": 7,
+        "column": 0
+      },
+      "direction": "kanan",
+      "length": 4,
+      "end": {
+        "row": 7,
+        "column": 3
+      }
+    },
+    {
+      "id": "M3-K03",
+      "answer": "UTSMAN",
+      "text": "Khalifah ketiga, digelari Dzun Nurain.",
+      "explanation": "Utsman bin Affan menjadi khalifah ketiga dan digelari Dzun Nurain. Beliau termasuk sepuluh sahabat yang dikabarkan masuk surga (al-‘Asyrah al-Mubasysyarun bil-Jannah).",
+      "sourceType": "Hadis sahih dan sirah/biografi",
+      "reference": "Sunan Abu Dawud 4649; Jami‘ at-Tirmidhi 3747–3748; kitab sirah/biografi untuk gelar dan peran",
+      "start": {
+        "row": 17,
+        "column": 7
+      },
+      "direction": "kanan",
+      "length": 6,
+      "end": {
+        "row": 17,
+        "column": 12
+      }
+    },
+    {
+      "id": "M3-K04",
+      "answer": "ALI",
+      "text": "Khalifah keempat, sepupu sekaligus menantu Rasulullah ﷺ.",
+      "explanation": "Ali bin Abi Thalib menjadi khalifah keempat. Beliau termasuk sepuluh sahabat yang dikabarkan masuk surga (al-‘Asyrah al-Mubasysyarun bil-Jannah).",
+      "sourceType": "Hadis sahih dan sirah/biografi",
+      "reference": "Sunan Abu Dawud 4649; Jami‘ at-Tirmidhi 3747–3748; kitab sirah/biografi untuk gelar dan peran",
+      "start": {
+        "row": 7,
+        "column": 11
+      },
+      "direction": "bawah",
+      "length": 3,
+      "end": {
+        "row": 9,
+        "column": 11
+      }
+    },
+    {
+      "id": "M3-K05",
+      "answer": "THALHAH",
+      "text": "Sahabat dari Quraisy; namanya mirip Abu Talhah al-Anshari, tetapi keduanya orang berbeda.",
+      "explanation": "Thalhah bin Ubaidillah adalah sahabat dari Quraisy dan berbeda dari Abu Talhah al-Anshari. Beliau termasuk sepuluh sahabat yang dikabarkan masuk surga (al-‘Asyrah al-Mubasysyarun bil-Jannah).",
+      "sourceType": "Hadis sahih dan sirah/biografi",
+      "reference": "Sunan Abu Dawud 4649; Jami‘ at-Tirmidhi 3747–3748; kitab sirah/biografi untuk gelar dan peran",
+      "start": {
+        "row": 15,
+        "column": 3
+      },
+      "direction": "kanan",
+      "length": 7,
+      "end": {
+        "row": 15,
+        "column": 9
+      }
+    },
+    {
+      "id": "M3-K06",
+      "answer": "ZUBAIR",
+      "text": "Putra Safiyyah, bibi Rasulullah ﷺ.",
+      "explanation": "Zubair bin al-Awwam adalah putra Safiyyah binti Abdul Muththalib, bibi Rasulullah ﷺ. Beliau termasuk sepuluh sahabat yang dikabarkan masuk surga (al-‘Asyrah al-Mubasysyarun bil-Jannah).",
+      "sourceType": "Hadis sahih dan sirah/biografi",
+      "reference": "Sunan Abu Dawud 4649; Jami‘ at-Tirmidhi 3747–3748; kitab sirah/biografi untuk gelar dan peran",
+      "start": {
+        "row": 1,
+        "column": 4
+      },
+      "direction": "bawah",
+      "length": 6,
+      "end": {
+        "row": 6,
+        "column": 4
+      }
+    },
+    {
+      "id": "M3-K07",
+      "answer": "ABDURRAHMANBINAUF",
+      "text": "Sahabat pedagang yang terkenal dermawan.",
+      "explanation": "Abdurrahman bin Auf dikenal sebagai pedagang yang dermawan. Beliau termasuk sepuluh sahabat yang dikabarkan masuk surga (al-‘Asyrah al-Mubasysyarun bil-Jannah).",
+      "sourceType": "Hadis sahih dan sirah/biografi",
+      "reference": "Sunan Abu Dawud 4649; Jami‘ at-Tirmidhi 3747–3748; kitab sirah/biografi untuk gelar dan peran",
+      "start": {
+        "row": 1,
+        "column": 15
+      },
+      "direction": "bawah",
+      "length": 17,
+      "end": {
+        "row": 17,
+        "column": 15
+      }
+    },
+    {
+      "id": "M3-K08",
+      "answer": "SAADBINABIWAQQASH",
+      "text": "Panglima pasukan Muslimin pada Perang Qadisiyyah.",
+      "explanation": "Sa'd bin Abi Waqqash memimpin pasukan Muslimin pada Perang Qadisiyyah. Beliau termasuk sepuluh sahabat yang dikabarkan masuk surga (al-‘Asyrah al-Mubasysyarun bil-Jannah).",
+      "sourceType": "Hadis sahih dan sirah/biografi",
+      "reference": "Sunan Abu Dawud 4649; Jami‘ at-Tirmidhi 3747–3748; kitab sirah/biografi untuk gelar dan peran",
+      "start": {
+        "row": 0,
+        "column": 2
+      },
+      "direction": "bawah",
+      "length": 17,
+      "end": {
+        "row": 16,
+        "column": 2
+      }
+    },
+    {
+      "id": "M3-K09",
+      "answer": "SAIDBINZAID",
+      "text": "Sahabat yang menjadi ipar Umar bin al-Khattab.",
+      "explanation": "Sa'id bin Zaid adalah ipar Umar bin al-Khattab. Beliau termasuk sepuluh sahabat yang dikabarkan masuk surga (al-‘Asyrah al-Mubasysyarun bil-Jannah).",
+      "sourceType": "Hadis sahih dan sirah/biografi",
+      "reference": "Sunan Abu Dawud 4649; Jami‘ at-Tirmidhi 3747–3748; kitab sirah/biografi untuk gelar dan peran",
+      "start": {
+        "row": 11,
+        "column": 4
+      },
+      "direction": "kanan",
+      "length": 11,
+      "end": {
+        "row": 11,
+        "column": 14
+      }
+    },
+    {
+      "id": "M3-K10",
+      "answer": "ABUUBAIDAH",
+      "text": "Panglima pasukan Muslimin di Syam yang wafat dalam wabah Amwas.",
+      "explanation": "Abu Ubaidah bin al-Jarrah memimpin pasukan Muslimin di Syam dan wafat dalam wabah Amwas. Beliau termasuk sepuluh sahabat yang dikabarkan masuk surga (al-‘Asyrah al-Mubasysyarun bil-Jannah).",
+      "sourceType": "Hadis sahih dan sirah/biografi",
+      "reference": "Sunan Abu Dawud 4649; Jami‘ at-Tirmidhi 3747–3748; kitab sirah/biografi untuk gelar dan peran",
+      "start": {
+        "row": 1,
+        "column": 9
+      },
+      "direction": "bawah",
+      "length": 10,
+      "end": {
+        "row": 10,
+        "column": 9
+      }
+    }
+  ],
+  "implementationNotes": [
+    "Koordinat memakai indeks mulai dari 0; start adalah huruf pertama kata.",
+    "Arah kata dibatasi sesuai profil (Adik: kanan/bawah; Kakak: ditambah diagonal bawah-kanan); tidak ada kata terbalik.",
+    "Tiap target muncul tepat sejumlah kemunculannya dalam daftar (umumnya satu kali; kata kembar seperti ZAINAB dua kali) pada kisi di seluruh 8 arah (divalidasi)."
+  ],
+  "status": "draft-grid-from-bank; pending visual QA and bank audit",
+  "intro": "Misi Khusus! Rasulullah ﷺ mengabarkan sepuluh sahabat akan masuk surga. Temukan nama-nama mereka.",
+  "validation": {
+    "issues": [],
+    "targetCount": 10,
+    "allTargetsAppearExactlyOnce": true,
+    "targetLetterShare": 0.275
+  }
+}

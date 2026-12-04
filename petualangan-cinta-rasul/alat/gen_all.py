@@ -1,10 +1,9 @@
 # -*- coding: utf-8 -*-
 import json, os, random, sys
-from bank_data import TTS, BK
+from bank_data import TTS, BK, BKX
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else "out"
 SEED = 20261128
-WNAME = {"2": "Keluarga Rasulullah ﷺ", "3": "Taman Para Shahabat"}
 
 # ------------------------------------------------------------ TTS
 def valid_place(cells, word, r0, c0, d):
@@ -88,6 +87,13 @@ def normalize(placed, transpose_to_portrait=True):
         R, C = dims(pl)
     return pl, R, C
 
+def active_cells(pl):
+    s = set()
+    for _, a, r, c, d in pl:
+        for k in range(len(a)):
+            s.add((r + (k if d == "down" else 0), c + (k if d == "across" else 0)))
+    return s
+
 def score(pl, R, C):
     starts = [(r, c) for _, _, r, c, _ in pl]
     if len(set(starts)) != len(starts):
@@ -97,13 +103,6 @@ def score(pl, R, C):
     if nacross < 2 or len(pl) - nacross < 2:
         return None
     return (max(R, C), R * C, -ncross)
-
-def active_cells(pl):
-    s = set()
-    for _, a, r, c, d in pl:
-        for k in range(len(a)):
-            s.add((r + (k if d == "down" else 0), c + (k if d == "across" else 0)))
-    return s
 
 def solve_layout(words):
     best = None
@@ -135,7 +134,6 @@ def validate_tts(puz):
                 issues.append(f"konflik huruf di {r},{c}")
             g[(r, c)] = ch
             wordcells.setdefault((r, c), []).append(cl["number"])
-    # run huruf >=2 harus sama dengan kata yang ditempatkan
     declared = {(cl["row"], cl["column"], cl["direction"], cl["answer"]) for cl in puz["clues"]}
     found = set()
     for r in range(R):
@@ -158,7 +156,6 @@ def validate_tts(puz):
             else: r += 1
     if found != declared:
         issues.append(f"kata tak terdeklarasi: {sorted(found - declared)}; hilang: {sorted(declared - found)}")
-    # konektivitas
     cells = set(g); seen = set(); stack = [next(iter(cells))]
     while stack:
         x = stack.pop()
@@ -200,14 +197,11 @@ def make_tts(key, spec):
             cc = cl["column"] + (k if cl["direction"] == "across" else 0)
             grid[rr][cc] = ch
     puz = dict(
-        schemaVersion="1.0",
-        puzzleId=f"wilayah-{wil}-{prof}-tts",
-        title=spec["title"],
+        schemaVersion="1.0", puzzleId=f"wilayah-{wil}-{prof}-tts", title=spec["title"],
         region=int(wil), profile=prof,
         source=dict(bank=spec["bank"], generator="gen_all.py", seed=SEED,
-                    note="Kisi dihasilkan otomatis dari bank materi v1.0; redaksi petunjuk disalin dari bank."),
-        grid=dict(rows=R, columns=C, indexBase=0),
-        clues=clues,
+                    note="Kisi dihasilkan otomatis dari bank materi; redaksi petunjuk disalin dari bank."),
+        grid=dict(rows=R, columns=C, indexBase=0), clues=clues,
         solutionGrid=["".join(r) for r in grid],
         answerNormalization=dict(removeSpaces=True, removeHyphens=True, uppercase=True),
         implementationNotes=[
@@ -215,9 +209,8 @@ def make_tts(key, spec):
             "Sel aktif dibentuk dari lintasan jawaban; '.' pada solutionGrid adalah sel nonaktif.",
             "Huruf pada persilangan adalah satu sel bersama, bukan dua input terpisah.",
             "Nomor petunjuk ditampilkan pada sel awal; tidak ada dua kata yang mulai di sel yang sama.",
-            "Tata letak ini usulan generator dan belum ditinjau secara visual atau diuji di browser/ponsel.",
         ],
-        status="draft-grid-from-locked-bank-v1.0; pending visual QA and bank audit",
+        status="draft-grid-from-bank; pending visual QA and bank audit",
     )
     puz["validation"] = validate_tts(puz)
     return puz
@@ -238,13 +231,15 @@ def count_occ(grid, N, word):
                     n += 1
     return n
 
-def make_bk(key, spec, seed_off=0):
+def make_bk(key, spec, seed_off=0, kind="berburu-kata"):
     wil, prof = key
     N = spec["size"]
     dirs = DIRS_ADIK if prof == "adik" else DIRS_KAKAK
     words = [(i[0], i[1]) for i in spec["items"]]
     for _, w in words: assert len(w) <= N, (w, N)
     pool = "".join(w for _, w in words)
+    mult = {}
+    for _, w in words: mult[w] = mult.get(w, 0) + 1
     for attempt in range(2000):
         rng = random.Random(SEED + seed_off + attempt)
         grid = [[None] * N for _ in range(N)]
@@ -267,11 +262,10 @@ def make_bk(key, spec, seed_off=0):
             for c in range(N):
                 if grid[r][c] is None:
                     grid[r][c] = rng.choice(pool) if rng.random() < 0.4 else rng.choice(letters)
-        if all(count_occ(grid, N, w) == 1 for _, w in words):
+        if all(count_occ(grid, N, w) == mult[w] for _, w in words):
             break
     else:
         raise RuntimeError(f"gagal {key}")
-    info = {i[0]: i for i in spec["items"]}
     order = {p[0]: p for p in placements}
     items = []
     for it in spec["items"]:
@@ -281,45 +275,71 @@ def make_bk(key, spec, seed_off=0):
                           start=dict(row=r, column=c), direction=dn, length=len(w),
                           end=dict(row=r + dr * (len(w) - 1), column=c + dc * (len(w) - 1))))
     puz = dict(
-        schemaVersion="1.0",
-        puzzleId=f"wilayah-{wil}-{prof}-berburu-kata",
+        schemaVersion="1.0", puzzleId=f"wilayah-{wil}-{prof}-{kind}",
         title=spec["title"], region=int(wil), profile=prof,
         source=dict(bank=spec["bank"], generator="gen_all.py", seed=SEED + seed_off + attempt,
-                    note="Kisi dihasilkan otomatis dari bank materi v1.0."),
+                    note="Kisi dihasilkan otomatis dari bank materi."),
         grid=dict(rows=N, columns=N, indexBase=0),
-        letters=["".join(r) for r in grid],
-        allowedDirections=list(dirs),
-        words=items,
+        letters=["".join(r) for r in grid], allowedDirections=list(dirs), words=items,
         implementationNotes=[
             "Koordinat memakai indeks mulai dari 0; start adalah huruf pertama kata.",
             "Arah kata dibatasi sesuai profil (Adik: kanan/bawah; Kakak: ditambah diagonal bawah-kanan); tidak ada kata terbalik.",
-            "Tiap target muncul tepat satu kali pada kisi di seluruh 8 arah (divalidasi).",
-            "Tata letak ini usulan generator dan belum ditinjau secara visual atau diuji di browser/ponsel.",
+            "Tiap target muncul tepat sejumlah kemunculannya dalam daftar (umumnya satu kali; kata kembar seperti ZAINAB dua kali) pada kisi di seluruh 8 arah (divalidasi).",
         ],
-        status="draft-grid-from-locked-bank-v1.0; pending visual QA and bank audit",
+        status="draft-grid-from-bank; pending visual QA and bank audit",
     )
-    # validasi mandiri dari JSON
     g = puz["letters"]; issues = []
     for w in items:
         dr, dc = dirs[w["direction"]]
         s = "".join(g[w["start"]["row"] + dr * k][w["start"]["column"] + dc * k] for k in range(w["length"]))
         if s != w["answer"]: issues.append(f"{w['id']} tidak cocok pada koordinat")
-        if count_occ([list(x) for x in g], N, w["answer"]) != 1: issues.append(f"{w['id']} muncul tidak tepat sekali")
+        if count_occ([list(x) for x in g], N, w["answer"]) != mult[w["answer"]]: issues.append(f"{w['id']} jumlah kemunculan tidak sesuai")
     density = sum(len(w["answer"]) for w in items) / (N * N)
+    if "intro" in spec: puz["intro"] = spec["intro"]
     puz["validation"] = dict(issues=issues, targetCount=len(items), allTargetsAppearExactlyOnce=not issues,
                              targetLetterShare=round(density, 3))
     return puz
 
+# ------------------------------------------------------------ EKSPOR UNTUK GAME (data-tts.js, data-bk.js)
+def export_game(tts, bk, out, bkx=None):
+    gt = {}
+    for (w, p), puz in tts.items():
+        gt[f"{w}-{p}"] = dict(rows=puz["grid"]["rows"], cols=puz["grid"]["columns"], clues=[
+            dict(n=c["number"], d=("across" if c["direction"] == "across" else "down"), r=c["row"], c=c["column"], a=c["answer"],
+                 t=c["text"], e=c["explanation"], s=c["sourceType"], x=c["reference"]) for c in puz["clues"]])
+    gb = {}
+    for (w, p), puz in bk.items():
+        gb[f"{w}-{p}"] = dict(letters=puz["letters"], words=[
+            dict(a=x["answer"], t=x["text"], s=[x["start"]["row"], x["start"]["column"]], e=[x["end"]["row"], x["end"]["column"]],
+                 ex=x["explanation"], st=x["sourceType"], rf=x["reference"]) for x in puz["words"]])
+    gx = {}
+    for (w, p), puz in (bkx or {}).items():
+        gx[f"{w}-{p}"] = dict(title=puz["title"], intro=puz["intro"], letters=puz["letters"], words=[
+            dict(a=x["answer"], t=x["text"], s=[x["start"]["row"], x["start"]["column"]], e=[x["end"]["row"], x["end"]["column"]],
+                 ex=x["explanation"], st=x["sourceType"], rf=x["reference"]) for x in puz["words"]])
+    open(f"{out}/data-bkx.js", "w", encoding="utf-8").write(
+        "/* Data game Petualangan Cinta Rasul (Misi Khusus Berburu Kata). Dihasilkan otomatis oleh alat/gen_all.py dari alat/bank_data.py (BKX). */\nObject.assign(GAME_DATA.bkx," + json.dumps(gx, ensure_ascii=False) + ");\n")
+    open(f"{out}/data-tts.js", "w", encoding="utf-8").write(
+        "/* Data game Petualangan Cinta Rasul (TTS). Dihasilkan otomatis oleh alat/gen_all.py dari alat/bank_data.py; jangan edit manual kecuali teks petunjuk/penjelasan. */\nObject.assign(GAME_DATA.tts," + json.dumps(gt, ensure_ascii=False) + ");\n")
+    open(f"{out}/data-bk.js", "w", encoding="utf-8").write(
+        "/* Data game Petualangan Cinta Rasul (Berburu Kata). Dihasilkan otomatis oleh alat/gen_all.py dari alat/bank_data.py; jangan edit manual kecuali teks petunjuk/penjelasan. */\nObject.assign(GAME_DATA.bk," + json.dumps(gb, ensure_ascii=False) + ");\n")
+
 if __name__ == "__main__":
     os.makedirs(f"{OUT}/tts", exist_ok=True); os.makedirs(f"{OUT}/berburu-kata", exist_ok=True)
-    summary = []
+    T, B = {}, {}
     for key, spec in TTS.items():
-        p = make_tts(key, spec)
+        p = make_tts(key, spec); T[key] = p
         json.dump(p, open(f"{OUT}/tts/wilayah-{key[0]}-{key[1]}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
-        summary.append(("TTS", key, p["grid"]["rows"], p["grid"]["columns"], len(p["clues"]), p["validation"]))
         print(f"TTS W{key[0]} {key[1]}: {p['grid']['rows']}x{p['grid']['columns']}, silang={len(p['validation']['crossingCells'])}, masalah={p['validation']['issues']}")
         print("\n".join("   " + r.replace(".", "·") for r in p["solutionGrid"]))
     for key, spec in BK.items():
-        p = make_bk(key, spec)
+        p = make_bk(key, spec); B[key] = p
         json.dump(p, open(f"{OUT}/berburu-kata/wilayah-{key[0]}-{key[1]}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
         print(f"BK  W{key[0]} {key[1]}: {p['grid']['rows']}x{p['grid']['columns']}, kata={len(p['words'])}, masalah={p['validation']['issues']}")
+    X = {}
+    os.makedirs(f"{OUT}/berburu-kata-misi", exist_ok=True)
+    for key, spec in BKX.items():
+        p = make_bk(key, spec, seed_off=7000, kind="misi-khusus"); X[key] = p
+        json.dump(p, open(f"{OUT}/berburu-kata-misi/wilayah-{key[0]}-{key[1]}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+        print(f"MISI W{key[0]} {key[1]}: {p['grid']['rows']}x{p['grid']['columns']}, kata={len(p['words'])}, masalah={p['validation']['issues']}")
+    export_game(T, B, OUT, X)

@@ -1,0 +1,249 @@
+{
+  "schemaVersion": "1.0",
+  "puzzleId": "wilayah-2-adik-misi-khusus",
+  "title": "Misi Khusus — Ummahatul Mukminin",
+  "region": 2,
+  "profile": "adik",
+  "source": {
+    "bank": "Rancangan misi khusus (audit akhir gabungan §6); draf 3 Des 2026",
+    "generator": "gen_all.py",
+    "seed": 20268128,
+    "note": "Kisi dihasilkan otomatis dari bank materi."
+  },
+  "grid": {
+    "rows": 12,
+    "columns": 12,
+    "indexBase": 0
+  },
+  "letters": [
+    "ASBEWCFUEHAS",
+    "BAZVKJWMMIAD",
+    "SFAQHUHMKMIV",
+    "DIIHAWRUIADH",
+    "SYNJDAASAIMS",
+    "AYAHIYHAZMDD",
+    "UABIJRMLAUHV",
+    "DHMMAITAINAB",
+    "AHSSHYTMNAFQ",
+    "HEXBUAZAAHSH",
+    "AISYAHWHBOAA",
+    "UMMUHABIBAHF"
+  ],
+  "allowedDirections": [
+    "kanan",
+    "bawah"
+  ],
+  "words": [
+    {
+      "id": "M2-A01",
+      "answer": "KHADIJAH",
+      "text": "Ummul Mukminin, putri Khuwailid.",
+      "explanation": "Khadijah binti Khuwailid termasuk Ummahatul Mukminin, para istri Rasulullah ﷺ yang digelari ibu bagi orang-orang beriman.",
+      "sourceType": "Al-Qur’an dan sirah/biografi",
+      "reference": "QS. Al-Ahzab [33]:6; Ibn Hajar, al-Isabah fi Tamyiz ash-Shahabah, entri masing-masing",
+      "start": {
+        "row": 1,
+        "column": 4
+      },
+      "direction": "bawah",
+      "length": 8,
+      "end": {
+        "row": 8,
+        "column": 4
+      }
+    },
+    {
+      "id": "M2-A02",
+      "answer": "SAUDAH",
+      "text": "Ummul Mukminin, putri Zam'ah.",
+      "explanation": "Saudah binti Zam'ah termasuk Ummahatul Mukminin, para istri Rasulullah ﷺ yang digelari ibu bagi orang-orang beriman.",
+      "sourceType": "Al-Qur’an dan sirah/biografi",
+      "reference": "QS. Al-Ahzab [33]:6; Ibn Hajar, al-Isabah fi Tamyiz ash-Shahabah, entri masing-masing",
+      "start": {
+        "row": 4,
+        "column": 0
+      },
+      "direction": "bawah",
+      "length": 6,
+      "end": {
+        "row": 9,
+        "column": 0
+      }
+    },
+    {
+      "id": "M2-A03",
+      "answer": "AISYAH",
+      "text": "Ummul Mukminin, putri Abu Bakar.",
+      "explanation": "Aisyah binti Abu Bakar termasuk Ummahatul Mukminin, para istri Rasulullah ﷺ yang digelari ibu bagi orang-orang beriman.",
+      "sourceType": "Al-Qur’an dan sirah/biografi",
+      "reference": "QS. Al-Ahzab [33]:6; Ibn Hajar, al-Isabah fi Tamyiz ash-Shahabah, entri masing-masing",
+      "start": {
+        "row": 10,
+        "column": 0
+      },
+      "direction": "kanan",
+      "length": 6,
+      "end": {
+        "row": 10,
+        "column": 5
+      }
+    },
+    {
+      "id": "M2-A04",
+      "answer": "HAFSAH",
+      "text": "Ummul Mukminin, putri Umar bin al-Khattab.",
+      "explanation": "Hafsah binti Umar bin al-Khattab termasuk Ummahatul Mukminin, para istri Rasulullah ﷺ yang digelari ibu bagi orang-orang beriman.",
+      "sourceType": "Al-Qur’an dan sirah/biografi",
+      "reference": "QS. Al-Ahzab [33]:6; Ibn Hajar, al-Isabah fi Tamyiz ash-Shahabah, entri masing-masing",
+      "start": {
+        "row": 6,
+        "column": 10
+      },
+      "direction": "bawah",
+      "length": 6,
+      "end": {
+        "row": 11,
+        "column": 10
+      }
+    },
+    {
+      "id": "M2-A05",
+      "answer": "ZAINAB",
+      "text": "Salah satu dari dua Ummul Mukminin yang bernama Zainab.",
+      "explanation": "Ada dua istri Rasulullah ﷺ bernama Zainab: Zainab binti Khuzaimah dan Zainab binti Jahsy. Keduanya termasuk Ummahatul Mukminin.",
+      "sourceType": "Al-Qur’an dan sirah/biografi",
+      "reference": "QS. Al-Ahzab [33]:6; Ibn Hajar, al-Isabah fi Tamyiz ash-Shahabah, entri masing-masing",
+      "start": {
+        "row": 1,
+        "column": 2
+      },
+      "direction": "bawah",
+      "length": 6,
+      "end": {
+        "row": 6,
+        "column": 2
+      }
+    },
+    {
+      "id": "M2-A06",
+      "answer": "ZAINAB",
+      "text": "Salah satu dari dua Ummul Mukminin yang bernama Zainab.",
+      "explanation": "Ada dua istri Rasulullah ﷺ bernama Zainab: Zainab binti Khuzaimah dan Zainab binti Jahsy. Keduanya termasuk Ummahatul Mukminin.",
+      "sourceType": "Al-Qur’an dan sirah/biografi",
+      "reference": "QS. Al-Ahzab [33]:6; Ibn Hajar, al-Isabah fi Tamyiz ash-Shahabah, entri masing-masing",
+      "start": {
+        "row": 5,
+        "column": 8
+      },
+      "direction": "bawah",
+      "length": 6,
+      "end": {
+        "row": 10,
+        "column": 8
+      }
+    },
+    {
+      "id": "M2-A07",
+      "answer": "UMMUSALAMAH",
+      "text": "Ummul Mukminin yang nama aslinya Hindun.",
+      "explanation": "Ummu Salamah (Hindun binti Abi Umayyah) termasuk Ummahatul Mukminin, para istri Rasulullah ﷺ yang digelari ibu bagi orang-orang beriman.",
+      "sourceType": "Al-Qur’an dan sirah/biografi",
+      "reference": "QS. Al-Ahzab [33]:6; Ibn Hajar, al-Isabah fi Tamyiz ash-Shahabah, entri masing-masing",
+      "start": {
+        "row": 0,
+        "column": 7
+      },
+      "direction": "bawah",
+      "length": 11,
+      "end": {
+        "row": 10,
+        "column": 7
+      }
+    },
+    {
+      "id": "M2-A08",
+      "answer": "JUWAYRIYAH",
+      "text": "Ummul Mukminin, putri al-Harits dari Bani al-Mustaliq.",
+      "explanation": "Juwayriyah binti al-Harits termasuk Ummahatul Mukminin, para istri Rasulullah ﷺ yang digelari ibu bagi orang-orang beriman.",
+      "sourceType": "Al-Qur’an dan sirah/biografi",
+      "reference": "QS. Al-Ahzab [33]:6; Ibn Hajar, al-Isabah fi Tamyiz ash-Shahabah, entri masing-masing",
+      "start": {
+        "row": 1,
+        "column": 5
+      },
+      "direction": "bawah",
+      "length": 10,
+      "end": {
+        "row": 10,
+        "column": 5
+      }
+    },
+    {
+      "id": "M2-A09",
+      "answer": "UMMUHABIBAH",
+      "text": "Ummul Mukminin yang nama aslinya Ramlah, putri Abu Sufyan.",
+      "explanation": "Ummu Habibah (Ramlah binti Abi Sufyan) termasuk Ummahatul Mukminin, para istri Rasulullah ﷺ yang digelari ibu bagi orang-orang beriman.",
+      "sourceType": "Al-Qur’an dan sirah/biografi",
+      "reference": "QS. Al-Ahzab [33]:6; Ibn Hajar, al-Isabah fi Tamyiz ash-Shahabah, entri masing-masing",
+      "start": {
+        "row": 11,
+        "column": 0
+      },
+      "direction": "kanan",
+      "length": 11,
+      "end": {
+        "row": 11,
+        "column": 10
+      }
+    },
+    {
+      "id": "M2-A10",
+      "answer": "SAFIYYAH",
+      "text": "Ummul Mukminin, putri Huyayy (bukan bibi Rasulullah ﷺ).",
+      "explanation": "Safiyyah binti Huyayy termasuk Ummahatul Mukminin, para istri Rasulullah ﷺ yang digelari ibu bagi orang-orang beriman. Jangan tertukar dengan Safiyyah binti Abdul Muththalib, bibi Rasulullah ﷺ.",
+      "sourceType": "Al-Qur’an dan sirah/biografi",
+      "reference": "QS. Al-Ahzab [33]:6; Ibn Hajar, al-Isabah fi Tamyiz ash-Shahabah, entri masing-masing",
+      "start": {
+        "row": 0,
+        "column": 1
+      },
+      "direction": "bawah",
+      "length": 8,
+      "end": {
+        "row": 7,
+        "column": 1
+      }
+    },
+    {
+      "id": "M2-A11",
+      "answer": "MAIMUNAH",
+      "text": "Ummul Mukminin, putri al-Harits dari Bani Hilal.",
+      "explanation": "Maimunah binti al-Harits termasuk Ummahatul Mukminin, para istri Rasulullah ﷺ yang digelari ibu bagi orang-orang beriman.",
+      "sourceType": "Al-Qur’an dan sirah/biografi",
+      "reference": "QS. Al-Ahzab [33]:6; Ibn Hajar, al-Isabah fi Tamyiz ash-Shahabah, entri masing-masing",
+      "start": {
+        "row": 2,
+        "column": 9
+      },
+      "direction": "bawah",
+      "length": 8,
+      "end": {
+        "row": 9,
+        "column": 9
+      }
+    }
+  ],
+  "implementationNotes": [
+    "Koordinat memakai indeks mulai dari 0; start adalah huruf pertama kata.",
+    "Arah kata dibatasi sesuai profil (Adik: kanan/bawah; Kakak: ditambah diagonal bawah-kanan); tidak ada kata terbalik.",
+    "Tiap target muncul tepat sejumlah kemunculannya dalam daftar (umumnya satu kali; kata kembar seperti ZAINAB dua kali) pada kisi di seluruh 8 arah (divalidasi)."
+  ],
+  "status": "draft-grid-from-bank; pending visual QA and bank audit",
+  "intro": "Misi Khusus! Ummahatul Mukminin adalah para istri Rasulullah ﷺ. Temukan 11 nama mereka. Ada dua istri yang bernama Zainab, cari keduanya.",
+  "validation": {
+    "issues": [],
+    "targetCount": 11,
+    "allTargetsAppearExactlyOnce": true,
+    "targetLetterShare": 0.597
+  }
+}

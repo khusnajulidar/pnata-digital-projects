@@ -1,22 +1,156 @@
 {
   "schemaVersion": "1.0",
   "puzzleId": "wilayah-3-adik-berburu-kata",
-  "title": "Berburu Kata — Taman Para Shahabat",
+  "title": "Berburu Kata — Taman Para Sahabat",
   "region": 3,
   "profile": "adik",
-  "source": {"bank":"wilayah-3-bank-berburu-kata-v1.0-draf.md (bagian B)","generator":"gen_all.py","seed":20261128,"note":"Kisi dihasilkan otomatis dari bank materi v1.0."},
-  "grid": {"rows":10,"columns":10,"indexBase":0},
-  "letters": ["KRPLYAAMDA","AATRKMUSAB","FBJABIRKYB","GUATSSRKNO","ADZFAYJHTN","KHYTCEDAAA","AAWMAZMBHM","TRMSNRPBJM","WRFRAZOAMA","SODBSHHBYR"],
-  "allowedDirections": ["kanan","bawah"],
-  "words": [
-    {"id":"W3-BK-A01","answer":"ANAS","text":"Anak muda yang pernah melayani Rasulullah ﷺ di rumah dan ketika bepergian.","explanation":"Anas bin Malik radhiyallahu 'anhu melayani Rasulullah ﷺ setelah dibawa oleh Abu Talhah. Dalam hadis, Anas menceritakan kelembutan Rasulullah ﷺ kepadanya.","sourceType":"Hadis sahih","reference":"Sahih al-Bukhari 2768","start":{"row":6,"column":4},"direction":"bawah","length":4,"end":{"row":9,"column":4}},
-    {"id":"W3-BK-A02","answer":"AMMAR","text":"Shahabat yang ikut membantu membawa batu saat pembangunan masjid Nabi di Madinah.","explanation":"Ammar bin Yasir membantu pembangunan masjid. Untuk anak cukup mengambil fakta pembangunan masjid.","sourceType":"Hadis sahih","reference":"Sahih al-Bukhari 2812; keutamaan Ammar juga dibahas no. 3743","start":{"row":5,"column":9},"direction":"bawah","length":5,"end":{"row":9,"column":9}},
-    {"id":"W3-BK-A03","answer":"MUSAB","text":"Shahabat yang gugur sebagai syahid dalam Perang Uhud dan dahulu hidup berkecukupan.","explanation":"Mus'ab bin Umair gugur pada Perang Uhud. Sahih al-Bukhari menyebut kain yang digunakan untuk mengafaninya tidak cukup menutupi seluruh tubuhnya.","sourceType":"Hadis sahih","reference":"Sahih al-Bukhari 4047","start":{"row":1,"column":5},"direction":"kanan","length":5,"end":{"row":1,"column":9}},
-    {"id":"W3-BK-A04","answer":"KHABBAB","text":"Shahabat yang menceritakan kepada Rasulullah ﷺ tentang beratnya penyiksaan kaum Muslimin pada masa awal Islam.","explanation":"Khabbab bin al-Aratt termasuk shahabat yang mengalami gangguan karena beriman. Ia meriwayatkan pertanyaan para shahabat kepada Rasulullah ﷺ tentang pertolongan ketika menghadapi penyiksaan.","sourceType":"Hadis sahih","reference":"Sahih al-Bukhari 3612","start":{"row":3,"column":7},"direction":"bawah","length":7,"end":{"row":9,"column":7}},
-    {"id":"W3-BK-A05","answer":"JABIR","text":"Shahabat yang ayahnya gugur di Uhud dan meninggalkan utang; Rasulullah ﷺ membantu menyelesaikan utang itu dengan keberkahan hasil kebun kurmanya.","explanation":"Jabir bin Abdullah menceritakan bagaimana Rasulullah ﷺ mendoakan keberkahan pada hasil kebun kurma sehingga utang ayahnya dapat dibayar.","sourceType":"Hadis sahih","reference":"Sahih al-Bukhari 2601; juga no. 2389","start":{"row":2,"column":2},"direction":"kanan","length":5,"end":{"row":2,"column":6}},
-    {"id":"W3-BK-A06","answer":"ABUDHARR","text":"Shahabat yang mendapat pujian Rasulullah ﷺ karena kejujuran lisannya.","explanation":"Abu Dharr al-Ghifari dikenal dalam hadis sebagai shahabat yang sangat jujur. Riwayat pujian ini terdapat dalam Jami' at-Tirmidhi dan dinilai hasan.","sourceType":"Hadis hasan","reference":"Jami' at-Tirmidhi 3802 (hasan menurut penilaian Darussalam)","start":{"row":1,"column":1},"direction":"bawah","length":8,"end":{"row":8,"column":1}}
+  "source": {
+    "bank": "wilayah-3-bank-berburu-kata-v1.0-draf.md (bagian B)",
+    "generator": "gen_all.py",
+    "seed": 20261128,
+    "note": "Kisi dihasilkan otomatis dari bank materi."
+  },
+  "grid": {
+    "rows": 10,
+    "columns": 10,
+    "indexBase": 0
+  },
+  "letters": [
+    "KRPLYAAMDA",
+    "AATRKMUSAB",
+    "FBJABIRKYB",
+    "GUATSSRKNO",
+    "ADZFAYJHTN",
+    "KHYTCEDAAA",
+    "AAWMAZMBHM",
+    "TRMSNRPBJM",
+    "WRFRAZOAMA",
+    "SODBSHHBYR"
   ],
-  "implementationNotes": ["Koordinat memakai indeks mulai dari 0; start adalah huruf pertama kata.","Arah kata dibatasi sesuai profil (Adik: kanan/bawah; Kakak: ditambah diagonal bawah-kanan); tidak ada kata terbalik.","Tiap target muncul tepat satu kali pada kisi di seluruh 8 arah (divalidasi).","Tata letak ini usulan generator dan belum ditinjau secara visual atau diuji di browser/ponsel."],
-  "status": "draft-grid-from-locked-bank-v1.0; pending visual QA and bank audit",
-  "validation": {"issues":[],"targetCount":6,"allTargetsAppearExactlyOnce":true,"targetLetterShare":0.34}
+  "allowedDirections": [
+    "kanan",
+    "bawah"
+  ],
+  "words": [
+    {
+      "id": "W3-BK-A01",
+      "answer": "ANAS",
+      "text": "Anak muda yang pernah melayani Rasulullah ﷺ di rumah dan ketika bepergian.",
+      "explanation": "Anas bin Malik radhiyallahu 'anhu melayani Rasulullah ﷺ setelah dibawa oleh Abu Talhah. Dalam hadis, Anas menceritakan kelembutan Rasulullah ﷺ kepadanya.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih al-Bukhari 2768",
+      "start": {
+        "row": 6,
+        "column": 4
+      },
+      "direction": "bawah",
+      "length": 4,
+      "end": {
+        "row": 9,
+        "column": 4
+      }
+    },
+    {
+      "id": "W3-BK-A02",
+      "answer": "AMMAR",
+      "text": "Sahabat yang ikut membantu membawa batu saat pembangunan masjid Nabi di Madinah.",
+      "explanation": "Ammar bin Yasir membantu pembangunan masjid Nabi di Madinah.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih al-Bukhari 2812; keutamaan Ammar juga dibahas no. 3743",
+      "start": {
+        "row": 5,
+        "column": 9
+      },
+      "direction": "bawah",
+      "length": 5,
+      "end": {
+        "row": 9,
+        "column": 9
+      }
+    },
+    {
+      "id": "W3-BK-A03",
+      "answer": "MUSAB",
+      "text": "Sahabat yang gugur sebagai syahid dalam Perang Uhud dan dahulu hidup berkecukupan.",
+      "explanation": "Mus'ab bin Umair gugur pada Perang Uhud. Sahih al-Bukhari menyebut kain yang digunakan untuk mengafaninya tidak cukup menutupi seluruh tubuhnya.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih al-Bukhari 4047",
+      "start": {
+        "row": 1,
+        "column": 5
+      },
+      "direction": "kanan",
+      "length": 5,
+      "end": {
+        "row": 1,
+        "column": 9
+      }
+    },
+    {
+      "id": "W3-BK-A04",
+      "answer": "KHABBAB",
+      "text": "Sahabat yang menceritakan kepada Rasulullah ﷺ tentang beratnya penyiksaan kaum Muslimin pada masa awal Islam.",
+      "explanation": "Khabbab bin al-Aratt termasuk sahabat yang mengalami gangguan karena beriman. Ia meriwayatkan pertanyaan para sahabat kepada Rasulullah ﷺ tentang pertolongan ketika menghadapi penyiksaan.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih al-Bukhari 3612",
+      "start": {
+        "row": 3,
+        "column": 7
+      },
+      "direction": "bawah",
+      "length": 7,
+      "end": {
+        "row": 9,
+        "column": 7
+      }
+    },
+    {
+      "id": "W3-BK-A05",
+      "answer": "JABIR",
+      "text": "Sahabat yang ayahnya gugur di Uhud dan meninggalkan utang; Rasulullah ﷺ membantu menyelesaikan utang itu dengan keberkahan hasil kebun kurmanya.",
+      "explanation": "Jabir bin Abdullah menceritakan bagaimana Rasulullah ﷺ mendoakan keberkahan pada hasil kebun kurma sehingga utang ayahnya dapat dibayar.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih al-Bukhari 2601; juga no. 2389",
+      "start": {
+        "row": 2,
+        "column": 2
+      },
+      "direction": "kanan",
+      "length": 5,
+      "end": {
+        "row": 2,
+        "column": 6
+      }
+    },
+    {
+      "id": "W3-BK-A06",
+      "answer": "ABUDHARR",
+      "text": "Sahabat yang mendapat pujian Rasulullah ﷺ karena kejujuran lisannya.",
+      "explanation": "Abu Dharr al-Ghifari dikenal dalam hadis sebagai sahabat yang sangat jujur. Riwayat pujian ini terdapat dalam Jami' at-Tirmidhi dan dinilai hasan.",
+      "sourceType": "Hadis hasan",
+      "reference": "Jami' at-Tirmidhi 3802 (hasan menurut penilaian Darussalam)",
+      "start": {
+        "row": 1,
+        "column": 1
+      },
+      "direction": "bawah",
+      "length": 8,
+      "end": {
+        "row": 8,
+        "column": 1
+      }
+    }
+  ],
+  "implementationNotes": [
+    "Koordinat memakai indeks mulai dari 0; start adalah huruf pertama kata.",
+    "Arah kata dibatasi sesuai profil (Adik: kanan/bawah; Kakak: ditambah diagonal bawah-kanan); tidak ada kata terbalik.",
+    "Tiap target muncul tepat sejumlah kemunculannya dalam daftar (umumnya satu kali; kata kembar seperti ZAINAB dua kali) pada kisi di seluruh 8 arah (divalidasi)."
+  ],
+  "status": "draft-grid-from-bank; pending visual QA and bank audit",
+  "validation": {
+    "issues": [],
+    "targetCount": 6,
+    "allTargetsAppearExactlyOnce": true,
+    "targetLetterShare": 0.34
+  }
 }

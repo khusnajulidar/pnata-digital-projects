@@ -1,24 +1,221 @@
 {
   "schemaVersion": "1.0",
   "puzzleId": "wilayah-3-kakak-tts",
-  "title": "Teka-Teki Silang — Taman Para Shahabat",
+  "title": "Teka-Teki Silang — Taman Para Sahabat",
   "region": 3,
   "profile": "kakak",
-  "source": {"bank":"wilayah-2-3-bank-tts-v1.0-draf.md (bagian D)","generator":"gen_all.py","seed":20261128,"note":"Kisi dihasilkan otomatis dari bank materi v1.0; redaksi petunjuk disalin dari bank."},
-  "grid": {"rows":10,"columns":8,"indexBase":0},
+  "source": {
+    "bank": "wilayah-2-3-bank-tts-v1.0-draf.md (bagian D)",
+    "generator": "gen_all.py",
+    "seed": 20261128,
+    "note": "Kisi dihasilkan otomatis dari bank materi; redaksi petunjuk disalin dari bank."
+  },
+  "grid": {
+    "rows": 10,
+    "columns": 8,
+    "indexBase": 0
+  },
   "clues": [
-    {"number":1,"id":"W3-K3","direction":"across","row":0,"column":0,"answer":"UTHMAN","expectedLength":6,"text":"Shahabat yang membuat Rasulullah ﷺ merasa malu kepadanya, sampai beliau menyebut bahwa para malaikat pun malu kepadanya.","explanation":"Ketika Utsman datang menemui Rasulullah ﷺ, beliau merapikan pakaiannya dan menjelaskan bahwa beliau patut malu kepada orang yang para malaikat pun malu kepadanya.","sourceType":"Hadis sahih","reference":"Sahih Muslim 2401"},
-    {"number":2,"id":"W3-K5","direction":"down","row":0,"column":4,"answer":"ABUUBAIDAH","expectedLength":10,"text":"Shahabat yang dipilih Rasulullah ﷺ sebagai orang paling tepercaya untuk diutus kepada penduduk Najran.","explanation":"Rasulullah ﷺ mengutus Abu Ubaidah bin al-Jarrah kepada penduduk Najran dan menyebutnya sebagai orang yang sangat tepercaya.","sourceType":"Hadis","reference":"Sunan Ibn Majah 135 (dinilai sahih oleh Darussalam); Jami‘ at-Tirmidhi 3796"},
-    {"number":3,"id":"W3-K6","direction":"down","row":1,"column":6,"answer":"JARIR","expectedLength":5,"text":"Shahabat yang berbaiat kepada Rasulullah ﷺ untuk menegakkan salat, menunaikan zakat, dan memberi nasihat tulus kepada setiap Muslim.","explanation":"Jarir bin Abdullah meriwayatkan bahwa ia berbaiat kepada Rasulullah ﷺ untuk menegakkan salat, menunaikan zakat, dan memberi nasihat yang tulus kepada setiap Muslim.","sourceType":"Hadis sahih","reference":"Sahih al-Bukhari 57"},
-    {"number":4,"id":"W3-K2","direction":"across","row":2,"column":4,"answer":"UMAR","expectedLength":4,"text":"Shahabat yang disebut dalam hadis sahih bahwa setan akan mengambil jalan lain ketika melihatnya berjalan di suatu jalan.","explanation":"Dalam hadis sahih, Rasulullah ﷺ menyampaikan bahwa setan mengambil jalan lain ketika melihat Umar berjalan di suatu jalan.","sourceType":"Hadis sahih","reference":"Sahih al-Bukhari 3294"},
-    {"number":5,"id":"W3-K7","direction":"down","row":4,"column":0,"answer":"JABIR","expectedLength":5,"text":"Shahabat yang untanya sempat kelelahan dalam perjalanan; Rasulullah ﷺ menolong untanya, lalu membeli unta itu dan tetap mengembalikannya kepada pemiliknya.","explanation":"Dalam perjalanan bersama Rasulullah ﷺ, unta Jabir kelelahan. Rasulullah ﷺ menolongnya, membeli untanya, lalu mengembalikan unta itu kepada Jabir sekaligus membiarkan harga pembeliannya tetap menjadi miliknya.","sourceType":"Hadis sahih","reference":"Sahih al-Bukhari 2097"},
-    {"number":6,"id":"W3-K8","direction":"down","row":4,"column":2,"answer":"SULAYK","expectedLength":6,"text":"Shahabat yang datang ke masjid ketika Rasulullah ﷺ sedang berkhutbah Jumat, lalu diperintahkan salat dua rakaat.","explanation":"Sulayk al-Ghatafani datang ketika Rasulullah ﷺ sedang berkhutbah Jumat. Beliau memerintahkannya berdiri dan salat dua rakaat. Identitas Sulayk disebut dalam redaksi riwayat Muslim.","sourceType":"Hadis sahih","reference":"Sahih Muslim 875g"},
-    {"number":7,"id":"W3-K1","direction":"across","row":5,"column":0,"answer":"ABUBAKR","expectedLength":7,"text":"Shahabat yang menemani Rasulullah ﷺ ketika berada di dalam gua saat hijrah, sebagaimana disebut dalam QS. At-Tawbah ayat 40.","explanation":"Abu Bakr menemani Rasulullah ﷺ ketika keduanya berada di gua pada peristiwa hijrah.","sourceType":"Al-Qur'an dan hadis sahih","reference":"QS. At-Tawbah [9]:40; Sahih al-Bukhari 3653"},
-    {"number":8,"id":"W3-K4","direction":"across","row":8,"column":4,"answer":"ALI","expectedLength":3,"text":"Shahabat yang menerima panji pada Perang Khaibar dan Allah memberikan kemenangan melalui tangannya.","explanation":"Ali bin Abi Talib menerima panji pada Perang Khaibar; Rasulullah ﷺ menyebut keutamaan mencintai Allah dan Rasul-Nya serta dicintai Allah dan Rasul-Nya.","sourceType":"Hadis sahih","reference":"Sahih al-Bukhari 4210"}
+    {
+      "number": 1,
+      "id": "W3-K3",
+      "direction": "across",
+      "row": 0,
+      "column": 0,
+      "answer": "UTSMAN",
+      "expectedLength": 6,
+      "text": "Sahabat yang membuat Rasulullah ﷺ merasa malu kepadanya, sampai beliau menyebut bahwa para malaikat pun malu kepadanya.",
+      "explanation": "Ketika Utsman datang menemui Rasulullah ﷺ, beliau merapikan pakaiannya. Beliau menjelaskan bahwa beliau patut malu kepada orang yang para malaikat pun malu kepadanya.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih Muslim 2401"
+    },
+    {
+      "number": 2,
+      "id": "W3-K5",
+      "direction": "down",
+      "row": 0,
+      "column": 4,
+      "answer": "ABUUBAIDAH",
+      "expectedLength": 10,
+      "text": "Sahabat yang dipilih Rasulullah ﷺ sebagai orang paling tepercaya untuk diutus kepada penduduk Najran.",
+      "explanation": "Rasulullah ﷺ mengutus Abu Ubaidah bin al-Jarrah kepada penduduk Najran dan menyebutnya sebagai orang yang sangat tepercaya.",
+      "sourceType": "Hadis",
+      "reference": "Sunan Ibn Majah 135 (dinilai sahih oleh Darussalam); Jami‘ at-Tirmidhi 3796"
+    },
+    {
+      "number": 3,
+      "id": "W3-K6",
+      "direction": "down",
+      "row": 1,
+      "column": 7,
+      "answer": "JARIR",
+      "expectedLength": 5,
+      "text": "Sahabat yang berbaiat kepada Rasulullah ﷺ untuk menegakkan salat, menunaikan zakat, dan memberi nasihat tulus kepada setiap Muslim.",
+      "explanation": "Jarir bin Abdullah meriwayatkan bahwa ia berbaiat kepada Rasulullah ﷺ untuk menegakkan salat, menunaikan zakat, dan memberi nasihat yang tulus kepada setiap Muslim.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih al-Bukhari 57"
+    },
+    {
+      "number": 4,
+      "id": "W3-K2",
+      "direction": "across",
+      "row": 3,
+      "column": 4,
+      "answer": "UMAR",
+      "expectedLength": 4,
+      "text": "Sahabat yang disebut dalam hadis sahih bahwa setan akan mengambil jalan lain ketika melihatnya berjalan di suatu jalan.",
+      "explanation": "Dalam hadis sahih, Rasulullah ﷺ menyampaikan bahwa setan mengambil jalan lain ketika melihat Umar berjalan di suatu jalan.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih al-Bukhari 3294"
+    },
+    {
+      "number": 5,
+      "id": "W3-K7",
+      "direction": "down",
+      "row": 4,
+      "column": 0,
+      "answer": "JABIR",
+      "expectedLength": 5,
+      "text": "Sahabat yang untanya sempat kelelahan dalam perjalanan; Rasulullah ﷺ menolong untanya, lalu membeli unta itu dan tetap mengembalikannya kepada pemiliknya.",
+      "explanation": "Dalam perjalanan bersama Rasulullah ﷺ, unta Jabir kelelahan. Rasulullah ﷺ menolongnya, membeli untanya, lalu mengembalikan unta itu kepada Jabir sekaligus membiarkan harga pembeliannya tetap menjadi miliknya.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih al-Bukhari 2097"
+    },
+    {
+      "number": 6,
+      "id": "W3-K8",
+      "direction": "down",
+      "row": 4,
+      "column": 2,
+      "answer": "SULAYK",
+      "expectedLength": 6,
+      "text": "Sahabat yang datang ke masjid ketika Rasulullah ﷺ sedang berkhutbah Jumat, lalu diperintahkan salat dua rakaat.",
+      "explanation": "Sulayk al-Ghatafani datang ketika Rasulullah ﷺ sedang berkhutbah Jumat. Beliau memerintahkannya berdiri dan salat dua rakaat. Identitas Sulayk disebut dalam redaksi riwayat Muslim.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih Muslim 875g"
+    },
+    {
+      "number": 7,
+      "id": "W3-K1",
+      "direction": "across",
+      "row": 5,
+      "column": 0,
+      "answer": "ABUBAKAR",
+      "expectedLength": 8,
+      "text": "Sahabat yang menemani Rasulullah ﷺ ketika berada di dalam gua saat hijrah, sebagaimana disebut dalam QS. At-Tawbah ayat 40.",
+      "explanation": "Abu Bakar menemani Rasulullah ﷺ ketika keduanya berada di gua pada peristiwa hijrah.",
+      "sourceType": "Al-Qur’an dan hadis sahih",
+      "reference": "QS. At-Tawbah [9]:40; Sahih al-Bukhari 3653"
+    },
+    {
+      "number": 8,
+      "id": "W3-K4",
+      "direction": "down",
+      "row": 5,
+      "column": 6,
+      "answer": "ALI",
+      "expectedLength": 3,
+      "text": "Sahabat yang menerima panji pada Perang Khaibar dan Allah memberikan kemenangan melalui tangannya.",
+      "explanation": "Ali bin Abi Thalib menerima panji pada Perang Khaibar; Rasulullah ﷺ menyebut keutamaan mencintai Allah dan Rasul-Nya serta dicintai Allah dan Rasul-Nya.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih al-Bukhari 4210"
+    }
   ],
-  "solutionGrid": ["UTHMAN..","....B.J.","....UMAR","....U.R.","J.S.B.I.","ABUBAKR.","B.L.I...","I.A.D...","R.Y.ALI.","..K.H..."],
-  "answerNormalization": {"removeSpaces":true,"removeHyphens":true,"uppercase":true},
-  "implementationNotes": ["Koordinat row dan column menggunakan indeks mulai dari 0.","Sel aktif dibentuk dari lintasan jawaban; '.' pada solutionGrid adalah sel nonaktif.","Huruf pada persilangan adalah satu sel bersama, bukan dua input terpisah.","Nomor petunjuk ditampilkan pada sel awal; tidak ada dua kata yang mulai di sel yang sama.","Tata letak ini usulan generator dan belum ditinjau secara visual atau diuji di browser/ponsel."],
-  "status": "draft-grid-from-locked-bank-v1.0; pending visual QA and bank audit",
-  "validation": {"activeCells":38,"crossingCells":[{"cell":"0,4","letter":"A","clues":[1,2]},{"cell":"2,4","letter":"U","clues":[2,4]},{"cell":"2,6","letter":"A","clues":[3,4]},{"cell":"5,0","letter":"A","clues":[5,7]},{"cell":"5,2","letter":"U","clues":[6,7]},{"cell":"5,4","letter":"A","clues":[2,7]},{"cell":"5,6","letter":"R","clues":[3,7]},{"cell":"8,4","letter":"A","clues":[2,8]}],"issues":[],"allCluePathsWithinBounds":true,"connected":true,"noUnintendedWords":true}
+  "solutionGrid": [
+    "UTSMAN..",
+    "....B..J",
+    "....U..A",
+    "....UMAR",
+    "J.S.B..I",
+    "ABUBAKAR",
+    "B.L.I.L.",
+    "I.A.D.I.",
+    "R.Y.A...",
+    "..K.H..."
+  ],
+  "answerNormalization": {
+    "removeSpaces": true,
+    "removeHyphens": true,
+    "uppercase": true
+  },
+  "implementationNotes": [
+    "Koordinat row dan column menggunakan indeks mulai dari 0.",
+    "Sel aktif dibentuk dari lintasan jawaban; '.' pada solutionGrid adalah sel nonaktif.",
+    "Huruf pada persilangan adalah satu sel bersama, bukan dua input terpisah.",
+    "Nomor petunjuk ditampilkan pada sel awal; tidak ada dua kata yang mulai di sel yang sama."
+  ],
+  "status": "draft-grid-from-bank; pending visual QA and bank audit",
+  "validation": {
+    "activeCells": 39,
+    "crossingCells": [
+      {
+        "cell": "0,4",
+        "letter": "A",
+        "clues": [
+          1,
+          2
+        ]
+      },
+      {
+        "cell": "3,4",
+        "letter": "U",
+        "clues": [
+          2,
+          4
+        ]
+      },
+      {
+        "cell": "3,7",
+        "letter": "R",
+        "clues": [
+          3,
+          4
+        ]
+      },
+      {
+        "cell": "5,0",
+        "letter": "A",
+        "clues": [
+          5,
+          7
+        ]
+      },
+      {
+        "cell": "5,2",
+        "letter": "U",
+        "clues": [
+          6,
+          7
+        ]
+      },
+      {
+        "cell": "5,4",
+        "letter": "A",
+        "clues": [
+          2,
+          7
+        ]
+      },
+      {
+        "cell": "5,6",
+        "letter": "A",
+        "clues": [
+          7,
+          8
+        ]
+      },
+      {
+        "cell": "5,7",
+        "letter": "R",
+        "clues": [
+          3,
+          7
+        ]
+      }
+    ],
+    "issues": [],
+    "allCluePathsWithinBounds": true,
+    "connected": true,
+    "noUnintendedWords": true
+  }
 }

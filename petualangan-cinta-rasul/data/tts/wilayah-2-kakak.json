@@ -4,21 +4,219 @@
   "title": "Teka-Teki Silang — Keluarga Rasulullah ﷺ",
   "region": 2,
   "profile": "kakak",
-  "source": {"bank":"wilayah-2-3-bank-tts-v1.0-draf.md (bagian B)","generator":"gen_all.py","seed":20261128,"note":"Kisi dihasilkan otomatis dari bank materi v1.0; redaksi petunjuk disalin dari bank."},
-  "grid": {"rows":10,"columns":10,"indexBase":0},
+  "source": {
+    "bank": "wilayah-2-3-bank-tts-v1.0-draf.md (bagian B)",
+    "generator": "gen_all.py",
+    "seed": 20261128,
+    "note": "Kisi dihasilkan otomatis dari bank materi; redaksi petunjuk disalin dari bank."
+  },
+  "grid": {
+    "rows": 11,
+    "columns": 10,
+    "indexBase": 0
+  },
   "clues": [
-    {"number":1,"id":"W2-K5","direction":"down","row":0,"column":3,"answer":"JUWAYRIYAH","expectedLength":10,"text":"Siapakah istri Rasulullah ﷺ yang tetap duduk berzikir di tempat salatnya setelah Subuh, lalu Rasulullah ﷺ mengajarkan kepadanya empat kalimat zikir yang sangat besar keutamaannya?","explanation":"Setelah salat Subuh, Rasulullah ﷺ meninggalkan Juwayriyah di tempat salatnya. Ketika kembali pada waktu duha, beliau mendapati Juwayriyah masih berzikir dan mengajarkan empat kalimat zikir yang jika ditimbang dengan zikirnya sejak pagi akan lebih berat.","sourceType":"Hadis sahih","reference":"Sahih Muslim 2726a"},
-    {"number":2,"id":"W2-K8","direction":"down","row":0,"column":8,"answer":"RUQAYYAH","expectedLength":8,"text":"Siapakah putri Rasulullah ﷺ yang menikah dengan Utsman bin Affan sebelum hijrah ke Madinah?","explanation":"Ruqayyah adalah putri Rasulullah ﷺ yang menikah dengan Utsman bin Affan dan berhijrah bersamanya ke Habasyah.","sourceType":"Sirah","reference":"Ibn Hisham, as-Sirah an-Nabawiyyah, ed. F. Wüstenfeld, jilid 1, hlm. 322–323"},
-    {"number":3,"id":"W2-K6","direction":"across","row":1,"column":1,"answer":"SAUDAH","expectedLength":6,"text":"Siapakah istri Rasulullah ﷺ yang dikenal dengan nama Saudah bint Zam‘ah?","explanation":"Sahih al-Bukhari 5237 secara eksplisit menyebut Saudah bint Zam'ah dan konteks bahwa ia adalah istri Nabi ﷺ.","sourceType":"Hadis sahih","reference":"Sahih al-Bukhari 5237"},
-    {"number":4,"id":"W2-K1","direction":"across","row":3,"column":2,"answer":"MAIMUNAH","expectedLength":8,"text":"Siapakah istri Rasulullah ﷺ yang dinikahi pada masa Umratul Qadha?","explanation":"Rasulullah ﷺ menikahi Maimunah; riwayat menyebut pernikahan itu pada masa Umratul Qadha.","sourceType":"Hadis sahih","reference":"Sahih al-Bukhari 4258–4259"},
-    {"number":5,"id":"W2-K3","direction":"down","row":4,"column":0,"answer":"RAMLAH","expectedLength":6,"text":"Siapakah nama asli Ummu Habibah, putri Abu Sufyan yang menjadi salah seorang istri Rasulullah ﷺ?","explanation":"Ramlah bint Abi Sufyan dikenal dengan kunyah Umm Habibah. Nama aslinya Ramlah dikutip dari ahli nasab Mus'ab bin Abdullah az-Zubairi. Riwayat pernikahannya di Habasyah (an-Nasa'i 3350) memiliki perbedaan penilaian derajat hadis; jangan disebut disepakati sahih atau hasan.","sourceType":"Biografi/nasab; hadis dengan perbedaan penilaian","reference":"Mustadrak al-Hakim 6769; Sunan an-Nasa'i 3350"},
-    {"number":6,"id":"W2-K7","direction":"across","row":6,"column":0,"answer":"MARIAH","expectedLength":6,"text":"Siapakah nama perempuan yang menjadi ibu putra Rasulullah ﷺ, Ibrahim?","explanation":"Mariah al-Qibthiyyah adalah ibu Ibrahim. Menurut fatwa Lajnah Da'imah, beliau bukan istri melainkan umm walad; karena itu tidak dimasukkan ke daftar istri atau disebut Ummul Mukminin.","sourceType":"Fatwa ulama","reference":"Fatwa no. 5848, Majmu‘ Fatawa al-Lajnah ad-Da’imah, jilid 18, hlm. 10"},
-    {"number":7,"id":"W2-K2","direction":"down","row":6,"column":5,"answer":"HIND","expectedLength":4,"text":"Siapakah nama asli Umm Salamah, salah seorang istri Rasulullah ﷺ?","explanation":"Nama yang masyhur dalam kitab biografi adalah Hind bint Abi Umayyah, dikenal dengan kunyah Umm Salamah. Ada variasi penyebutan nasab ayah pada sumber biografi, sehingga HIND dicatat sebagai nama yang masyhur, bukan klaim bahwa semua sumber sepakat pada seluruh rangkaian nasab.","sourceType":"Sirah/biografi","reference":"Ibn Hajar, al-Isabah fi Tamyiz ash-Shahabah, entri Umm Salamah/Hind bint Abi Umayyah"},
-    {"number":8,"id":"W2-K4","direction":"across","row":8,"column":2,"answer":"ZAINAB","expectedLength":6,"text":"Siapakah istri Rasulullah ﷺ yang dinikahi setelah Zayd bin Haritsah menceraikannya, dalam peristiwa yang dijelaskan pada Surah Al-Ahzab ayat 37?","explanation":"Yang dimaksud adalah Zaynab bint Jahsh. QS. Al-Ahzab 33:37 menjelaskan peristiwa pernikahannya tetapi tidak menyebut nama Zaynab secara eksplisit; nama dan identitasnya ditetapkan melalui sirah/biografi.","sourceType":"Al-Qur'an (peristiwa) dan sirah/biografi (nama)","reference":"QS. Al-Ahzab [33]:37; Ibn Hajar, al-Isabah fi Tamyiz ash-Shahabah, entri Zaynab bint Jahsh"}
+    {
+      "number": 1,
+      "id": "W2-K3",
+      "direction": "across",
+      "row": 0,
+      "column": 4,
+      "answer": "RAMLAH",
+      "expectedLength": 6,
+      "text": "Nama asli Ummu Habibah, putri Abu Sufyan yang menjadi salah seorang istri Rasulullah ﷺ.",
+      "explanation": "Ramlah binti Abi Sufyan dikenal dengan kunyah Umm Habibah. Nama aslinya Ramlah dikutip dari ahli nasab Mus'ab bin Abdullah az-Zubairi. Riwayat pernikahannya di Habasyah (an-Nasa'i 3350) memiliki perbedaan penilaian derajat hadis, sehingga tidak disebut disepakati sahih atau hasan.",
+      "sourceType": "Biografi/nasab; hadis dengan perbedaan penilaian",
+      "reference": "Mustadrak al-Hakim 6769; Sunan an-Nasa'i 3350"
+    },
+    {
+      "number": 2,
+      "id": "W2-K7",
+      "direction": "down",
+      "row": 0,
+      "column": 6,
+      "answer": "MARIAH",
+      "expectedLength": 6,
+      "text": "Nama perempuan yang menjadi ibu putra Rasulullah ﷺ, Ibrahim.",
+      "explanation": "Mariah al-Qibthiyyah adalah ibu Ibrahim. Menurut fatwa Lajnah Da'imah, beliau bukan istri melainkan umm walad; karena itu tidak disebut Ummul Mukminin.",
+      "sourceType": "Fatwa ulama",
+      "reference": "Fatwa no. 5848, Majmu‘ Fatawa al-Lajnah ad-Da’imah, jilid 18, hlm. 10"
+    },
+    {
+      "number": 3,
+      "id": "W2-K8",
+      "direction": "down",
+      "row": 2,
+      "column": 1,
+      "answer": "RUQAYYAH",
+      "expectedLength": 8,
+      "text": "Putri Rasulullah ﷺ yang menikah dengan Utsman bin Affan sebelum hijrah ke Madinah.",
+      "explanation": "Ruqayyah adalah putri Rasulullah ﷺ yang menikah dengan Utsman bin Affan dan berhijrah bersamanya ke Habasyah.",
+      "sourceType": "Sirah",
+      "reference": "Ibn Hisham, as-Sirah an-Nabawiyyah, ed. F. Wüstenfeld, jilid 1, hlm. 322–323"
+    },
+    {
+      "number": 4,
+      "id": "W2-K1",
+      "direction": "down",
+      "row": 2,
+      "column": 8,
+      "answer": "MAIMUNAH",
+      "expectedLength": 8,
+      "text": "Istri Rasulullah ﷺ yang dinikahi pada masa Umratul Qadha.",
+      "explanation": "Rasulullah ﷺ menikahi Maimunah; riwayat menyebut pernikahan itu pada masa Umratul Qadha.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih al-Bukhari 4258–4259"
+    },
+    {
+      "number": 5,
+      "id": "W2-K5",
+      "direction": "across",
+      "row": 3,
+      "column": 0,
+      "answer": "JUWAYRIYAH",
+      "expectedLength": 10,
+      "text": "Istri Rasulullah ﷺ yang tetap duduk berzikir di tempat salatnya setelah Subuh, lalu Rasulullah ﷺ mengajarkan kepadanya empat kalimat zikir yang sangat besar keutamaannya.",
+      "explanation": "Setelah salat Subuh, Rasulullah ﷺ meninggalkan Juwayriyah di tempat salatnya. Ketika kembali pada waktu duha, beliau mendapati Juwayriyah masih berzikir dan mengajarkan empat kalimat zikir yang jika ditimbang dengan zikirnya sejak pagi akan lebih berat.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih Muslim 2726a"
+    },
+    {
+      "number": 6,
+      "id": "W2-K4",
+      "direction": "down",
+      "row": 5,
+      "column": 4,
+      "answer": "ZAINAB",
+      "expectedLength": 6,
+      "text": "Istri Rasulullah ﷺ yang dinikahi setelah Zayd bin Haritsah menceraikannya, dalam peristiwa yang dijelaskan pada Surah Al-Ahzab ayat 37.",
+      "explanation": "Yang dimaksud adalah Zaynab binti Jahsh. QS. Al-Ahzab 33:37 menjelaskan peristiwa pernikahannya tetapi tidak menyebut nama Zaynab secara eksplisit; nama dan identitasnya ditetapkan melalui sirah/biografi.",
+      "sourceType": "Al-Qur’an (peristiwa) dan sirah/biografi (nama)",
+      "reference": "QS. Al-Ahzab [33]:37; Ibn Hajar, al-Isabah fi Tamyiz ash-Shahabah, entri Zaynab binti Jahsh"
+    },
+    {
+      "number": 7,
+      "id": "W2-K2",
+      "direction": "across",
+      "row": 7,
+      "column": 3,
+      "answer": "HINDUN",
+      "expectedLength": 6,
+      "text": "Nama asli Ummu Salamah, salah seorang istri Rasulullah ﷺ.",
+      "explanation": "Nama yang masyhur dalam kitab biografi adalah Hindun binti Abi Umayyah, dikenal dengan kunyah Ummu Salamah. Ada variasi penyebutan nasab ayah pada sumber biografi, sehingga HINDUN dicatat sebagai nama yang masyhur, bukan klaim bahwa semua sumber sepakat pada seluruh rangkaian nasab.",
+      "sourceType": "Sirah/biografi",
+      "reference": "Ibn Hajar, al-Isabah fi Tamyiz ash-Shahabah, entri Ummu Salamah/Hindun binti Abi Umayyah"
+    },
+    {
+      "number": 8,
+      "id": "W2-K6",
+      "direction": "across",
+      "row": 9,
+      "column": 3,
+      "answer": "SAUDAH",
+      "expectedLength": 6,
+      "text": "Istri Rasulullah ﷺ yang pada suatu malam keluar rumah untuk keperluannya, lalu dikenali oleh Umar.",
+      "explanation": "Sahih al-Bukhari 5237 menyebut Saudah binti Zam'ah, istri Nabi ﷺ, keluar rumah pada malam hari untuk keperluannya dan dikenali oleh Umar.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih al-Bukhari 5237"
+    }
   ],
-  "solutionGrid": ["...J....R.",".SAUDAH.U.","...W....Q.","..MAIMUNAH","R..Y....Y.","A..R....Y.","MARIAH..A.","L..Y.I..H.","A.ZAINAB..","H..H.D...."],
-  "answerNormalization": {"removeSpaces":true,"removeHyphens":true,"uppercase":true},
-  "implementationNotes": ["Koordinat row dan column menggunakan indeks mulai dari 0.","Sel aktif dibentuk dari lintasan jawaban; '.' pada solutionGrid adalah sel nonaktif.","Huruf pada persilangan adalah satu sel bersama, bukan dua input terpisah.","Nomor petunjuk ditampilkan pada sel awal; tidak ada dua kata yang mulai di sel yang sama.","Tata letak ini usulan generator dan belum ditinjau secara visual atau diuji di browser/ponsel."],
-  "status": "draft-grid-from-locked-bank-v1.0; pending visual QA and bank audit",
-  "validation": {"activeCells":46,"crossingCells":[{"cell":"1,3","letter":"U","clues":[1,3]},{"cell":"3,3","letter":"A","clues":[1,4]},{"cell":"3,8","letter":"A","clues":[2,4]},{"cell":"6,0","letter":"M","clues":[5,6]},{"cell":"6,3","letter":"I","clues":[1,6]},{"cell":"6,5","letter":"H","clues":[6,7]},{"cell":"8,3","letter":"A","clues":[1,8]},{"cell":"8,5","letter":"N","clues":[7,8]}],"issues":[],"allCluePathsWithinBounds":true,"connected":true,"noUnintendedWords":true}
+  "solutionGrid": [
+    "....RAMLAH",
+    "......A...",
+    ".R....R.M.",
+    "JUWAYRIYAH",
+    ".Q....A.I.",
+    ".A..Z.H.M.",
+    ".Y..A...U.",
+    ".Y.HINDUN.",
+    ".A..N...A.",
+    ".H.SAUDAH.",
+    "....B....."
+  ],
+  "answerNormalization": {
+    "removeSpaces": true,
+    "removeHyphens": true,
+    "uppercase": true
+  },
+  "implementationNotes": [
+    "Koordinat row dan column menggunakan indeks mulai dari 0.",
+    "Sel aktif dibentuk dari lintasan jawaban; '.' pada solutionGrid adalah sel nonaktif.",
+    "Huruf pada persilangan adalah satu sel bersama, bukan dua input terpisah.",
+    "Nomor petunjuk ditampilkan pada sel awal; tidak ada dua kata yang mulai di sel yang sama."
+  ],
+  "status": "draft-grid-from-bank; pending visual QA and bank audit",
+  "validation": {
+    "activeCells": 48,
+    "crossingCells": [
+      {
+        "cell": "0,6",
+        "letter": "M",
+        "clues": [
+          1,
+          2
+        ]
+      },
+      {
+        "cell": "3,1",
+        "letter": "U",
+        "clues": [
+          3,
+          5
+        ]
+      },
+      {
+        "cell": "3,6",
+        "letter": "I",
+        "clues": [
+          2,
+          5
+        ]
+      },
+      {
+        "cell": "3,8",
+        "letter": "A",
+        "clues": [
+          4,
+          5
+        ]
+      },
+      {
+        "cell": "7,4",
+        "letter": "I",
+        "clues": [
+          6,
+          7
+        ]
+      },
+      {
+        "cell": "7,8",
+        "letter": "N",
+        "clues": [
+          4,
+          7
+        ]
+      },
+      {
+        "cell": "9,4",
+        "letter": "A",
+        "clues": [
+          6,
+          8
+        ]
+      },
+      {
+        "cell": "9,8",
+        "letter": "H",
+        "clues": [
+          4,
+          8
+        ]
+      }
+    ],
+    "issues": [],
+    "allCluePathsWithinBounds": true,
+    "connected": true,
+    "noUnintendedWords": true
+  }
 }
