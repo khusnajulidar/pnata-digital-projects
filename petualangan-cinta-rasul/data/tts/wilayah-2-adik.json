@@ -1,0 +1,156 @@
+{
+  "schemaVersion": "1.0",
+  "puzzleId": "wilayah-2-adik-tts",
+  "title": "Teka-Teki Silang — Keluarga Rasulullah ﷺ",
+  "region": 2,
+  "profile": "adik",
+  "source": {
+    "bank": "wilayah-2-3-bank-tts-v1.0-draf.md (bagian A)",
+    "generator": "gen_all.py",
+    "seed": 20261128,
+    "note": "Kisi dihasilkan otomatis dari bank materi; redaksi petunjuk disalin dari bank."
+  },
+  "grid": {
+    "rows": 8,
+    "columns": 7,
+    "indexBase": 0
+  },
+  "clues": [
+    {
+      "number": 1,
+      "id": "W2-A1",
+      "direction": "down",
+      "row": 0,
+      "column": 0,
+      "answer": "FATIMAH",
+      "expectedLength": 7,
+      "text": "Nama putri Rasulullah ﷺ yang disebut dalam hadis bahwa beliau adalah bagian dari diri Rasulullah ﷺ.",
+      "explanation": "Fatimah adalah putri Rasulullah ﷺ. Dalam hadis sahih, Rasulullah ﷺ menyatakan Fatimah bagian dari diri beliau.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih al-Bukhari 3715–3716 / 3767"
+    },
+    {
+      "number": 2,
+      "id": "W2-A4",
+      "direction": "across",
+      "row": 1,
+      "column": 0,
+      "answer": "AISYAH",
+      "expectedLength": 6,
+      "text": "Istri Rasulullah ﷺ yang merupakan putri Abu Bakar.",
+      "explanation": "Aisyah radhiyallahu ‘anha adalah istri Rasulullah ﷺ dan putri Abu Bakar.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih al-Bukhari 3662–3663 (hubungan ayah-anak); Kitab an-Nikah dan Kitab al-Manaqib"
+    },
+    {
+      "number": 3,
+      "id": "W2-A2",
+      "direction": "across",
+      "row": 3,
+      "column": 0,
+      "answer": "IBRAHIM",
+      "expectedLength": 7,
+      "text": "Nama putra Rasulullah ﷺ yang wafat ketika masih kecil.",
+      "explanation": "Ibrahim adalah putra Rasulullah ﷺ yang wafat ketika masih kecil.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih al-Bukhari 6194–6195"
+    },
+    {
+      "number": 4,
+      "id": "W2-A3",
+      "direction": "down",
+      "row": 3,
+      "column": 4,
+      "answer": "HASAN",
+      "expectedLength": 5,
+      "text": "Cucu Rasulullah ﷺ yang disebut Nabi ﷺ sebagai pemimpin dan diharapkan Allah mendamaikan dua kelompok besar kaum Muslimin melalui dirinya.",
+      "explanation": "Al-Hasan bin Ali adalah cucu Rasulullah ﷺ melalui putri beliau, Fatimah. Rasulullah ﷺ menyebutnya sebagai pemimpin dan mengabarkan bahwa Allah akan mendamaikan dua kelompok besar kaum Muslimin melalui dirinya.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih al-Bukhari 3746"
+    },
+    {
+      "number": 5,
+      "id": "W2-A5",
+      "direction": "across",
+      "row": 6,
+      "column": 0,
+      "answer": "HAFSAH",
+      "expectedLength": 6,
+      "text": "Istri Rasulullah ﷺ yang merupakan putri Umar bin al-Khattab.",
+      "explanation": "Hafsah radhiyallahu ‘anha adalah putri Umar bin al-Khattab dan kemudian menjadi istri Rasulullah ﷺ.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih al-Bukhari 4005"
+    }
+  ],
+  "solutionGrid": [
+    "F......",
+    "AISYAH.",
+    "T......",
+    "IBRAHIM",
+    "M...A..",
+    "A...S..",
+    "HAFSAH.",
+    "....N.."
+  ],
+  "answerNormalization": {
+    "removeSpaces": true,
+    "removeHyphens": true,
+    "uppercase": true
+  },
+  "implementationNotes": [
+    "Koordinat row dan column menggunakan indeks mulai dari 0.",
+    "Sel aktif dibentuk dari lintasan jawaban; '.' pada solutionGrid adalah sel nonaktif.",
+    "Huruf pada persilangan adalah satu sel bersama, bukan dua input terpisah.",
+    "Nomor petunjuk ditampilkan pada sel awal; tidak ada dua kata yang mulai di sel yang sama."
+  ],
+  "status": "draft-grid-from-bank; pending visual QA and bank audit",
+  "validation": {
+    "activeCells": 26,
+    "crossingCells": [
+      {
+        "cell": "1,0",
+        "letter": "A",
+        "clues": [
+          1,
+          2
+        ]
+      },
+      {
+        "cell": "3,0",
+        "letter": "I",
+        "clues": [
+          1,
+          3
+        ]
+      },
+      {
+        "cell": "3,4",
+        "letter": "H",
+        "clues": [
+          3,
+          4
+        ]
+      },
+      {
+        "cell": "6,0",
+        "letter": "H",
+        "clues": [
+          1,
+          5
+        ]
+      },
+      {
+        "cell": "6,4",
+        "letter": "A",
+        "clues": [
+          4,
+          5
+        ]
+      }
+    ],
+    "issues": [],
+    "allCluePathsWithinBounds": true,
+    "connected": true,
+    "noUnintendedWords": true
+  }
+}
