@@ -71,8 +71,8 @@ Total tantangan utama: **9**.
 ### Keputusan yang telah disepakati
 - Cakupan tokoh: **global**.
 - Ulama yang masih hidup: **termasuk**.
-- Satu tantangan khusus dengan satu bintang.
-- Total keseluruhan permainan menjadi **10 bintang**.
+- Satu tantangan khusus; hadiahnya lencana, bukan bintang.
+- Total keseluruhan permainan utama tetap **9 bintang**; Wilayah Bonus memberi lencana, bukan bintang.
 - Rekomendasi pembukaan: Wilayah Bonus terbuka setelah seluruh 9 tantangan utama diselesaikan.
 - Nama tokoh yang pernah diajukan masih merupakan **calon untuk diteliti**, belum menjadi daftar final.
 
@@ -86,7 +86,7 @@ Nama konsep permainan: **Buka Peti Ilmu**.
 | Profil | Jumlah pasangan |
 |---|---:|
 | Adik (kelas 1–3) | 5 pasangan |
-| Kakak (kelas 4–6) | 8 pasangan |
+| Kakak (kelas 4–6) | 7 pasangan |
 
 ### Tujuh tokoh yang ditetapkan untuk bank materi edisi ini
 - Ulama yang telah wafat: Syaikh Abdul Aziz bin Baz, Syaikh Muhammad Nashiruddin al-Albani, Syaikh Muhammad bin Shalih al-'Utsaimin, Syaikh Muqbil bin Hadi al-Wadi'i.
@@ -132,7 +132,7 @@ Tidak memerlukan akun/login. Progres terikat pada browser/perangkat. Sediakan to
 6. Umpan balik dan penjelasan setelah setiap jawaban.
 7. Hadiah bintang.
 8. Ringkasan progres dan pengaturan.
-9. Ringkasan penyelesaian seluruh permainan setelah 10 bintang/seluruh tantangan selesai.
+9. Ringkasan penyelesaian seluruh permainan setelah 9 bintang/seluruh tantangan selesai.
 
 ## Dokumen desain visual
 
