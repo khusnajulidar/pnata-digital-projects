@@ -84,7 +84,7 @@ Nama konsep permainan: **Buka Peti Ilmu**.
 - Jawaban salah boleh dicoba kembali; penjelasan tetap muncul setelah setiap jawaban.
 
 | Profil | Jumlah pasangan |
-|---|---|
+|---|---:|
 | Adik (kelas 1–3) | 5 pasangan |
 | Kakak (kelas 4–6) | 8 pasangan |
 
