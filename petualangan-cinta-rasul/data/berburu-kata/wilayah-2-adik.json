@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "1.0",
+  "puzzleId": "wilayah-2-adik-berburu-kata",
+  "title": "Berburu Kata — Keluarga Rasulullah ﷺ",
+  "region": 2,
+  "profile": "adik",
+  "source": {
+    "bank": "wilayah-2-bank-berburu-kata-v1.0-draf.md (bagian B)",
+    "generator": "gen_all.py",
+    "seed": 20261128,
+    "note": "Kisi dihasilkan otomatis dari bank materi."
+  },
+  "grid": {
+    "rows": 9,
+    "columns": 9,
+    "indexBase": 0
+  },
+  "letters": [
+    "KYTQASIMC",
+    "ESDMHWHZM",
+    "AAHALIMAH",
+    "BFHHTMSFP",
+    "BIAAWFJFZ",
+    "AYOMMSAOD",
+    "SYBZSHFYW",
+    "KABASMAYO",
+    "AHLHKARYA"
+  ],
+  "allowedDirections": [
+    "kanan",
+    "bawah"
+  ],
+  "words": [
+    {
+      "id": "W2-BK-A01",
+      "answer": "QASIM",
+      "text": "Putra Rasulullah ﷺ yang menjadi asal kun-yah beliau.",
+      "explanation": "Al-Qasim adalah putra Rasulullah ﷺ. Keterangan nama dan anak-anak beliau termasuk pembahasan sirah/biografi.",
+      "sourceType": "Sirah/biografi",
+      "reference": "Ibn Sa'd, Kitab ath-Thabaqat al-Kabir, jilid 1 bagian 1, “Account of the Children of the Apostle of Allah and Their Names”; Ibn al-Qayyim, Zad al-Ma'ad, bagian anak-anak beliau. Nomor halaman bergantung edisi.",
+      "start": {
+        "row": 0,
+        "column": 3
+      },
+      "direction": "kanan",
+      "length": 5,
+      "end": {
+        "row": 0,
+        "column": 7
+      }
+    },
+    {
+      "id": "W2-BK-A02",
+      "answer": "HAMZAH",
+      "text": "Paman Rasulullah ﷺ yang gugur sebagai syahid dalam Perang Uhud.",
+      "explanation": "Hamzah bin Abdul Muththalib adalah paman Rasulullah ﷺ dan dikenal sebagai Asadullah. Kisah kesyahidannya termasuk sirah.",
+      "sourceType": "Sirah/biografi",
+      "reference": "Ibn Hisham, as-Sirah an-Nabawiyyah, jilid 2, bagian Perang Uhud; Ibn Kathir, al-Bidayah wa an-Nihayah, peristiwa tahun 3 H. Nomor halaman mengikuti edisi yang dipakai.",
+      "start": {
+        "row": 3,
+        "column": 3
+      },
+      "direction": "bawah",
+      "length": 6,
+      "end": {
+        "row": 8,
+        "column": 3
+      }
+    },
+    {
+      "id": "W2-BK-A03",
+      "answer": "ABBAS",
+      "text": "Paman Rasulullah ﷺ yang meriwayatkan hadis tentang Abu Thalib.",
+      "explanation": "Al-Abbas bin Abdul Muththalib adalah paman Rasulullah ﷺ. Hadis tentang pertanyaannya mengenai Abu Thalib diriwayatkan dalam Sahih al-Bukhari.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih al-Bukhari 3883",
+      "start": {
+        "row": 2,
+        "column": 0
+      },
+      "direction": "bawah",
+      "length": 5,
+      "end": {
+        "row": 6,
+        "column": 0
+      }
+    },
+    {
+      "id": "W2-BK-A04",
+      "answer": "HALIMAH",
+      "text": "Ibu susuan Rasulullah ﷺ yang berasal dari Bani Sa'd.",
+      "explanation": "Halimah as-Sa'diyyah dikenal dalam kitab sirah sebagai ibu susuan Rasulullah ﷺ. Rincian kisah masa kecil beliau termasuk materi sirah, bukan hadis sahih yang otomatis mengesahkan setiap detail cerita yang beredar.",
+      "sourceType": "Sirah/biografi",
+      "reference": "Ibn Hisham, as-Sirah an-Nabawiyyah, jilid 1, bagian penyusuan dan masa kecil; al-Mubarakfuri, ar-Rahiq al-Makhtum, bagian masa kecil Nabi ﷺ.",
+      "start": {
+        "row": 2,
+        "column": 2
+      },
+      "direction": "kanan",
+      "length": 7,
+      "end": {
+        "row": 2,
+        "column": 8
+      }
+    },
+    {
+      "id": "W2-BK-A05",
+      "answer": "SAFIYYAH",
+      "text": "Bibi Rasulullah ﷺ dari jalur ayah; ia adalah putri Abdul Muththalib.",
+      "explanation": "Safiyyah binti Abdul Muththalib adalah bibi Rasulullah ﷺ. Jangan tertukar dengan Safiyyah binti Huyayy, salah seorang istri Rasulullah ﷺ.",
+      "sourceType": "Sirah/biografi",
+      "reference": "Ibn Hajar, al-Isabah fi Tamyiz ash-Shahabah, entri Safiyyah binti Abdul Muththalib; Ibn Sa'd, ath-Thabaqat al-Kubra, biografi Safiyyah binti Abdul Muththalib.",
+      "start": {
+        "row": 1,
+        "column": 1
+      },
+      "direction": "bawah",
+      "length": 8,
+      "end": {
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "id": "W2-BK-A06",
+      "answer": "JAFAR",
+      "text": "Putra Abu Thalib dan sepupu Rasulullah ﷺ; ia dikenal dengan julukan Dzul Janahain.",
+      "explanation": "Ja'far bin Abi Thalib adalah sepupu Rasulullah ﷺ. Kisah hijrahnya ke Habasyah termasuk sirah.",
+      "sourceType": "Sirah/biografi",
+      "reference": "Ibn Hisham, as-Sirah an-Nabawiyyah, jilid 1, bagian hijrah ke Habasyah; Ibn Hajar, al-Isabah, entri Ja'far bin Abi Thalib.",
+      "start": {
+        "row": 4,
+        "column": 6
+      },
+      "direction": "bawah",
+      "length": 5,
+      "end": {
+        "row": 8,
+        "column": 6
+      }
+    }
+  ],
+  "implementationNotes": [
+    "Koordinat memakai indeks mulai dari 0; start adalah huruf pertama kata.",
+    "Arah kata dibatasi sesuai profil (Adik: kanan/bawah; Kakak: ditambah diagonal bawah-kanan); tidak ada kata terbalik.",
+    "Tiap target muncul tepat sejumlah kemunculannya dalam daftar (umumnya satu kali; kata kembar seperti ZAINAB dua kali) pada kisi di seluruh 8 arah (divalidasi)."
+  ],
+  "status": "draft-grid-from-bank; pending visual QA and bank audit",
+  "validation": {
+    "issues": [],
+    "targetCount": 6,
+    "allTargetsAppearExactlyOnce": true,
+    "targetLetterShare": 0.444
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "1.0",
+  "puzzleId": "wilayah-1-adik-berburu-kata",
+  "title": "Berburu Kata — Jejak Rasulullah ﷺ",
+  "region": 1,
+  "profile": "adik",
+  "source": {
+    "bank": "wilayah-1-bank-berburu-kata-v1.0-draf.md (bagian B)",
+    "generator": "gen_all.py",
+    "seed": 20261128,
+    "note": "Kisi dihasilkan otomatis dari bank materi."
+  },
+  "grid": {
+    "rows": 8,
+    "columns": 8,
+    "indexBase": 0
+  },
+  "letters": [
+    "RMJDHRPL",
+    "YSBOMADA",
+    "AAAMTRKS",
+    "FBABARUM",
+    "AUTASNAA",
+    "NKOQUBAN",
+    "UNTAUPRY",
+    "JTNKTSUR"
+  ],
+  "allowedDirections": [
+    "kanan",
+    "bawah"
+  ],
+  "words": [
+    {
+      "id": "W1-BK-A1",
+      "answer": "ASMA",
+      "text": "Putri Abu Bakar yang membantu menyiapkan bekal perjalanan hijrah.",
+      "explanation": "Asma binti Abu Bakar membantu menyiapkan bekal perjalanan.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih al-Bukhari 3905",
+      "start": {
+        "row": 1,
+        "column": 7
+      },
+      "direction": "bawah",
+      "length": 4,
+      "end": {
+        "row": 4,
+        "column": 7
+      }
+    },
+    {
+      "id": "W1-BK-A2",
+      "answer": "SABUK",
+      "text": "Benda milik Asma yang disobek untuk mengikat kantong bekal perjalanan.",
+      "explanation": "Asma memotong sebagian ikat pinggangnya untuk mengikat mulut kantong bekal; karena peristiwa itu ia dikenal dengan gelar Dhat an-Nitaqayn.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih al-Bukhari 3905",
+      "start": {
+        "row": 1,
+        "column": 1
+      },
+      "direction": "bawah",
+      "length": 5,
+      "end": {
+        "row": 5,
+        "column": 1
+      }
+    },
+    {
+      "id": "W1-BK-A3",
+      "answer": "TSUR",
+      "text": "Nama gunung tempat terdapat gua yang didatangi Rasulullah ﷺ dan Abu Bakar saat hijrah.",
+      "explanation": "Rasulullah ﷺ dan Abu Bakar tinggal di sebuah gua di gunung Thaur selama tiga malam. Ejaan target bahasa Indonesia: TSUR.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih al-Bukhari 3905",
+      "start": {
+        "row": 7,
+        "column": 4
+      },
+      "direction": "kanan",
+      "length": 4,
+      "end": {
+        "row": 7,
+        "column": 7
+      }
+    },
+    {
+      "id": "W1-BK-A4",
+      "answer": "DOMBA",
+      "text": "Hewan yang digembalakan oleh Rasulullah ﷺ ketika muda.",
+      "explanation": "Rasulullah ﷺ pernah menggembalakan kambing/domba milik penduduk Makkah. Hadis menyebut ghanam (hewan ternak kambing/domba); kata target “DOMBA” adalah penyederhanaan kosakata anak.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih al-Bukhari 2262",
+      "start": {
+        "row": 0,
+        "column": 3
+      },
+      "direction": "bawah",
+      "length": 5,
+      "end": {
+        "row": 4,
+        "column": 3
+      }
+    },
+    {
+      "id": "W1-BK-A5",
+      "answer": "QUBA",
+      "text": "Nama masjid yang dibangun Rasulullah ﷺ ketika tinggal bersama Bani Amr bin Auf setelah tiba di Madinah.",
+      "explanation": "Rasulullah ﷺ tinggal bersama Bani Amr bin Auf selama beberapa malam dan mendirikan masjid Quba sebelum melanjutkan perjalanan ke Madinah.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih al-Bukhari 3906",
+      "start": {
+        "row": 5,
+        "column": 3
+      },
+      "direction": "kanan",
+      "length": 4,
+      "end": {
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "id": "W1-BK-A6",
+      "answer": "UNTA",
+      "text": "Hewan tunggangan yang disiapkan untuk perjalanan hijrah.",
+      "explanation": "Rasulullah ﷺ dan Abu Bakar menyiapkan dua unta untuk perjalanan hijrah.",
+      "sourceType": "Hadis sahih",
+      "reference": "Sahih al-Bukhari 3905",
+      "start": {
+        "row": 6,
+        "column": 0
+      },
+      "direction": "kanan",
+      "length": 4,
+      "end": {
+        "row": 6,
+        "column": 3
+      }
+    }
+  ],
+  "implementationNotes": [
+    "Koordinat memakai indeks mulai dari 0; start adalah huruf pertama kata.",
+    "Arah kata dibatasi sesuai profil (Adik: kanan/bawah; Kakak: ditambah diagonal bawah-kanan); tidak ada kata terbalik.",
+    "Tiap target muncul tepat sejumlah kemunculannya dalam daftar (umumnya satu kali; kata kembar seperti ZAINAB dua kali) pada kisi di seluruh 8 arah (divalidasi)."
+  ],
+  "status": "draft-grid-from-bank; pending visual QA and bank audit",
+  "validation": {
+    "issues": [],
+    "targetCount": 6,
+    "allTargetsAppearExactlyOnce": true,
+    "targetLetterShare": 0.406
+  }
+}
