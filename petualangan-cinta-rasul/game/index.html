@@ -2,11 +2,14 @@
 <html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Petualangan Cinta Rasul — P’Nata</title>
 <link rel="icon" href="../../petualangan-huruf-hijaiyah/PNata_Ikon_HQ_4x.png">
 <style>
-:root{--sand:#f3e4c8;--stone:#c98f5a;--green:#397a59;--deep:#24513f;--sky:#82c5d9;--teal:#347f83;--gold:#e6b957;--ink:#293b37;--ivory:#fff8eb}
+@font-face{font-family:"Nunito";src:url("../aset/fonts/Nunito-Variable.woff") format("woff");font-weight:200 1000;font-style:normal;font-display:swap}
+:root{--sand:#f3e4c8;--stone:#c98f5a;--green:#397a59;--deep:#24513f;--sky:#82c5d9;--teal:#347f83;--gold:#e6b957;--ink:#293b37;--ivory:#fff8eb;--bg:url("../desain/eksplorasi-background/mockup-01-background-kandidat-d.jfif")}
+body[data-bg="1"]{--bg:url("../aset/latar-w1.webp")}body[data-bg="2"]{--bg:url("../aset/latar-w2.webp")}body[data-bg="3"]{--bg:url("../aset/latar-w3.webp")}body[data-bg="b"]{--bg:url("../aset/latar-bonus.webp")}
 *{box-sizing:border-box}
 html,body{margin:0}
-body{color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#d9b783;min-height:100vh;position:relative;-webkit-tap-highlight-color:transparent}
-body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(255,247,229,.18),rgba(244,220,181,.34)),url("../desain/eksplorasi-background/mockup-01-background-kandidat-d.jfif") center/cover no-repeat}
+button{font-family:inherit}
+body{color:var(--ink);font-family:"Nunito",system-ui,-apple-system,"Segoe UI",sans-serif;background:#d9b783;min-height:100vh;position:relative;-webkit-tap-highlight-color:transparent}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(255,247,229,.18),rgba(244,220,181,.34)),var(--bg) center/cover no-repeat}
 body::after{content:"";position:fixed;right:14px;bottom:calc(12px + env(safe-area-inset-bottom,0px));width:68px;height:68px;background:url("../../petualangan-huruf-hijaiyah/PNata_Ikon_HQ_4x.png") center/contain no-repeat;opacity:.07;pointer-events:none;z-index:5}
 .screen{display:none;position:relative;z-index:1;min-height:100vh;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
 .screen.active{display:block}
@@ -34,7 +37,7 @@ body::after{content:"";position:fixed;right:14px;bottom:calc(12px + env(safe-are
 /* profil */
 .pcards{display:grid;gap:14px;margin:16px 0}
 .pcard{display:flex;align-items:center;gap:14px;text-align:left;width:100%;border:3px solid #e2cfad;background:linear-gradient(#fffdf7,#f6e9cf);border-radius:20px;padding:16px;min-height:108px;cursor:pointer;color:var(--ink);font:inherit;box-shadow:0 6px 0 #d9c29a;position:relative}
-.pcard svg{flex:0 0 72px;width:72px;height:72px}
+.pcard>img{flex:0 0 72px;width:72px;height:72px;border-radius:18px;object-fit:cover;box-shadow:0 3px 8px #5a371d33}
 .pcard b{display:block;font-size:24px;color:var(--deep);letter-spacing:.06em}
 .pcard span{color:#75664f;font-weight:700}
 .pcard.sel{border-color:var(--gold);background:linear-gradient(#fffbea,#fbe9b6);transform:translateY(-3px);box-shadow:0 9px 0 #d5a940}
@@ -43,23 +46,22 @@ body::after{content:"";position:fixed;right:14px;bottom:calc(12px + env(safe-are
 .note{text-align:center;color:#5f4a30;font-weight:800;font-size:14px;margin:6px 0 14px}
 @media(min-width:760px){.pcards{grid-template-columns:1fr 1fr}}
 /* peta */
-.map{position:relative;height:clamp(520px,78vh,640px);max-width:420px;margin:0 auto;border-radius:22px;overflow:hidden;background:linear-gradient(180deg,#f3e4c8cc,#e6c892cc);border:2px solid #fff9;box-shadow:inset 0 0 40px #c98f5a55}
-.map svg.path{position:absolute;inset:0;width:100%;height:100%}
-.node{position:absolute;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:6px;background:none;border:0;cursor:pointer;font:inherit;color:var(--ink);padding:0;min-width:48px;min-height:48px}
+.map{position:relative;width:100%;max-width:420px;aspect-ratio:1080/1680;margin:0 auto;border-radius:22px;overflow:hidden;background:#e6c892 url("../aset/peta-ilustrasi.webp") center/100% 100% no-repeat;border:2px solid #fff9;box-shadow:0 9px 24px #5a371d33}
+.node{position:absolute;transform:translate(-50%,-39px);display:flex;flex-direction:column;align-items:center;gap:6px;background:none;border:0;cursor:pointer;font:inherit;color:var(--ink);padding:0;min-width:48px;min-height:48px}
 .node .disc{width:78px;height:78px;border-radius:50%;display:grid;place-items:center;font-size:30px;font-weight:900;color:#fff;background:radial-gradient(circle at 35% 30%,#6bb28a,var(--green) 55%,var(--deep));border:4px solid var(--ivory);box-shadow:0 6px 12px #5a371d55;position:relative}
 .node .lab{background:var(--ivory);border-radius:12px;padding:5px 9px;font-size:12px;font-weight:900;color:var(--deep);box-shadow:0 3px 8px #5a371d33;max-width:150px;text-align:center;line-height:1.2}
-.node .st{font-size:11px;font-weight:800;color:#6e5236}
+.node .st{font-size:11px;font-weight:800;color:#6e5236;background:#fff8ebe6;border-radius:9px;padding:1px 8px}
 .node.locked .disc{background:radial-gradient(circle at 35% 30%,#b9a98f,#8a7a62);filter:saturate(.5)}
 .node.locked .lab{opacity:.85}
 .node.done .disc{background:radial-gradient(circle at 35% 30%,#f5d577,#d9a441);color:#6a4a10}
 .node .badge{position:absolute;right:-6px;top:-6px;width:30px;height:30px;border-radius:50%;background:var(--ivory);display:grid;place-items:center;box-shadow:0 2px 6px #0004}
-.node.bonus .lab{max-width:120px}.node.bonus .disc{width:58px;height:58px;font-size:22px;background:radial-gradient(circle at 35% 30%,#7fc1c6,var(--teal))}
+.node.bonus{flex-direction:column-reverse;transform:translate(-50%,calc(-100% + 33px))}.node.bonus .lab{max-width:120px}.node.bonus .disc{width:66px;height:66px;font-size:22px;background:radial-gradient(circle at 35% 30%,#7fc1c6,var(--teal))}.node.bonus .disc img{position:absolute;inset:0;width:100%;height:100%;border-radius:50%;object-fit:cover}
 .hint2{text-align:center;font-weight:800;color:#fff;text-shadow:0 1px 5px #0007;margin:12px 0 4px}
 .toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--deep);color:#fff;font-weight:800;padding:12px 16px;border-radius:14px;box-shadow:0 8px 20px #0005;z-index:30;max-width:90%;text-align:center;display:none}
 /* mode */
 .mcards{display:grid;gap:14px;margin-top:14px}
 .mcard{display:flex;align-items:center;gap:14px;text-align:left;width:100%;border:3px solid #e2cfad;background:linear-gradient(#fffdf7,#f6e9cf);border-radius:20px;padding:14px;min-height:112px;cursor:pointer;color:var(--ink);font:inherit;box-shadow:0 6px 0 #d9c29a}
-.mcard svg{flex:0 0 76px;width:76px;height:76px}
+.mcard>img{flex:0 0 76px;width:76px;height:76px;border-radius:18px;object-fit:cover;box-shadow:0 3px 8px #5a371d33}
 .mcard b{display:block;font-size:19px;color:var(--deep)}
 .mcard em{display:block;font-style:normal;color:#75664f;font-weight:700;font-size:13px;margin:2px 0 6px}
 .mcard .stt{display:inline-block;font-size:12px;font-weight:900;padding:4px 9px;border-radius:12px;background:#e9d5b5;color:#6e5236}
@@ -162,8 +164,8 @@ body::after{content:"";position:fixed;right:14px;bottom:calc(12px + env(safe-are
  <div class="panel top"><button class="btn back" data-go="open">‹ KEMBALI</button><span class="dev" id="devTag1" hidden>MODE UJI</span></div>
  <div style="text-align:center"><h1 class="ttl">Pilih Profil</h1><p class="sub">Siapa yang akan berpetualang hari ini?</p></div>
  <div class="pcards" role="radiogroup" aria-label="Profil">
-  <button class="pcard" role="radio" aria-checked="false" data-p="adik"><svg viewBox="0 0 72 72" aria-hidden="true"><rect x="16" y="20" width="40" height="42" rx="12" fill="#c98f5a"/><rect x="22" y="34" width="28" height="18" rx="6" fill="#e6b957"/><path d="M26 20c0-9 20-9 20 0" fill="none" stroke="#24513f" stroke-width="5" stroke-linecap="round"/><path d="M36 38l2.4 5 5.4.6-4 3.7 1.1 5.3-4.9-2.7-4.9 2.7 1.1-5.3-4-3.7 5.4-.6z" fill="#fff8eb"/></svg><div><b>ADIK</b><span>Kelas 1–3</span></div><i class="ck"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M3 9.5l4 4 8-9" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></i></button>
-  <button class="pcard" role="radio" aria-checked="false" data-p="kakak"><svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="27" fill="#347f83"/><circle cx="36" cy="36" r="21" fill="#fff8eb"/><path d="M36 14l7 22-7 22-7-22z" fill="#e6b957"/><path d="M36 14l7 22H29z" fill="#c98f5a"/><circle cx="36" cy="36" r="3.4" fill="#24513f"/></svg><div><b>KAKAK</b><span>Kelas 4–6</span></div><i class="ck"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M3 9.5l4 4 8-9" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></i></button>
+  <button class="pcard" role="radio" aria-checked="false" data-p="adik"><img src="../aset/ikon-profil-adik.png" alt="" width="72" height="72"><div><b>ADIK</b><span>Kelas 1–3</span></div><i class="ck"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M3 9.5l4 4 8-9" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></i></button>
+  <button class="pcard" role="radio" aria-checked="false" data-p="kakak"><img src="../aset/ikon-profil-kakak.png" alt="" width="72" height="72"><div><b>KAKAK</b><span>Kelas 4–6</span></div><i class="ck"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M3 9.5l4 4 8-9" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></i></button>
  </div>
  <p class="note">Pilihan ini menyesuaikan tingkat tantangan permainan.</p>
  <div style="text-align:center"><button class="btn main" id="btnProfileGo" disabled>LANJUTKAN</button></div>
@@ -174,7 +176,6 @@ body::after{content:"";position:fixed;right:14px;bottom:calc(12px + env(safe-are
  <div class="panel top"><button class="btn back" data-go="profile">‹ KEMBALI</button><div style="text-align:center;flex:1"><b style="color:var(--deep)">Peta Petualangan</b></div><button class="btn soft" id="btnSettings" aria-label="Progres dan pengaturan">Progres</button></div>
  <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:10px"><span class="chip" id="mapProf"></span><span class="chip" id="mapStars"></span><span class="dev" id="devTag2" hidden>MODE UJI</span></div>
  <div class="map" id="map">
-  <svg class="path" viewBox="0 0 360 560" preserveAspectRatio="none" aria-hidden="true"><path d="M95 95 C 300 120, 70 220, 265 265 S 70 400, 100 435 S 250 440, 285 465" fill="none" stroke="#fff8eb" stroke-width="16" stroke-linecap="round" opacity=".55"/><path d="M95 95 C 300 120, 70 220, 265 265 S 70 400, 100 435 S 250 440, 285 465" fill="none" stroke="#c98f5a" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12"/></svg>
  </div>
  <p class="hint2">Pilih wilayah untuk memulai perjalanan.</p>
 </div></section>
@@ -182,7 +183,7 @@ body::after{content:"";position:fixed;right:14px;bottom:calc(12px + env(safe-are
 <!-- 4. PILIH PERMAINAN -->
 <section class="screen" id="s-modes"><div class="wrap">
  <div class="panel top"><button class="btn back" data-go="map">‹ PETA</button><div style="text-align:center;flex:1"><b style="color:var(--deep)">Pilih Permainan</b></div><span class="chip" id="modeProf"></span></div>
- <div style="text-align:center"><span class="chip" id="modeRegion"></span><p class="sub" style="margin-top:10px">Pilih permainan yang ingin kamu mainkan.</p></div>
+ <div class="panel" style="text-align:center;padding:12px"><span class="chip" id="modeRegion"></span><p class="sub" style="margin-top:10px">Pilih permainan yang ingin kamu mainkan.</p></div>
  <div class="mcards" id="mcards"></div>
 </div></section>
 
@@ -234,7 +235,7 @@ const starCount=p=>Object.keys(st.done[p]).filter(k=>/^\d:/.test(k)).length;
 const unlocked=(p,r)=>DEV||r===1||regionDone(p,r-1);
 const profChip=()=>PROF[st.profile].label+" · "+PROF[st.profile].grade;
 function toast(t){const e=$("toast");e.textContent=t;e.style.display="block";clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display="none",3200);}
-function show(id){if(stopPlay&&id!=="play"){stopPlay();stopPlay=null;}document.querySelectorAll(".screen").forEach(s=>s.classList.toggle("active",s.id==="s-"+id));window.scrollTo(0,0);
+function show(id){if(stopPlay&&id!=="play"){stopPlay();stopPlay=null;}document.body.dataset.bg=(id==="modes"||id==="play"||id==="reward")?String(curR):"0";document.querySelectorAll(".screen").forEach(s=>s.classList.toggle("active",s.id==="s-"+id));window.scrollTo(0,0);
  if(id==="profile")renderProfile();if(id==="map")renderMap();if(id==="modes")renderModes();}
 document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>show(b.dataset.go));
 document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>b.closest(".modal").classList.remove("on"));
@@ -249,32 +250,29 @@ function paintProfile(){document.querySelectorAll(".pcard").forEach(c=>{const on
 document.querySelectorAll(".pcard").forEach(c=>c.onclick=()=>{pick=c.dataset.p;paintProfile();});
 $("btnProfileGo").onclick=()=>{if(!pick)return;st.profile=pick;save();show("map");};
 /* peta */
-const NODES=[{r:1,x:95,y:95},{r:2,x:265,y:265},{r:3,x:100,y:435}];
+const NODES=[{r:1,x:32.6,y:18.2},{r:2,x:72.9,y:38.5},{r:3,x:26.7,y:67.8}]; /* % dari lebar/tinggi peta-ilustrasi.webp (titik tengah pelataran) */
 const lockSvg='<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="2" fill="#6e5236"/><path d="M5 7V5a3 3 0 016 0v2" fill="none" stroke="#6e5236" stroke-width="2"/></svg>';
 const starSvg='<svg width="18" height="18" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6l13 28 30 4-22 21 6 30-27-15-27 15 6-30L7 38l30-4z" fill="#d9a441"/></svg>';
 function renderMap(){const p=st.profile;if(!p){show("profile");return;}$("mapProf").textContent=profChip();$("mapStars").textContent="Bintang: "+starCount(p)+" / 9";
  const m=$("map");m.querySelectorAll(".node").forEach(n=>n.remove());
  NODES.forEach(n=>{const open=unlocked(p,n.r),dn=regionDone(p,n.r),cnt=MODES.filter(([k])=>isDone(p,n.r,k)).length;
-  const b=document.createElement("button");b.className="node"+(open?"":" locked")+(dn?" done":"");b.style.left=n.x/360*100+"%";b.style.top=n.y/560*100+"%";
+  const b=document.createElement("button");b.className="node"+(open?"":" locked")+(dn?" done":"");b.style.left=n.x+"%";b.style.top=n.y+"%";
   const stt=!open?"Terkunci":dn?"Selesai":cnt+" / 3 selesai";
   b.setAttribute("aria-label","Wilayah "+n.r+": "+REG[n.r]+". "+stt);
   b.innerHTML='<span class="disc">'+n.r+'<span class="badge">'+(!open?lockSvg:dn?starSvg:"")+'</span></span><span class="lab"></span><span class="st"></span>';
   b.querySelector(".lab").textContent=REG[n.r];b.querySelector(".st").textContent=stt;if(open&&!dn)b.querySelector(".badge").style.display="none";
   b.onclick=()=>{if(!open){toast("Selesaikan semua tantangan di Wilayah "+(n.r-1)+" lebih dulu.");return;}curR=n.r;show("modes");};m.appendChild(b);});
- const ob=DEV||starCount(p)>=9,bd=!!st.done[p]["b:mt"],bn=document.createElement("button");bn.className="node bonus"+(ob?"":" locked")+(bd?" done":"");bn.style.left=285/360*100+"%";bn.style.top=465/560*100+"%";
- const bs=!ob?"Terkunci":bd?"Selesai":"Terbuka";bn.setAttribute("aria-label","Bonus: Jejak Para Ulama. "+bs);bn.innerHTML='<span class="disc">★</span><span class="lab">Bonus: Jejak Para Ulama</span><span class="st"></span>';bn.querySelector(".st").textContent=bs;
+ const ob=DEV||starCount(p)>=9,bd=!!st.done[p]["b:mt"],bn=document.createElement("button");bn.className="node bonus"+(ob?"":" locked")+(bd?" done":"");bn.style.left="74.9%";bn.style.top="85.4%";
+ const bs=!ob?"Terkunci":bd?"Selesai":"Terbuka";bn.setAttribute("aria-label","Bonus: Jejak Para Ulama. "+bs);bn.innerHTML='<span class="disc"><img src="../aset/ikon-bonus.png" alt="" width="66" height="66"></span><span class="lab">Bonus: Jejak Para Ulama</span><span class="st"></span>';bn.querySelector(".st").textContent=bs;
  bn.onclick=()=>{if(!ob){toast("Selesaikan 9 tantangan utama untuk membuka bonus.");return;}curR="b";startPlay("mt");};m.appendChild(bn);}
 /* pilih permainan */
-const ICON={
- tts:'<svg viewBox="0 0 76 76" aria-hidden="true"><rect x="8" y="10" width="46" height="46" rx="8" fill="#fffdf8" stroke="#a88b68" stroke-width="3"/><path d="M8 25h46M8 40h46M23 10v46M38 10v46" stroke="#a88b68" stroke-width="2"/><rect x="23" y="25" width="15" height="15" fill="#e6b957"/><path d="M48 66l22-36 5 4-20 36-9 2z" fill="#c98f5a"/><path d="M48 66l2-8 7 5z" fill="#24513f"/></svg>',
- bk:'<svg viewBox="0 0 76 76" aria-hidden="true"><rect x="6" y="8" width="52" height="52" rx="8" fill="#fffdf8" stroke="#a88b68" stroke-width="3"/><g fill="#a88b68" font-family="system-ui" font-weight="900" font-size="13"><text x="13" y="26">K A T</text><text x="13" y="42">A B C</text><text x="13" y="57">S D E</text></g><circle cx="48" cy="46" r="14" fill="#82c5d955" stroke="#347f83" stroke-width="5"/><path d="M58 56l12 12" stroke="#c98f5a" stroke-width="7" stroke-linecap="round"/></svg>',
- mt:'<svg viewBox="0 0 76 76" aria-hidden="true"><rect x="6" y="12" width="26" height="34" rx="6" fill="#fffdf8" stroke="#a88b68" stroke-width="3"/><rect x="44" y="30" width="26" height="34" rx="6" fill="#fff1c7" stroke="#d9a441" stroke-width="3"/><path d="M32 29c10 0 4 22 12 22" fill="none" stroke="#397a59" stroke-width="4" stroke-dasharray="1 7" stroke-linecap="round"/><circle cx="32" cy="29" r="4" fill="#397a59"/><circle cx="44" cy="51" r="4" fill="#397a59"/></svg>'};
+const ICON={tts:'<img src="../aset/ikon-tts.png" alt="" width="76" height="76">',bk:'<img src="../aset/ikon-bk.png" alt="" width="76" height="76">',mt:'<img src="../aset/ikon-mt.png" alt="" width="76" height="76">',bx:'<img src="../aset/ikon-misi.png" alt="" width="76" height="76">'};
 function renderModes(){const p=st.profile;$("modeProf").textContent=profChip();$("modeRegion").textContent="Wilayah "+curR+" · "+REG[curR];const box=$("mcards");box.innerHTML="";
  MODES.forEach(([k,name,desc])=>{const d=isDone(p,curR,k),av=AVAILABLE[k],b=document.createElement("button");b.className="mcard"+(d?" done":"")+(av?"":" off");
   b.innerHTML=ICON[k]+'<div><b></b><em></em><span class="stt"></span></div>';b.querySelector("b").textContent=name;b.querySelector("em").textContent=desc;
   b.querySelector(".stt").textContent=!av?"Segera hadir":d?"Selesai ✓ · 1 bintang":"Belum dimainkan";
   b.setAttribute("aria-disabled",!av);b.onclick=()=>{if(!av){toast("Permainan ini akan segera hadir.");return;}startPlay(k);};box.appendChild(b);});
- const X=GAME_DATA.bkx[curR+"-"+p];if(X&&(DEV||isDone(p,curR,"bk"))){const d=!!st.done[p]["m"+curR+":bx"],b=document.createElement("button");b.className="mcard"+(d?" done":"");b.innerHTML=ICON.bk+'<div><b></b><em></em><span class="stt"></span></div>';b.querySelector("b").textContent=X.title;b.querySelector("em").textContent="Misi tersembunyi! Temukan semua namanya.";b.querySelector(".stt").textContent=d?"Selesai ✓ · lencana misi":"Belum dimainkan";b.onclick=()=>startPlay("bx");box.appendChild(b);}}
+ const X=GAME_DATA.bkx[curR+"-"+p];if(X&&(DEV||isDone(p,curR,"bk"))){const d=!!st.done[p]["m"+curR+":bx"],b=document.createElement("button");b.className="mcard"+(d?" done":"");b.innerHTML=ICON.bx+'<div><b></b><em></em><span class="stt"></span></div>';b.querySelector("b").textContent=X.title;b.querySelector("em").textContent="Misi tersembunyi! Temukan semua namanya.";b.querySelector(".stt").textContent=d?"Selesai ✓ · lencana misi":"Belum dimainkan";b.onclick=()=>startPlay("bx");box.appendChild(b);}}
 /* progres dan pengaturan */
 function renderSettings(){const b=$("setBody");b.innerHTML="";["adik","kakak"].forEach(p=>{const h=document.createElement("p");h.innerHTML="<b></b>";h.firstChild.textContent=PROF[p].label+" · "+PROF[p].grade+" — "+starCount(p)+" / 9 bintang";b.appendChild(h);
  [1,2,3].forEach(r=>{const row=document.createElement("div");row.className="prow";const names=MODES.map(([k,n])=>n.split(" ")[0]+(isDone(p,r,k)?" ✓":" –")).join("  ");row.innerHTML="<span></span><span></span>";row.children[0].textContent="Wilayah "+r;row.children[1].textContent=names;b.appendChild(row);});[2,3].filter(r=>GAME_DATA.bkx[r+"-"+p]).forEach(r=>{const mr=document.createElement("div");mr.className="prow";mr.innerHTML="<span></span><span></span>";mr.children[0].textContent="Misi Khusus W"+r;mr.children[1].textContent=GAME_DATA.bkx[r+"-"+p].title+(st.done[p]["m"+r+":bx"]?" ✓":" –");b.appendChild(mr);});
