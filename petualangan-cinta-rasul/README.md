@@ -33,7 +33,7 @@ Cakupan: nama dan nasab, kelahiran dan masa kecil, keluarga sebelum kenabian, aw
 ### Wilayah 2 — Keluarga Rasulullah ﷺ (menengah)
 Cakupan: istri-istri, anak-anak, orang tua, paman/kerabat dekat, dan hubungan keluarga.
 
-### Wilayah 3 — Taman Para Shahabat (lanjutan)
+### Wilayah 3 — Taman Para Sahabat (lanjutan)
 Cakupan: Khulafa ar-Rasyidun, sepuluh Shahabat yang diberi kabar gembira dengan Surga, Muhajirin dan Anshar, keutamaan khusus, peran dan kisah yang terverifikasi.
 
 ### Tiga mode permainan di setiap wilayah
@@ -71,8 +71,8 @@ Total tantangan utama: **9**.
 ### Keputusan yang telah disepakati
 - Cakupan tokoh: **global**.
 - Ulama yang masih hidup: **termasuk**.
-- Satu tantangan khusus dengan satu bintang.
-- Total keseluruhan permainan menjadi **10 bintang**.
+- Satu tantangan khusus; hadiahnya lencana, bukan bintang.
+- Total keseluruhan permainan utama tetap **9 bintang**; Wilayah Bonus memberi lencana, bukan bintang.
 - Rekomendasi pembukaan: Wilayah Bonus terbuka setelah seluruh 9 tantangan utama diselesaikan.
 - Nama tokoh yang pernah diajukan masih merupakan **calon untuk diteliti**, belum menjadi daftar final.
 
@@ -86,13 +86,13 @@ Nama konsep permainan: **Buka Peti Ilmu**.
 | Profil | Jumlah pasangan |
 |---|---:|
 | Adik (kelas 1–3) | 5 pasangan |
-| Kakak (kelas 4–6) | 8 pasangan |
+| Kakak (kelas 4–6) | 7 pasangan |
 
-### Delapan tokoh yang ditetapkan untuk bank materi edisi ini
+### Tujuh tokoh yang ditetapkan untuk bank materi edisi ini
 - Ulama yang telah wafat: Syaikh Abdul Aziz bin Baz, Syaikh Muhammad Nashiruddin al-Albani, Syaikh Muhammad bin Shalih al-'Utsaimin, Syaikh Muqbil bin Hadi al-Wadi'i.
 - Ulama yang masih hidup: Syaikh Shalih al-Fauzan, Syaikh Abdul Muhsin al-'Abbad, Syaikh Abdul Razzaq al-Badr.
 
-Delapan tokoh tersebut telah dimasukkan ke bank materi versi 1.0. Daftar ini bukan pemeringkatan. Rujukan spesifik dicantumkan pada setiap pasangan soal; koreksi faktual tetap wajib dilakukan bila ditemukan kekeliruan pada pemeriksaan akhir.
+Tujuh tokoh tersebut telah dimasukkan ke bank materi versi 1.0. Daftar ini bukan pemeringkatan. Rujukan spesifik dicantumkan pada setiap pasangan soal; koreksi faktual tetap wajib dilakukan bila ditemukan kekeliruan pada pemeriksaan akhir.
 
 ### Standar verifikasi tokoh
 Setiap profil harus memiliki:
@@ -132,7 +132,7 @@ Tidak memerlukan akun/login. Progres terikat pada browser/perangkat. Sediakan to
 6. Umpan balik dan penjelasan setelah setiap jawaban.
 7. Hadiah bintang.
 8. Ringkasan progres dan pengaturan.
-9. Ringkasan penyelesaian seluruh permainan setelah 10 bintang/seluruh tantangan selesai.
+9. Ringkasan penyelesaian seluruh permainan setelah 9 bintang/seluruh tantangan selesai.
 
 ## Dokumen desain visual
 
@@ -179,7 +179,7 @@ Tidak memerlukan akun/login. Progres terikat pada browser/perangkat. Sediakan to
 
 **Catatan status:** Dokumen yang berlabel draf/kandidat belum merupakan bank final untuk produksi. Pemeriksaan sumber dan bahasa anak tetap menjadi gerbang sebelum pembuatan grid.
 
-- [Wilayah 1 — Jejak Rasulullah ﷺ, Berburu Kata v1.0 (draf)](materi/wilayah-1-bank-berburu-kata-v1.0-draf.md)\n- [Wilayah 2 — Keluarga Rasulullah ﷺ, Berburu Kata v1.1 (draf revisi)](materi/wilayah-2-bank-berburu-kata-v1.0-draf.md)\n- [Wilayah 3 — Taman Para Shahabat, Berburu Kata v1.1 (draf revisi)](materi/wilayah-3-bank-berburu-kata-v1.0-draf.md)
+- [Wilayah 1 — Jejak Rasulullah ﷺ, Berburu Kata v1.0 (draf)](materi/wilayah-1-bank-berburu-kata-v1.0-draf.md)\n- [Wilayah 2 — Keluarga Rasulullah ﷺ, Berburu Kata v1.1 (draf revisi)](materi/wilayah-2-bank-berburu-kata-v1.0-draf.md)\n- [Wilayah 3 — Taman Para Sahabat, Berburu Kata v1.1 (draf revisi)](materi/wilayah-3-bank-berburu-kata-v1.0-draf.md)
 
 ### Catatan terbaru
 
