@@ -9,6 +9,11 @@ VIEWS={'land':(1280,720),'tablet':(820,1180),'hp':(390,780),'hp-pendek':(740,360
 STUB="""window.Audio=class{constructor(s){this.src=s;this._l={};this.currentTime=0}addEventListener(t,f){(this._l[t]=this._l[t]||[]).push(f)}
 play(){setTimeout(()=>(this._l.ended||[]).forEach(f=>f()),30);return Promise.resolve()}pause(){}}"""
 CH={0:0,2:0,5:1,7:0,10:0,11:0,12:0,13:0,14:0,15:1,16:0,18:0,21:0}
+async def drag(pg,src,dst):
+    a=await pg.locator(src).first.bounding_box(); b=await pg.locator(dst).first.bounding_box()
+    ax,ay=a['x']+a['width']/2,a['y']+a['height']/2
+    await pg.mouse.move(ax,ay); await pg.mouse.down(); await pg.mouse.move(ax+20,ay-20,steps=4)
+    await pg.mouse.move(b['x']+b['width']/2,b['y']+b['height']/2,steps=10); await pg.mouse.up(); await pg.wait_for_timeout(60)
 async def solve(pg,i,log):
     c=lambda s: pg.click(s)
     if i in CH: await c(f'[data-choice="{CH[i]}"]')
@@ -17,7 +22,12 @@ async def solve(pg,i,log):
     elif i==4:
         await c('[data-action=select-bismillah]'); await c('[data-action=audio]'); await pg.wait_for_timeout(80); await c('[data-action=start-meal]')
     elif i in (3,24):
-        for k in range(3): await c(f'[data-seq="{k}"]'); await c(f'[data-slot="{k}"]')
+        # seret-dan-lepas; gambar lain harus tetap di tempatnya setelah satu gambar dipasang
+        pos=lambda k: pg.evaluate(f'(()=>{{const r=document.querySelector(\'[data-seq="{k}"]\').getBoundingClientRect();return [Math.round(r.x),Math.round(r.y)]}})()')
+        before=[await pos(1),await pos(2)]
+        for k in range(3):
+            await drag(pg,f'[data-seq="{k}"]:not(.placed)',f'[data-slot="{k}"]')
+            if k==0 and [await pos(1),await pos(2)]!=before: log.append((f'akt{i+1}','gambar-bergeser-setelah-dipasang'))
     elif i==6: await c('[data-stepchoice="1"]'); await c('[data-action=simulate-pick]')
     elif i==8: await c('.hot.near')
     elif i==9: await c('[data-stepchoice="1"]'); await c('.hot.near')

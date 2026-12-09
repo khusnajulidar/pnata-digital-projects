@@ -133,8 +133,9 @@ function hotspots(near,far){return '<button class="hot near" '+near+' aria-label
 function sequenceUI(d,id){const list=d[2],tidy=d[4]==="tidy",codes=SEQ_ART[id];
  const names=tidy?["Tempat piring","Tempat gelas","Tempat sendok"]:list.map((_,i)=>"Urutan "+(i+1));
  const slots=list.map((_,i)=>{const v=state.sequence[i];return '<button type="button" class="slot '+(v!==undefined?"filled":"")+'" data-slot="'+i+'" aria-label="'+names[i]+'">'+(v!==undefined?art(codes[v],list[v])+'<span class="cap">'+esc(list[v])+'</span>':'<span class="n">'+(i+1)+'</span><span class="cap">'+(tidy?names[i]:"")+'</span>')+'</button>'}).join("");
- const tray=list.map((v,i)=>state.sequence.includes(i)?"":'<button class="pick '+(state.sel===i?"sel":"")+'" data-seq="'+i+'" aria-label="Pilih '+esc(v)+'">'+art(codes[i],v)+'<span>'+esc(v)+'</span></button>').join("");
- return '<div class="board"><div class="slots">'+slots+'</div><p class="instr">'+(tidy?"Sentuh satu perlengkapan, lalu sentuh tempat yang sesuai.":"Sentuh satu gambar, lalu sentuh tempat urutannya.")+'</p><div class="tray">'+tray+'</div></div>'}
+ /* Gambar yang sudah dipasang tetap menempati kotaknya (disembunyikan), jadi gambar lain tidak bergeser. */
+ const tray=list.map((v,i)=>{const placed=state.sequence.includes(i);return '<button class="pick '+(placed?"placed":state.sel===i?"sel":"")+'" data-seq="'+i+'" '+(placed?'tabindex="-1" aria-hidden="true" disabled':'aria-label="Seret '+esc(v)+'"')+'>'+art(codes[i],v)+'<span>'+esc(v)+'</span></button>'}).join("");
+ return '<div class="board"><div class="slots">'+slots+'</div><p class="instr">'+(tidy?"Seret satu perlengkapan ke tempat yang sesuai.":"Seret satu gambar ke tempat urutannya.")+'</p><div class="tray">'+tray+'</div></div>'}
 function preMealUI(){const c=isDone(),b=state.bismillahSelected||c,a=state.audioHeard||c;
  const row=(on,inner)=>'<div class="stepline">'+inner+'<span class="check '+(on?"on":"")+'">'+I.check+'</span></div>';
  return '<div class="steps3"><div class="dcard"><span class="tag">LANGKAH 1</span><p class="arabic" dir="rtl" lang="ar" style="margin:0;font-size:clamp(34px,7vmin,60px)">بِسْمِ اللَّهِ</p></div>'+
@@ -181,6 +182,41 @@ function placeSeq(src,slot){const d=cur(),n=d[2].length,prev=state.sequence.inde
  if(prev>=0)state.sequence[prev]=disp;state.sequence[slot]=src;state.sel=null;
  const filled=Array.from({length:n},(_,i)=>state.sequence[i]!==undefined).every(Boolean),ok=filled&&Array.from({length:n},(_,i)=>state.sequence[i]===i).every(Boolean);
  if(ok)complete();else if(filled){state.sequence=[];renderActivity();say("Belum tepat. Gambar dikembalikan, ayo susun lagi.","bad");playFeedback("cobaLagi")}else renderActivity()}
+
+/* ===== Seret-dan-lepas (mouse dan sentuhan) untuk aktivitas susun/urutan =====
+   Seret gambar dari baki atau dari slot ke slot. Dilepas di luar slot: gambar kembali ke baki.
+   Ketuk tanpa menyeret tetap berfungsi sebagai cadangan (pilih gambar, lalu ketuk slot). */
+let drag=null,suppressClick=false;
+const slotAt=(x,y)=>{const el=document.elementFromPoint(x,y);return el&&el.closest?el.closest(".slot"):null};
+const clearOver=()=>document.querySelectorAll(".slot.over").forEach(el=>el.classList.remove("over"));
+ROOT.addEventListener("dragstart",e=>e.preventDefault());
+ROOT.addEventListener("click",e=>{if(suppressClick){e.stopImmediatePropagation();e.preventDefault()}},true);
+ROOT.addEventListener("pointerdown",e=>{
+ if(e.button>0||state.screen!=="activity")return;
+ const t=cur()[4];if(t!=="sequence"&&t!=="tidy")return;
+ const pick=e.target.closest(".pick:not(.placed)"),slotEl=e.target.closest(".slot.filled");
+ const src=pick?+pick.dataset.seq:slotEl?state.sequence[+slotEl.dataset.slot]:undefined;
+ if(src===undefined)return;
+ drag={src,from:pick||slotEl,x:e.clientX,y:e.clientY,moved:false,ghost:null,id:e.pointerId}});
+document.addEventListener("pointermove",e=>{
+ if(!drag||e.pointerId!==drag.id)return;
+ if(!drag.moved){
+  if(Math.hypot(e.clientX-drag.x,e.clientY-drag.y)<8)return;
+  drag.moved=true;const g=document.createElement("div");g.className="ghost";const a=drag.from.querySelector(".art");g.innerHTML=a?a.outerHTML:"";
+  document.body.appendChild(g);drag.ghost=g;drag.from.classList.add("drag")}
+ drag.ghost.style.left=e.clientX+"px";drag.ghost.style.top=e.clientY+"px";
+ clearOver();const s=slotAt(e.clientX,e.clientY);if(s)s.classList.add("over")});
+function endDrag(e){
+ if(!drag||e.pointerId!==drag.id)return;
+ const d=drag;drag=null;clearOver();if(d.ghost)d.ghost.remove();
+ if(!d.moved)return;
+ suppressClick=true;setTimeout(()=>{suppressClick=false},50);
+ if(e.type==="pointercancel"){d.from.classList.remove("drag");return}
+ const s=slotAt(e.clientX,e.clientY);
+ if(s)placeSeq(d.src,+s.dataset.slot);
+ else if(state.sequence.includes(d.src)){state.sequence[state.sequence.indexOf(d.src)]=undefined;state.sel=null;renderActivity()}
+ else d.from.classList.remove("drag")}
+document.addEventListener("pointerup",endDrag);document.addEventListener("pointercancel",endDrag);
 
 ROOT.addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.disabled)return;const ds=b.dataset;
  if(ds.action){switch(ds.action){

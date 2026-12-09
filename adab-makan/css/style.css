@@ -168,6 +168,9 @@ button:disabled{cursor:not-allowed}
 .pick .art{aspect-ratio:auto;height:clamp(54px,12vh,100px)}
 .pick.sel{box-shadow:0 0 0 6px var(--orange),0 0 0 9px #fff,0 8px 0 6px rgba(217,130,42,.35);transform:translateY(-6px)}
 .pick.drag{opacity:.35}
+.pick{cursor:grab}.pick.placed{visibility:hidden;pointer-events:none}
+.slot.filled{touch-action:none;user-select:none;cursor:grab}
+.art img{-webkit-user-drag:none;user-drag:none}
 .ghost{position:fixed;z-index:50;pointer-events:none;width:110px;opacity:.92;transform:translate(-50%,-60%) rotate(-4deg);filter:drop-shadow(0 10px 10px rgba(0,0,0,.25))}
 .instr{margin:0;font-weight:800;text-align:center;color:var(--ink2);font-size:clamp(14px,2vmin + 3px,20px)}
 
@@ -211,3 +214,11 @@ button:disabled{cursor:not-allowed}
 @media (orientation:portrait),(max-width:700px){.mcard .mtext{align-items:flex-start}}
 @media (orientation:portrait){.scene.pv{width:min(80vw,38vh,380px)}.scene.pv .art{aspect-ratio:1/1}.scene.pv img{object-fit:cover!important;object-position:50% 100%}}
 .art picture{display:contents}
+/* Ponsel landscape pendek: slot dan baki berdampingan supaya keduanya terlihat bersamaan (perlu untuk seret-dan-lepas). */
+@media (orientation:landscape) and (max-height:460px){
+ .board{flex-direction:row;align-items:center;justify-content:center;gap:16px}
+ .board .instr{display:none}
+ .board .slots,.board .tray{flex:1;min-width:0;gap:8px}
+ .board .slot{height:64px;min-height:0}.board .slot .n{font-size:30px}
+ .board .pick{padding:5px;gap:3px;font-size:11px}.board .pick .art{height:46px}
+}
