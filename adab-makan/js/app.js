@@ -73,7 +73,7 @@ const I={
 };
 const starIcon=on=>I.star.replace("%C",on?"earned":"");
 const stars=()=>'<div class="stars" role="img" aria-label="'+progress.completedMissions.length+' dari 5 bintang">'+Array.from({length:5},(_,i)=>starIcon(progress.completedMissions.includes(i))).join("")+'</div>';
-function art(code,label,cls="",ph=null,fb=""){return '<span class="art '+cls+'"><span class="ph">'+(ph??esc(label))+'</span><img src="'+IMG+code+'.webp" alt="" decoding="async"'+(fb?' data-fb="'+fb+'"':"")+'></span>'}
+function art(code,label,cls="",ph=null,fb="",pcode=""){const im='<img src="'+IMG+code+'.webp" alt="" decoding="async"'+(fb?' data-fb="'+fb+'"':"")+'>';return '<span class="art '+cls+'"><span class="ph">'+(ph??esc(label))+'</span>'+(pcode?'<picture><source media="(orientation:portrait)" srcset="'+IMG+pcode+'.webp">'+im+'</picture>':im)+'</span>'}
 ROOT.addEventListener("error",e=>{const t=e.target;if(t&&t.tagName==="IMG"){if(t.dataset.fb&&!t.dataset.tried){t.dataset.tried="1";t.closest(".scene")?.classList.add("fb");t.src=t.dataset.fb}else t.remove()}},true);
 
 /* ===== Audio ===== */
@@ -109,7 +109,7 @@ function render(){({home,instructions,map,activity:renderActivity,"mission-done"
 const shell=(cls,inner,deco="stars-deco")=>{ROOT.innerHTML='<section class="screen '+cls+'">'+(deco?'<span class="'+deco+'"></span>':"")+inner+'</section>'};
 const backBtn=(action,label="Kembali")=>'<button class="round" data-action="'+action+'" aria-label="'+label+'">'+I.back+'</button>';
 
-function home(){shell("bg-g1",'<div class="home"><div class="home-text"><h1 class="logo">P’Nata</h1><p class="sub">Yuk Belajar<br>Adab Makan</p><p class="small">Untuk anak usia 3–4 tahun</p></div><div class="home-art">'+art("g1-meja","Meja makan","wide",null,"../mockups/mockup-01-halaman-pembuka.png")+'</div><div class="home-cta" style="grid-column:1/-1"><button class="btn" data-action="start">Mulai</button></div></div>')}
+function home(){shell("bg-g1",'<div class="home"><div class="home-text"><h1 class="logo">P’Nata</h1><p class="sub">Yuk Belajar<br>Adab Makan</p><p class="small">Untuk anak usia 3–4 tahun</p></div><div class="home-cta"><button class="btn" data-action="start">Mulai</button></div></div>')}
 function instructions(){shell("bg-g2",'<div class="a-top">'+backBtn("home")+'</div><div class="finish"><h2 class="title teal">Yuk, bermain sambil belajar!</h2><p class="lead">Sentuh dan pilih jawaban yang tepat. Tidak apa-apa jika belum tepat, kamu boleh mencoba lagi.</p><div class="choices c2" style="max-width:560px"><div class="choice txt">Sentuh dan pilih</div><div class="choice txt">Kumpulkan bintang</div></div><button class="btn" data-action="map">Lihat peta misi</button></div>')}
 function map(){
  const cards=missions.map((m,i)=>{const done=progress.completedMissions.includes(i),open=progress.unlockedMissions.includes(i);
@@ -128,7 +128,7 @@ function choiceBtn(d,i,id,extra=""){const v=d[2][i],ar=isAr(v),imgs=CH_ART[id];
  return '<button class="choice txt" data-choice="'+i+'" '+extra+'><span class="lab'+(ar?' arabic'+(v.length>20?' long':'')+'" dir="rtl" lang="ar':'')+'">'+v+'</span></button>'}
 function choicesUI(d,id,lock=false){const cmp=d[4]==="dua-choice"||d[4]==="audio-choice";const stack=!CH_ART[id]&&d[2].some(v=>v.length>14);return '<div class="choices c'+Math.min(2,d[2].length)+(stack?' stack':'')+(cmp?' compact':'')+'">'+d[2].map((_,i)=>choiceBtn(d,i,id,lock&&!state.audioHeard?"disabled":"")).join("")+'</div>'}
 function audioBtn(label){return '<button class="btn orange audio-btn" data-action="audio">'+audioBtnText()+(label?" "+label:"")+'</button>'}
-function sceneUI(img,fb,hots,sm){return '<div class="scene'+(sm?' sm':'')+'">'+art(img,"Meja makan","wide",null,fb)+hots+'</div>'}
+function sceneUI(img,fb,hots,sm,pcode=""){return '<div class="scene'+(sm?' sm':'')+(pcode?' pv':'')+'">'+art(img,"Meja makan","wide",null,fb,pcode)+hots+'</div>'}
 function hotspots(near,far){return '<button class="hot near" '+near+' aria-label="Makanan dekat anak"></button><button class="hot far" '+far+' aria-label="Makanan dekat orang tua"></button>'}
 function sequenceUI(d,id){const list=d[2],tidy=d[4]==="tidy",codes=SEQ_ART[id];
  const names=tidy?["Tempat piring","Tempat gelas","Tempat sendok"]:list.map((_,i)=>"Urutan "+(i+1));
@@ -150,7 +150,7 @@ function playUI(d,id){const t=d[4];
  if(t==="audio-choice"&&id===4)return preMealUI();
  if(t==="audio-choice")return audioBtn(state.mission===4?"Alhamdulillah":"Bismillah")+'<p class="hint-note">'+(state.audioHeard?"Bacaan selesai didengarkan. Sekarang pilih teks yang sesuai.":"Dengarkan bacaan terlebih dahulu, lalu pilih teks yang sesuai.")+'</p>'+choicesUI(d,id,true);
  if(id===0)return '<div class="sample"><span class="arabic" dir="rtl" lang="ar">بِسْمِ اللَّهِ</span></div><p class="hint-note">Cari yang sama seperti ini</p>'+choicesUI(d,id);
- if(t==="simulation"){return sceneUI("s1-meja","","","sm")}
+ if(t==="simulation"){return sceneUI("s1-meja-l","","","sm","s1-meja-p")}
  if(t==="scene-choice")return sceneUI("s3-wadah","../mockups/mockup-11.jfif",hotspots('data-choice="0"','data-choice="1"'))+'<p class="hint-note">Sentuh bagian wadah yang paling dekat denganmu.</p>';
  if(t==="two-step")return state.step===0?'<p class="hint-note">Tantangan 1 dari 2</p>'+handChoice(["a06-kiri","a06-kanan"]):'<p class="hint-note">Tantangan 2 dari 2: pilih makanan terdekat.</p>'+sceneUI("s3-wadah","../mockups/mockup-11.jfif",hotspots('data-stepchoice="1"','data-stepchoice="0"'),"sm");
  if(t==="sequence"||t==="tidy")return sequenceUI(d,id);
