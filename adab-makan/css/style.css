@@ -61,14 +61,13 @@ button:disabled{cursor:not-allowed}
 .round:active{transform:translateY(3px)}
 
 /* ===== Beranda & petunjuk ===== */
-.home{flex:1;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:2vmin;padding:4vmin 5vmin 5vmin;min-height:0}
+.home{flex:1;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:2vmin;padding:22vh 6vmin 4.5vmin;min-height:0}
 .home-text{display:flex;flex-direction:column;gap:2.2vmin;align-items:flex-start}
 .logo{margin:0;font-weight:900;font-size:clamp(54px,12vmin,120px);line-height:.95;color:#FFF4DC;letter-spacing:.01em;
  -webkit-text-stroke:clamp(3px,.7vmin,7px) var(--ink);paint-order:stroke fill;text-shadow:0 5px 0 rgba(107,74,50,.35),0 14px 24px rgba(107,74,50,.2)}
 .home .sub{margin:0;font-weight:900;font-size:clamp(26px,5.6vmin,56px);line-height:1.05;color:var(--ink)}
-.home-art{position:relative;aspect-ratio:1/.9;max-height:100%;width:100%}
 .home-cta{display:flex;flex-direction:column;align-items:center;gap:10px;align-self:center}
-@media (orientation:portrait){.home{grid-template-columns:1fr;grid-template-rows:auto 1fr auto;text-align:center;padding:6vh 6vw}.home-text{align-items:center}}
+@media (orientation:portrait){.home{align-items:center;justify-content:flex-start;text-align:center;gap:5vh;padding:14vh 6vw 0}.home-text{align-items:center}.home-cta{margin-top:2vh}}
 
 /* ===== Peta ===== */
 .topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:calc(10px + var(--safe-t)*0) 18px 0}
@@ -173,8 +172,8 @@ button:disabled{cursor:not-allowed}
 .instr{margin:0;font-weight:800;text-align:center;color:var(--ink2);font-size:clamp(14px,2vmin + 3px,20px)}
 
 /* ===== Simulasi / adegan / tantangan ===== */
-.scene{position:relative;width:100%;max-width:min(760px,100%);border-radius:var(--r);overflow:hidden;box-shadow:0 0 0 5px #fff,0 10px 0 4px rgba(150,110,60,.22),0 18px 26px rgba(107,74,50,.16);background:#F3E6CC}
-.scene .art{border-radius:0;aspect-ratio:16/9;max-height:36vh;width:100%;box-shadow:none}
+.scene{--h:min(36vh,380px);position:relative;width:min(100%,calc(var(--h)*16/9));margin:0 auto;border-radius:var(--r);overflow:hidden;box-shadow:0 0 0 5px #fff,0 10px 0 4px rgba(150,110,60,.22),0 18px 26px rgba(107,74,50,.16);background:#F3E6CC}
+.scene .art{border-radius:0;aspect-ratio:16/9;width:100%;box-shadow:none}
 .scene img{object-fit:contain!important;background:#F3E6CC}
 .hot{position:absolute;z-index:3;border:4px dashed rgba(255,255,255,.0);border-radius:26px;background:rgba(255,255,255,0);min-width:56px;min-height:56px}
 .hot:hover,.hot:focus-visible{border-color:rgba(255,255,255,.9);background:rgba(245,201,74,.28)}
@@ -204,11 +203,11 @@ button:disabled{cursor:not-allowed}
  .title{font-size:clamp(20px,6vmin,30px)}.btn{min-height:46px;padding:8px 24px;font-size:18px}.round{width:50px;height:50px}.choices .art{max-height:30vh}.dua-cards{gap:6px}.dcard{padding:6px 14px}.narr{min-height:36px;padding:4px 14px}.a-top{padding-top:6px}}
 .scene.fb .hot{min-height:0}.scene.fb .hot.near{left:30%;top:47%;width:44%;height:14%}.scene.fb .hot.far{left:34%;top:31%;width:40%;height:14%}
 .slot .cap{text-align:center}.slot.filled .cap{font-size:12px}
-.home-art{max-width:520px;justify-self:center}.home-art .art.wide{aspect-ratio:1/.9;background:transparent;box-shadow:none}
-.scene.sm .art{max-height:24vh}.choices.compact .art{max-height:15vh}.choices.compact .choice{min-height:0;gap:6px}
+.scene.sm{--h:min(33vh,330px)}.choices.compact .art{max-height:15vh}.choices.compact .choice{min-height:0;gap:6px}
 @media (orientation:portrait){.screen{max-width:none;max-height:none;height:100%;border-radius:0;box-shadow:none}}
 .choices.compact .choice.txt{min-height:0;padding:12px 16px}.ch .art{max-width:min(18vh,170px)}
 .choice.txt .lab.arabic.long{font-size:clamp(22px,3.6vmin + 6px,40px);line-height:1.7}@media (max-width:700px){.choices.stack{grid-template-columns:1fr!important}}
 .mcard .mtext{display:flex;flex-direction:column;align-items:center;gap:2px}
 @media (orientation:portrait),(max-width:700px){.mcard .mtext{align-items:flex-start}}
-.home-art .art.wide{overflow:hidden;-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 70%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 70%,transparent 100%)}.home-art .art img[data-tried]{object-fit:cover;object-position:50% 54%;transform:scale(2);transform-origin:50% 54%}
+@media (orientation:portrait){.scene.pv{width:min(80vw,38vh,380px)}.scene.pv .art{aspect-ratio:1/1}.scene.pv img{object-fit:cover!important;object-position:50% 100%}}
+.art picture{display:contents}
