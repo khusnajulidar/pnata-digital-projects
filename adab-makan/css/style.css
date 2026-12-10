@@ -180,7 +180,7 @@ button:disabled{cursor:not-allowed}
 .scene img{object-fit:contain!important;background:#F3E6CC}
 .hot{position:absolute;z-index:3;border:4px dashed rgba(255,255,255,.0);border-radius:26px;background:rgba(255,255,255,0);min-width:56px;min-height:56px}
 .hot:hover,.hot:focus-visible{border-color:rgba(255,255,255,.9);background:rgba(245,201,74,.28)}
-.hot.near{left:28%;top:56%;width:44%;height:24%}.hot.far{left:30%;top:24%;width:40%;height:22%}
+.hot.near{left:33%;top:49.5%;width:34%;height:21%}.hot.far{left:33%;top:28%;width:34%;height:21%}
 .hands{display:flex;gap:clamp(14px,4vmin,40px);justify-content:center;width:100%}
 .stepbar{display:flex;gap:8px;justify-content:center}
 .stepbar i{width:42px;height:12px;border-radius:6px;background:#E6D9C0}.stepbar i.on{background:var(--orange)}.stepbar i.done{background:var(--teal)}
@@ -222,3 +222,8 @@ button:disabled{cursor:not-allowed}
  .board .slot{height:64px;min-height:0}.board .slot .n{font-size:30px}
  .board .pick{padding:5px;gap:3px;font-size:11px}.board .pick .art{height:46px}
 }
+/* S3 (wadah bersama): area ketuk mengikuti gambar s3-wadah. Potret: potong tengah 1:1 agar sasaran ketuk cukup besar. */
+.scene.dish .hot{min-height:0}
+@media (orientation:portrait){.scene.dish{width:min(88vw,40vh,400px)}.scene.dish .art{aspect-ratio:1/1}.scene.dish img{object-fit:cover!important}.scene.dish .hot.near,.scene.dish .hot.far{left:19%;width:62%}}
+/* Ponsel landscape pendek: perbesar bagian tengah 2x (kotak tetap) agar wadah dan sasaran ketuk lebih besar. */
+@media (orientation:landscape) and (max-height:460px){.scene.dish img{transform:scale(2)}.scene.dish .hot.near{left:16%;top:49%;width:68%;height:42%}.scene.dish .hot.far{left:16%;top:6%;width:68%;height:42%}}

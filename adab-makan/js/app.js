@@ -128,7 +128,7 @@ function choiceBtn(d,i,id,extra=""){const v=d[2][i],ar=isAr(v),imgs=CH_ART[id];
  return '<button class="choice txt" data-choice="'+i+'" '+extra+'><span class="lab'+(ar?' arabic'+(v.length>20?' long':'')+'" dir="rtl" lang="ar':'')+'">'+v+'</span></button>'}
 function choicesUI(d,id,lock=false){const cmp=d[4]==="dua-choice"||d[4]==="audio-choice";const stack=!CH_ART[id]&&d[2].some(v=>v.length>14);return '<div class="choices c'+Math.min(2,d[2].length)+(stack?' stack':'')+(cmp?' compact':'')+'">'+d[2].map((_,i)=>choiceBtn(d,i,id,lock&&!state.audioHeard?"disabled":"")).join("")+'</div>'}
 function audioBtn(label){return '<button class="btn orange audio-btn" data-action="audio">'+audioBtnText()+(label?" "+label:"")+'</button>'}
-function sceneUI(img,fb,hots,sm,pcode=""){return '<div class="scene'+(sm?' sm':'')+(pcode?' pv':'')+'">'+art(img,"Meja makan","wide",null,fb,pcode)+hots+'</div>'}
+function sceneUI(img,fb,hots,sm,pcode=""){return '<div class="scene'+(sm?' sm':'')+(pcode?' pv':'')+(img==="s3-wadah"?' dish':'')+'">'+art(img,"Meja makan","wide",null,fb,pcode)+hots+'</div>'}
 function hotspots(near,far){return '<button class="hot near" '+near+' aria-label="Makanan dekat anak"></button><button class="hot far" '+far+' aria-label="Makanan dekat orang tua"></button>'}
 function sequenceUI(d,id){const list=d[2],tidy=d[4]==="tidy",codes=SEQ_ART[id];
  const names=tidy?["Tempat piring","Tempat gelas","Tempat sendok"]:list.map((_,i)=>"Urutan "+(i+1));
