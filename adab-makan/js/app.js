@@ -132,10 +132,10 @@ function sceneUI(img,fb,hots,sm,pcode=""){return '<div class="scene'+(sm?' sm':'
 function hotspots(near,far){return '<button class="hot near" '+near+' aria-label="Makanan dekat anak"></button><button class="hot far" '+far+' aria-label="Makanan dekat orang tua"></button>'}
 function sequenceUI(d,id){const list=d[2],tidy=d[4]==="tidy",codes=SEQ_ART[id];
  const names=tidy?["Tempat piring","Tempat gelas","Tempat sendok"]:list.map((_,i)=>"Urutan "+(i+1));
- const slots=list.map((_,i)=>{const v=state.sequence[i];return '<button type="button" class="slot '+(v!==undefined?"filled":"")+'" data-slot="'+i+'" aria-label="'+names[i]+'">'+(v!==undefined?art(codes[v],list[v])+'<span class="cap">'+esc(list[v])+'</span>':'<span class="n">'+(i+1)+'</span><span class="cap">'+(tidy?names[i]:"")+'</span>')+'</button>'}).join("");
+ const slots=list.map((_,i)=>{const v=state.sequence[i];return '<button type="button" class="slot '+(tidy?"m"+i+" ":"")+(v!==undefined?"filled":"")+'" data-slot="'+i+'" aria-label="'+names[i]+'">'+(v!==undefined?art(codes[v],list[v])+'<span class="cap">'+esc(list[v])+'</span>':'<span class="n">'+(i+1)+'</span><span class="cap">'+(tidy?names[i]:"")+'</span>')+'</button>'}).join("");
  /* Gambar yang sudah dipasang tetap menempati kotaknya (disembunyikan), jadi gambar lain tidak bergeser. */
  const tray=list.map((v,i)=>{const placed=state.sequence.includes(i);return '<button class="pick '+(placed?"placed":state.sel===i?"sel":"")+'" data-seq="'+i+'" '+(placed?'tabindex="-1" aria-hidden="true" disabled':'aria-label="Seret '+esc(v)+'"')+'>'+art(codes[i],v)+'<span>'+esc(v)+'</span></button>'}).join("");
- return '<div class="board"><div class="slots">'+slots+'</div><p class="instr">'+(tidy?"Seret satu perlengkapan ke tempat yang sesuai.":"Seret satu gambar ke tempat urutannya.")+'</p><div class="tray">'+tray+'</div></div>'}
+ return '<div class="board"><div class="slots'+(tidy?" mat":"")+'">'+slots+'</div><p class="instr">'+(tidy?"Seret satu perlengkapan ke tempat yang sesuai.":"Seret satu gambar ke tempat urutannya.")+'</p><div class="tray">'+tray+'</div></div>'}
 function preMealUI(){const c=isDone(),b=state.bismillahSelected||c,a=state.audioHeard||c;
  const row=(on,inner)=>'<div class="stepline">'+inner+'<span class="check '+(on?"on":"")+'">'+I.check+'</span></div>';
  return '<div class="steps3"><div class="dcard"><span class="tag">LANGKAH 1</span><p class="arabic" dir="rtl" lang="ar" style="margin:0;font-size:clamp(34px,7vmin,60px)">بِسْمِ اللَّهِ</p></div>'+
